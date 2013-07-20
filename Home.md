@@ -4,4 +4,4 @@
 ***
 
 ### [How Life Can Be? The Alternate World of Artificial Lives and Intelligences](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-The-Alternate-World-of-Artificial-Lives-and-Intelligences)
-* [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F---Annotated-Publications)
+* [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
