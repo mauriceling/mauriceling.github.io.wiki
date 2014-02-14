@@ -1,7 +1,7 @@
 ## Contents
 * [[How Life Works? The Rules of Biological Life on Earth]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
-    * [Catalog of Published Biological and Biomedical Databases]
+    * [[Catalog of Published Biological and Biomedical Databases]]
 * [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
     * [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
