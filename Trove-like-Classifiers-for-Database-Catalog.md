@@ -1,20 +1,20 @@
 * occurrence:: initial --> First occurrence of the database. New database.
 * occurrence:: update --> Updated version of previous database.
 * taxonomy:: single species --> Collects data only pertaining to one species, such as drosophila. Also implies more than one strain of the species.
-* 2.	taxonomy:: single strain  Collects data only per-tains to one strain of a species.
-* 3.	taxonomy:: multi-species  Collects data across more than one species
-* 4.	taxonomy:: virus  Collects data on viruses
-* 5.	taxonomy:: eubacteria  Collects data on eubacteria (prokaryotes)
-* 6.	taxonomy:: archaebacteia  Collects data on archae-bacteria (prokaryotes)
-* 7.	taxonomy:: eukaryotes  Collects data on eukary-otes
-* 8.	taxonomy:: vertebrate  Collects data on vertebrate 
-* 9.	taxonomy:: invertebrate  Collects data on inverte-brate 
-* 10.	taxonomy:: unicellular eukaryotes  Collects data on unicellular eukaryotes, such as yeast
-* 11.	taxonomy:: plants  Collects data on plants
-* 12.	taxonomy:: fungi  Collects data on fungi
-* 13.	taxonomy:: mammals  Collects data on mammals
-* 14.	taxonomy:: human  Collects data on human
-* 15.	taxonomy:: model organism  Collects data on model organisms. We used National Institute of Health list of model organisms for biomedical re-search (NIH; http://www.nih.gov/science/ mod-els/) and National Institute of General Medical Sci-ences (NIGMS; http://www.nigms.nih.gov/ Re-search/Models/), consisting of the following model organism:
+* taxonomy:: single strain --> Collects data only pertains to one strain of a species.
+* taxonomy:: multi-species --> Collects data across more than one species
+* taxonomy:: virus --> Collects data on viruses
+* taxonomy:: eubacteria --> Collects data on eubacteria (prokaryotes)
+* taxonomy:: archaebacteia --> Collects data on archaebacteria (prokaryotes)
+* taxonomy:: eukaryotes --> Collects data on eukaryotes
+* taxonomy:: vertebrate --> Collects data on vertebrate 
+* taxonomy:: invertebrate --> Collects data on invertebrate 
+* taxonomy:: unicellular eukaryotes --> Collects data on unicellular eukaryotes, such as yeast
+* taxonomy:: plants --> Collects data on plants
+* taxonomy:: fungi --> Collects data on fungi
+* taxonomy:: mammals --> Collects data on mammals
+* taxonomy:: human --> Collects data on human
+* taxonomy:: model organism --> Collects data on model organisms. We used National Institute of Health list of model organisms for biomedical re-search (NIH; http://www.nih.gov/science/models/) and National Institute of General Medical Sci-ences (NIGMS; http://www.nigms.nih.gov/Research/Models/), consisting of the following model organism:
     * Mouse (Mus musculus; NIH, NIGMS)
     * Rat (Rattus norvegicus; NIH, NIGMS)
     * Budding yeast (Saccharomyces cerevisiae; NIH, NIGMS)
