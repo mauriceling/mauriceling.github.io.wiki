@@ -1,5 +1,6 @@
-### [How Life Works? The Rules of Biological Life on Earth] (https://github.com/mauriceling/life/wiki/How-Life-Works%3F-The-Rules-of-Biological-Life-on-Earth)
-* [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
+## Contents
+* [[How Life Works? The Rules of Biological Life on Earth]] (https://github.com/mauriceling/life/wiki/How-Life-Works%3F-The-Rules-of-Biological-Life-on-Earth)
+    * [[Annotated Publications]] (https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
 
 ***
 
