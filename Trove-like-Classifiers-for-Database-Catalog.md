@@ -1,6 +1,6 @@
-* occurrence:: initial --> First occurrence of the data-base. New database.
+* occurrence:: initial --> First occurrence of the database. New database.
 * occurrence:: update --> Updated version of previous database.
-* 1.	taxonomy:: single species  Collects data only per-taining to one species, such as drosophila. Also im-plies more than one strain of the species.
+* taxonomy:: single species --> Collects data only pertaining to one species, such as drosophila. Also implies more than one strain of the species.
 * 2.	taxonomy:: single strain  Collects data only per-tains to one strain of a species.
 * 3.	taxonomy:: multi-species  Collects data across more than one species
 * 4.	taxonomy:: virus  Collects data on viruses
@@ -15,28 +15,28 @@
 * 13.	taxonomy:: mammals  Collects data on mammals
 * 14.	taxonomy:: human  Collects data on human
 * 15.	taxonomy:: model organism  Collects data on model organisms. We used National Institute of Health list of model organisms for biomedical re-search (NIH; http://www.nih.gov/science/ mod-els/) and National Institute of General Medical Sci-ences (NIGMS; http://www.nigms.nih.gov/ Re-search/Models/), consisting of the following model organism:
-* Mouse (Mus musculus; NIH, NIGMS)
-* Rat (Rattus norvegicus; NIH, NIGMS)
-* Budding yeast (Saccharomyces cerevisiae; NIH, NIGMS)
-* Fission yeast (Schizosaccharomyces pombe; NIH, NIGMS)
-* African clawed frog (Xenopus; NIH; NIGMS)
-* Filamentous fungus (Neurospora crassa; NIGMS)
-* Round worm (Caenorhabditis elegans; NIH, NIGMS)
-* Water flea (Daphnia pulex; NIH, NIGMS)
-* Fruit fly (Drosophila melanogaster; NIH, NIGMS)
-* Zebra fish (Denio rerio; NIH, NIGMS)
-* Arabidopsis thaliana (NIH, NIGMS)
-* Social amoeba (Dictyostelium discoideum; NIGMS)
-* Chicken (Gallus gallus; NIH)
-* Chlamydomonas (NIGMS)
-* Ascidian (Ciona spp., NIGMS)
-* Dog (Canis lupus familiaris; NIGMS)
-* Escherichia coli (NIGMS)
-* Honey bee (Apis mellifera; NIGMS)
-* Hydra (NIGMS)
-* Malaria parasite (Plasmodium falciparum; NIGMS)
-* Tetrahymena (NIGMS)
-* 1.	data:: DNA  Collects data on DNA
+    * Mouse (Mus musculus; NIH, NIGMS)
+    * Rat (Rattus norvegicus; NIH, NIGMS)
+    * Budding yeast (Saccharomyces cerevisiae; NIH, NIGMS)
+    * Fission yeast (Schizosaccharomyces pombe; NIH, NIGMS)
+    * African clawed frog (Xenopus; NIH; NIGMS)
+    * Filamentous fungus (Neurospora crassa; NIGMS)
+    * Round worm (Caenorhabditis elegans; NIH, NIGMS)
+    * Water flea (Daphnia pulex; NIH, NIGMS)
+    * Fruit fly (Drosophila melanogaster; NIH, NIGMS)
+    * Zebra fish (Denio rerio; NIH, NIGMS)
+    * Arabidopsis thaliana (NIH, NIGMS)
+    * Social amoeba (Dictyostelium discoideum; NIGMS)
+    * Chicken (Gallus gallus; NIH)
+    * Chlamydomonas (NIGMS)
+    * Ascidian (Ciona spp., NIGMS)
+    * Dog (Canis lupus familiaris; NIGMS)
+    * Escherichia coli (NIGMS)
+    * Honey bee (Apis mellifera; NIGMS)
+    * Hydra (NIGMS)
+    * Malaria parasite (Plasmodium falciparum; NIGMS)
+    * Tetrahymena (NIGMS)
+* data:: DNA --> Collects data on DNA
 * 2.	data:: genes  Collects data on genes 
 * 3.	data:: genome  Collects data on genome 
 * 4.	data:: intron/exon  Collects data on introns and exons [relates to data:: sequence, data:: structure]
