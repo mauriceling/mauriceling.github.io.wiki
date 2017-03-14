@@ -1,12 +1,13 @@
 ## Contents
-* [[How Life Works? The Rules of Biological Life on Earth]]
+* [[Statement of Research Interests]]
+* Theme 1: [[How Life Works? The Rules of Biological Life on Earth]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
     * [[Biological and Biomedical Database Catalog]]
     * [[Trove-like Classifiers for Database Catalog]]
-* [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
+* Theme 2: [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
     * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
-* [[Computational and Statistical Tools for Research]]
+* Theme 3: [[Computational and Statistical Tools for Research]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research:-Annotated-Publications)
     * Tools: [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
     * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
