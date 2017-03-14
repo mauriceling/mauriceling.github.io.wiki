@@ -14,5 +14,6 @@
     * Tools: [[Hypergraph Database Management System (HygDAS)]]
     * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
     * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+    * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
    
 
