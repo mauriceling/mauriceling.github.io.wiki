@@ -18,4 +18,6 @@
     * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
     * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
    
+## Teaching Portfolio
+* [[Statement of Teaching Philosophy]]
 
