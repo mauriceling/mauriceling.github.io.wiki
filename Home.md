@@ -9,4 +9,5 @@
 * [[Computational and Statistical Tools for Research]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research:-Annotated-Publications)
     * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
+    * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
 
