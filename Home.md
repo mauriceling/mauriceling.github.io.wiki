@@ -12,5 +12,6 @@
     * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
     * Tools: [[Hypergraph Database Management System (HygDAS)]]
     * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
+    * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
    
 
