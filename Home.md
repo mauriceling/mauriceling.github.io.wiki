@@ -12,6 +12,7 @@
     * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
     * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
     * Tools: [[Hypergraph Database Management System (HygDAS)]]
+    * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
     * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
     * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
     * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
