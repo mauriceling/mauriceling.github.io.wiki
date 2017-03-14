@@ -2,16 +2,11 @@ A summary of the computational and statistical tools that I am working on are as
 1. [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki) is compilation of Python data structures and its algorithms, which I can reuse in various projects/tools. As a result, COPADS does serve as a germination ground for potential projects/tools.
 1. [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
 1. [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
-
-[[Hypergraph Database Management System (HygDAS)]]
-
-[[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
-
-[[Notarization Code Generator and Logging Service (NotaLogger)]]
-
-[Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
-
-[[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
+1. [[Hypergraph Database Management System (HygDAS)]]
+1. [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
+1. [[Notarization Code Generator and Logging Service (NotaLogger)]]
+1. [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+1. [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
 
 ### Other pages:
 * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research:-Annotated-Publications)
