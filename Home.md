@@ -5,4 +5,4 @@
     * [[Trove-like Classifiers for Database Catalog]]
 * [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
-    * [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
+    * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
