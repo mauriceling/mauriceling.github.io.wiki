@@ -4,7 +4,7 @@
 
 [[Professional Portfolio]]
 
-[My R&D Projects](https://github.com/mauriceling/mauriceling_portfolio/wiki/Professional-Portfolio)
+[My R&D Projects](https://github.com/mauriceling/mauriceling_portfolio/wiki/Professional-Portfolio#research-portfolio)
 
 [Hosted Applications (My Virtual Laboratory)](http://mauricelab.pythonanywhere.com/)
 
