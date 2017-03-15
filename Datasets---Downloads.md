@@ -34,7 +34,7 @@ Data set for Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Exten
 NTGI.zip
 Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
 
-1. [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/ragaraja-1.0.zip) (2012)
+1. [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ragaraja-1.0.zip) (2012)
 
 > Source codes and test codes for **Ling, MHT. 2012. Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE). The Python Papers Source Codes 4: 2.** Ragaraja is the core of DOSE as described in **Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5.** These codes are also found in COPADS source code repository.
 
