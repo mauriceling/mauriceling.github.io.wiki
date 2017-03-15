@@ -12,8 +12,8 @@
 
 [[Refereed Publications and Technical Reports]]
 
-[[Abtracts]]
+[[Abstracts and Other Un-Refereed Works]]
 
 [[Data Set Downloads]]
 
-[[My Poems]]
+[[Poems I Penned]]
