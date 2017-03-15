@@ -63,10 +63,9 @@ Source codes for analysis of DNA fingerprints (find suitable primers for PCR-bas
 ZTest.zip (2009)
 Source codes and test codes for Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. These codes are also found in COPADS source code repository.
 
-1. Distributions-I.zip (2009)
-Source codes and test codes for Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
+[2] [Distributions-I.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/Distributions-I.zip) (2009)
+> Source codes and test codes for Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
 
-1. [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/IB-DWB.zip) (2003)
-
+[1] [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/IB-DWB.zip) (2003)
 > Source codes and documentation for Ling, MHT and So, CW. 2003. Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB). In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
