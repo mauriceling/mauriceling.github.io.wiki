@@ -38,10 +38,11 @@ Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MH
 
 > Source codes and test codes for **Ling, MHT. 2012. Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE). The Python Papers Source Codes 4: 2.** Ragaraja is the core of DOSE as described in **Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5.** These codes are also found in COPADS source code repository.
 
-Bactome-II.zip (2011)
-Source codes for analyzing Gene Ontology over-representation: Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3. These codes are also found in Bactome source code repository.
+1. [Bactome-II.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/Bactome-II.zip) (2011)
 
-common_refgene_finder.zip
+>Source codes for analyzing Gene Ontology over-representation: **Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3.** These codes are also found in Bactome source code repository.
+
+https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/common_refgene_finder.zip
 Excel templates for common reference/invariant genes finder - BestKeeper, geNorm, NormFinder.
 
 GA.zip (2010)
@@ -62,9 +63,10 @@ Source codes for analysis of DNA fingerprints (find suitable primers for PCR-bas
 ZTest.zip (2009)
 Source codes and test codes for Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. These codes are also found in COPADS source code repository.
 
-Distributions-I.zip (2009)
+1. Distributions-I.zip (2009)
 Source codes and test codes for Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
 
-IB-DWB.zip (2003)
-Source codes and documentation for Ling, MHT and So, CW. 2003. Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB). In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
+1. [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/IB-DWB.zip) (2003)
+
+> Source codes and documentation for Ling, MHT and So, CW. 2003. Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB). In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
