@@ -1,3 +1,5 @@
+Welcome to my professional portfolio. Although this portfolio is fundamentally for me to track my own professional and life development, I hope to have something valuable that I can share.
+
 ## Research Portfolio
 * [[Statement of Research Interests]]
 * Theme 1: [[How Life Works? The Rules of Biological Life on Earth]]
