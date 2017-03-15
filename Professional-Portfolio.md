@@ -1,0 +1,24 @@
+## Research Portfolio
+* [[Statement of Research Interests]]
+* Theme 1: [[How Life Works? The Rules of Biological Life on Earth]]
+    * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
+    * [[Biological and Biomedical Database Catalog]]
+    * [[Trove-like Classifiers for Database Catalog]]
+* Theme 2: [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
+    * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
+    * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
+* Theme 3: [[Computational and Statistical Tools for Research]]
+    * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research:-Annotated-Publications)
+    * Tools: [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
+    * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
+    * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
+    * Tools: [[Hypergraph Database Management System (HygDAS)]]
+    * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
+    * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
+    * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+    * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
+* [Returns on Grants: Benchmark of Personal R&D Output](http://maurice.vodien.com/portfolio/Rreturns.html)
+   
+## Teaching Portfolio
+* [[Statement of Teaching Philosophy]]
+
