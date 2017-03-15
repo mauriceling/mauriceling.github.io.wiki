@@ -1,71 +1,69 @@
-COPADS-IV.xlsx (2015)
-Data set for Ling, MHT. 2016. COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions. Advances in Computer Science: an international journal 5(3): 5-11.
+[23] [COPADS-IV.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-IV.xlsx) (2015)
+> Data set for Ling, MHT. 2016. COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions. Advances in Computer Science: an international journal 5(3): 5-11.
 
-resistance_gc_cost.xlsx (2015)
-Data set for Castillo, CFG, Chay ZE, Ling, MHT. 2015. Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance. MOJ Proteomics & Bioinformatics 2(2): 00039.
+[22] [resistance_gc_cost.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/resistance_gc_cost.xlsx) (2015)
+> Data set for Castillo, CFG, Chay ZE, Ling, MHT. 2015. Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance. MOJ Proteomics & Bioinformatics 2(2): 00039.
 
-resistance_no_cost.xlsx (2014)
-Data set for Castillo, CFG, Ling, MHT. 2014. Resistant Traits in Digital Organisms Do Not Revert Pre-Selection Status despite Extended De-Selection: Implications to Microbial Antibiotics Resistance. BioMed Research International 2014, Article ID 648389.
+[21] [resistance_no_cost.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/resistance_no_cost.xlsx) (2014)
+> Data set for Castillo, CFG, Ling, MHT. 2014. Resistant Traits in Digital Organisms Do Not Revert Pre-Selection Status despite Extended De-Selection: Implications to Microbial Antibiotics Resistance. BioMed Research International 2014, Article ID 648389.
 
-migration_heterozygosity.zip (2014)
-Data set for Castillo, CFG, Ling, MHT. 2014. Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution. Advances in Computer Science: an International Journal 3(1): 44-50.
+[20] [migration_heterozygosity.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/migration_heterozygosity.zip) (2014)
+> Data set for Castillo, CFG, Ling, MHT. 2014. Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution. Advances in Computer Science: an International Journal 3(1): 44-50.
 
-OLIVER_1.zip (2014)
-Executable for OLIgonucleotide Variable Expression Ranker (OLIVER) version 1 - Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727. The codes are incorporated into Bactome source code repository.
+[19] [OLIVER_1.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/OLIVER_1.zip) (2014)
+> Executable for OLIgonucleotide Variable Expression Ranker (OLIVER) version 1 - Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727. The codes are incorporated into Bactome source code repository.
 
-COPADS-III.zip (2013)
-Source codes and test codes for Chen, KFQ, Ling, MHT. 2013. COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull. The Python Papers Source Codes 5:2. These codes are also found in COPADS source code repository.
+[18] [COPADS-III.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-III.zip) (2013)
+> Source codes and test codes for Chen, KFQ, Ling, MHT. 2013. COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull. The Python Papers Source Codes 5:2. These codes are also found in COPADS source code repository.
 
-Spermophilus-Liver-Datasets.xlsx (2013)
-Data set for Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes. ISRN Bioinformatics 2013, Article ID 361321.
+[17] [Spermophilus-Liver-Datasets.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Spermophilus-Liver-Datasets.xlsx) (2013)
+> Data set for Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes. ISRN Bioinformatics 2013, Article ID 361321.
 
-GSE41409 (2013)
-Microarray dataset for Ling, MHT, Ban, Y, Wen, H, Wang, SM, Ge, SX. 2013. Conserved Expression of Natural Antisense Transcripts in Mammals. BMC Genomics 14(1): 243.
+[16] [GSE41409](http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41409) (2013)
+> Microarray dataset for Ling, MHT, Ban, Y, Wen, H, Wang, SM, Ge, SX. 2013. Conserved Expression of Natural Antisense Transcripts in Mammals. BMC Genomics 14(1): 243.
 
-3media.xlsx (2013)
-Data set for Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks. Electronic Physician 5:576-581.
+[15] [3media.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/3media.xlsx) (2013)
+> Data set for Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks. Electronic Physician 5:576-581.
 
-ECO-halophilization.zip (2013)
-Data set for halophilization project: How, JA, Lim, JZR, Goh, DJW, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2013. Adaptation of Escherichia coli ATCC 8739 to 11% NaCl. Dataset Papers in Biology 2013, Article ID 219095. The analysis for this project is found in Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl. Electronic Physician 4(3): 527-535.
+[14] [ECO-halophilization.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ECO-halophilization.zip) (2013)
+> Data set for halophilization project: How, JA, Lim, JZR, Goh, DJW, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2013. Adaptation of Escherichia coli ATCC 8739 to 11% NaCl. Dataset Papers in Biology 2013, Article ID 219095. The analysis for this project is found in Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl. Electronic Physician 4(3): 527-535.
 
-MapMan-Tobacco.rar (2013)
-Data set for Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
+[13] [MapMan-Tobacco.rar](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/MapMan-Tobacco.rar) (2013)
+> Data set for Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
 
-NTGI.zip
-Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
+[12] [NTGI.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/NTGI.zip)
+> Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
 
-1. [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ragaraja-1.0.zip) (2012)
+[11] [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ragaraja-1.0.zip) (2012)
+> Source codes and test codes for Ling, MHT. 2012. Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE). The Python Papers Source Codes 4: 2. Ragaraja is the core of DOSE as described in **Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5.** These codes are also found in COPADS source code repository.
 
-> Source codes and test codes for **Ling, MHT. 2012. Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE). The Python Papers Source Codes 4: 2.** Ragaraja is the core of DOSE as described in **Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5.** These codes are also found in COPADS source code repository.
+[10] [Bactome-II.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Bactome-II.zip) (2011)
+> Source codes for analyzing Gene Ontology over-representation: Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3. These codes are also found in Bactome source code repository.
 
-1. [Bactome-II.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/Bactome-II.zip) (2011)
+[9] [common_refgene_finder.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/common_refgene_finder.zip)
+> Excel templates for common reference/invariant genes finder - BestKeeper, geNorm, NormFinder.
 
->Source codes for analyzing Gene Ontology over-representation: **Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3.** These codes are also found in Bactome source code repository.
+[8] [GA.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/GA.zip) (2010)
+> Source codes and test codes for Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. A genetic algorithm framework grounded in biology. The Python Papers Source Codes 2: 6. These codes are also found in COPADS source code repository.
 
-https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/common_refgene_finder.zip
-Excel templates for common reference/invariant genes finder - BestKeeper, geNorm, NormFinder.
+[7] [COPADS-II.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-II.zip) (2010)
+> Source codes and test codes for Chay, ZE, Ling, MHT. 2010. COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 2:3. These codes are also found in COPADS source code repository.
 
-GA.zip (2010)
-Source codes and test codes for Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. A genetic algorithm framework grounded in biology. The Python Papers Source Codes 2: 6. These codes are also found in COPADS source code repository.
+[6] [Russel-Rao-RFLP.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Russel-Rao-RFLP.xlsx) (2010)
+> Data set for Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli. Computational and Mathematical Biology 1:1.
 
-COPADS-II.zip (2010)
-Source codes and test codes for Chay, ZE, Ling, MHT. 2010. COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 2:3. These codes are also found in COPADS source code repository.
+[5] [COPADS-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-I.zip) (2010)
+> Source codes and test codes for 35 distance measures (Jaccard, Dice, Sokal and Michener, Matching, Anderberg, Ochiai, Ochiai 2, First Kulcsynski, Second Kulcsynski, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Sokal and Sneath 2, Sokal and Sneath 3, Buser, Fossum, Yule Q, Yule Y, McConnaughey, Stiles, Pearson, Dennis, Gower and Legendre, Tulloss, Hamming, Euclidean, Minkowski, Manhattan, Canberra, Complement Bray and Curtis, Cosine, Tanimoto): Ling, MHT. 2010. COPADS, I: Distances Measures between Two Lists or Sets. The Python Papers Source Codes 2:2. These codes are also found in COPADS source code repository.
 
-Russel-Rao-RFLP.xlsx (2010)
-Data set for Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli. Computational and Mathematical Biology 1:1.
+[4] [Bactome-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Bactome-I.zip) (2010)
+> Source codes for analysis of DNA fingerprints (find suitable primers for PCR-based DNA fingerprinting given a known genome, determine restriction digestion profile, and analyse the resulting DNA fingerprint features as migration distance of the bands in gel electrophoresis): Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Bactome, I: Python in DNA Fingerprinting. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 6. These codes are also found in Bactome source code repository.
 
-COPADS-I.zip (2010)
-Source codes and test codes for 35 distance measures (Jaccard, Dice, Sokal and Michener, Matching, Anderberg, Ochiai, Ochiai 2, First Kulcsynski, Second Kulcsynski, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Sokal and Sneath 2, Sokal and Sneath 3, Buser, Fossum, Yule Q, Yule Y, McConnaughey, Stiles, Pearson, Dennis, Gower and Legendre, Tulloss, Hamming, Euclidean, Minkowski, Manhattan, Canberra, Complement Bray and Curtis, Cosine, Tanimoto): Ling, MHT. 2010. COPADS, I: Distances Measures between Two Lists or Sets. The Python Papers Source Codes 2:2. These codes are also found in COPADS source code repository.
+[3] [ZTest.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ZTest.zip) (2009)
+> Source codes and test codes for Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. These codes are also found in COPADS source code repository.
 
-Bactome-I.zip (2010)
-Source codes for analysis of DNA fingerprints (find suitable primers for PCR-based DNA fingerprinting given a known genome, determine restriction digestion profile, and analyse the resulting DNA fingerprint features as migration distance of the bands in gel electrophoresis): Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Bactome, I: Python in DNA Fingerprinting. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 6. These codes are also found in Bactome source code repository.
-
-ZTest.zip (2009)
-Source codes and test codes for Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. These codes are also found in COPADS source code repository.
-
-[2] [Distributions-I.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/Distributions-I.zip) (2009)
+[2] [Distributions-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Distributions-I.zip) (2009)
 > Source codes and test codes for Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
 
-[1] [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/blob/master/datasets/IB-DWB.zip) (2003)
+[1] [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/IB-DWB.zip) (2003)
 > Source codes and documentation for Ling, MHT and So, CW. 2003. Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB). In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
