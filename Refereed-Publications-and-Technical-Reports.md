@@ -44,7 +44,7 @@
 
 [31] Ling, MHT. 2012. [[Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).]] The Python Papers Source Codes 4: 2.
 
-[30] Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5. [Abstract] [PDF]
+[30] Ling, MHT. 2012. [[An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy.]] The Python Papers 7: 5.
 
 [29] Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl. Electronic Physician 4(3): 527-535. [PDF]
 
