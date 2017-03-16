@@ -1,0 +1,3 @@
+[[PDF](http://www.iconceptpress.com/download/paper/12092803515417.pdf)]
+
+The ultimate goal of artificial intelligence (AI) research is to create a system with human level intelligence. This manuscript suggests that AL may be a channel towards human level intelligence, and presents an overview of how high-level intelligence can be achieved from artificial life. It will be interesting when our simulated humans (such as the characters in a future version of Diablo) start to create their own artificial intelligence.
