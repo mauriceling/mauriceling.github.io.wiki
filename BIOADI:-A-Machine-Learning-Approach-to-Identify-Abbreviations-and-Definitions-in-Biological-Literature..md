@@ -1,0 +1,3 @@
+[[Full Text](http://www.biomedcentral.com/1471-2105/10/S15/S7)] [[PDF](http://www.biomedcentral.com/content/pdf/1471-2105-10-S15-S7.pdf)]
+
+This manuscript deals with a limitation identified in my doctoral thesis - real-time identification of gene/protein names and its abbreviations in text instead of a dictionary approach used in my thesis. We identified about 1.7 million unique long form / abbreviations pairs in the entire PubMed with 95.86% precision and 89.9% recall at an average computational speed of 10.2 seconds per thousand abstracts. At the same time, BIOADI is also a standalone tool that can be incorporated into an analysis pipeline. This study also contributed an annotated corpus to the community for tool evaluation purposes.
