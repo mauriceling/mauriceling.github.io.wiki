@@ -1,7 +1,7 @@
 Welcome to my professional portfolio. Although this portfolio is fundamentally for me to track my own professional and life development, I hope to have something valuable that I can share.
 
 ## Professional Summary
-* [Curriculum Vitae]
+* [Curriculum Vitae](https://github.com/mauriceling/mauriceling_portfolio/blob/master/maurice_resume.pdf)
 * [[Refereed Publications and Technical Reports]]
 * [[Abstracts and Other Un-Refereed Works]]
 
