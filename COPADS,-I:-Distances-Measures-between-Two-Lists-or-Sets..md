@@ -1,0 +1,3 @@
+[[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/135)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/135/144)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/135/145)]
+
+This paper implements 35 distance coefficients with worked examples: Jaccard, Dice, Sokal and Michener, Matching, Anderberg, Ochiai, Ochiai 2, First Kulcsynski, Second Kulcsynski, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Sokal and Sneath 2, Sokal and Sneath 3, Buser, Fossum, Yule Q, Yule Y, McConnaughey, Stiles,Pearson, Dennis, Gower and Legendre, Tulloss, Hamming, Euclidean, Minkowski, Manhattan, Canberra, Complement Bray and Curtis, Cosine, Tanimoto. 
