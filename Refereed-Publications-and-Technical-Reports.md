@@ -115,9 +115,9 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Monographs and Collections
 
-[M3] Ling, MHT. 2014. Hormonal Regulation of Mouse Lactogenesis: Using Transcriptomics and Literature Analysis. Scholars’ Press. ISBN 978-3-639-66810-0. [Amazon Link](https://www.amazon.com/Hormonal-Regulation-Mouse-Lactogenesis-Transcriptomics/dp/3639668103)
+[M3] Ling, MHT. 2014. Hormonal Regulation of Mouse Lactogenesis: Using Transcriptomics and Literature Analysis. Scholars’ Press. ISBN 978-3-639-66810-0. [[Amazon Link](https://www.amazon.com/Hormonal-Regulation-Mouse-Lactogenesis-Transcriptomics/dp/3639668103)]
 
-[M2] Ling, MHT. 2013. Six Years of Melbourne: July 2002 to April 2008. ISBN 978-1-304-41694-0 [PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.pdf) [EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.epub)
+[M2] Ling, MHT. 2013. Six Years of Melbourne: July 2002 to April 2008. ISBN 978-1-304-41694-0. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.epub)]
 
 [M1] Ling, MHT and Li, MQA (ed). 2010. Proceedings of PyCon Asia-Pacific 2010. The Python Papers Monograph 2.
 
