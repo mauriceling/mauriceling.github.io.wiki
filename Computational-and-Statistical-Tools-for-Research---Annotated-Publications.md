@@ -70,7 +70,7 @@
 
 [19] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. Mining Protein-Protein Interactions from Published Abstracts with MontyLingua. In Zhongming Zhao(ed). Sequence and Genome Analysis: Methods and Applications. iConcept Press Pty Ltd. [[PDF](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/1005000013/)]
 
-[20] Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3. [[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/203)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/204)]
+[20] Ling, MHT. 2011. [[Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.]] The Python Papers Source Codes 3: 3.
 
 > Microarray is an experimental tool that allows for the screening of several thousand genes in a single experiment and the analysis of which often requires mapping onto biological processes. This allows for the examination of processes that are over-represented. A number of tools have been developed but each differed in terms of organisms that can be analyzed. Gene Ontology website has a list of up-to-date annotation files for different organisms that can be used for over-representation analysis. Each file maps each gene of the organism to its ontological terms. It is a simple tool that allows users to use the up-to-date annotation files to generate the expected and observed counts for each GO identifier (GO ID) from a given gene list for further statistical analyses. 
 
