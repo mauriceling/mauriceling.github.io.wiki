@@ -4,7 +4,7 @@
 
 [51] Ling, MHT. 2016. [[Of (Biological) Models and Simulations.]] MOJ Proteomics & Bioinformatics 3(4): 00093.
 
- [50] Ling, MHT. 2016. COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions. Advances in Computer Science: an international journal 5(3): 5-11. [Abstract] [PDF]
+[50] Ling, MHT. 2016. [[COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.]] Advances in Computer Science: an international journal 5(3): 5-11.
 
 [49] Chew, JS, Ling, MHT. 2016. TAPPS Release 1: Plugin-Extensible Platform for Technical Analysis and Applied Statistics. Advances in Computer Science: an international journal 5(1): 132-141. [Abstract] [PDF]
 
