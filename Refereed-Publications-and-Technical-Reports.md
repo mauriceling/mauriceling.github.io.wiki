@@ -64,46 +64,46 @@
 
 [21] Ling, MHT, Jean, A, Liao, D, Tew, BBY, Ho, S, Clancy, K. 2011. [[Integration of Standardized Cloning Methodologies and Sequence Handling to Support Synthetic Biology Studies.]] Third International Workshop on Bio-Design Automation (IWBDA). San Diego, California, USA.
 
-[20] Tahat, A, Ling, MHT. 2011. Mapping Relational Operations onto Hypergraph Model. The Python Papers 6(1): 4. [Abstract] [PDF]
+[20] Tahat, A, Ling, MHT. 2011. [[Mapping Relational Operations onto Hypergraph Model.]] The Python Papers 6(1): 4. [Abstract] [PDF]
 
 [19] Kuo, CJ, Ling, MHT, Hsu, CN. 2011. [Soft Tagging of Overlapping High Confidence Gene Mention Variants for
 Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/mauriceling_portfolio/wiki/Soft-Tagging-of-Overlapping-High-Confidence-Gene-Mention-Variants-for-Cross-Species-Full-Text-Gene-Normalization.) BMC Bioinformatics 12(Suppl 8):S6
 
-[18] Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. A Genetic Algorithm Framework Grounded in Biology. The Python Papers Source Codes 2: 6. [Abstract] [PDF] [Zipped Codes]
+[18] Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. [[A Genetic Algorithm Framework Grounded in Biology.]] The Python Papers Source Codes 2: 6.
 
 [17] Ling, MHT. 2010. [[Specifying the Behaviour of Python Programs: Language and Basic Examples.]] The Python Papers 5(2): 4. 
 
-[16] Chay, ZE, Ling, MHT. 2010. COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 2:3. [Abstract] [PDF] [Zipped Codes]
+[16] Chay, ZE, Ling, MHT. 2010. [[COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 2:3. [Abstract] [PDF] [Zipped Codes]
 
 [15] Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli. iConcept Journal of Computational and Mathematical Biology 1:1. [PDF]
 
-[14] Ling, MHT. 2010. COPADS, I: Distances Measures between Two Lists or Sets. The Python Papers Source Codes 2:2. [Abstract] [PDF] [Zipped Codes]
+[14] Ling, MHT. 2010. [[COPADS, I: Distances Measures between Two Lists or Sets.]] The Python Papers Source Codes 2:2.
 
-[13] Ng, YY and Ling, MHT. 2010. Electronic Laboratory Notebook on Web2Py Framework. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 7. [Abstract] [PDF]
+[13] Ng, YY and Ling, MHT. 2010. [[Electronic Laboratory Notebook on Web2Py Framework.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 7.
 
-[12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Bactome, I: Python in DNA Fingerprinting. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. [Abstract] [PDF] [Zipped Codes]
+[12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Bactome, I: Python in DNA Fingerprinting.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. 
 
 [11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. High Expression Stability of Microtubule Affinity Regulating Kinase 3(MARK3) Makes It a Reliable Reference Gene. IUBMB Life 62(3):200-203. [Abstract]
 
-[10] Ling, MHT. 2009. Understanding Mouse Lactogenesis by Transcriptomics and Literature Analysis. Doctor of Philosophy. Department of Zoology, The University of Melbourne, Australia. [Full Text]
+[10] Ling, MHT. 2009. [[Understanding Mouse Lactogenesis by Transcriptomics and Literature Analysis.]] Doctor of Philosophy. Department of Zoology, The University of Melbourne, Australia.
 
-[9] Kuo, CJ, Ling, MHT, Lin, KT, Hsu, CN. 2009. BIOADI: A Machine Learning Approach to Identify Abbreviations and Definitions in Biological Literature. BMC Bioinformatics 10(Suppl 15):S7. [Full Text] [PDF]
+[9] Kuo, CJ, Ling, MHT, Lin, KT, Hsu, CN. 2009. [[BIOADI: A Machine Learning Approach to Identify Abbreviations and Definitions in Biological Literature.]] BMC Bioinformatics 10(Suppl 15):S7.
 
-[8] Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. [Abstract] [PDF] [Zipped Codes]
+[8] Ling, MHT. 2009. [[Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 1:5.
 
-[7] Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. [Abstract] [PDF] [Zipped Codes]
+[7] Ling, MHT. 2009. [[Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform.]] The Python Papers Source Codes 1:4.
 
-[6] Ling, MHT, Lefevre, C, Nicholas, KR. 2008. Filtering Microarray Correlations by Statistical Literature Analysis Yields Potential Hypotheses for Lactation Research. The Python Papers 3(3): 4. [Abstract] [PDF]
+[6] Ling, MHT, Lefevre, C, Nicholas, KR. 2008. [[Filtering Microarray Correlations by Statistical Literature Analysis Yields Potential Hypotheses for Lactation Research.]] The Python Papers 3(3): 4.
 
-[5] Ling, MHT, Lefevre, C, Nicholas, KR. 2008. Parts-of-Speech Tagger Errors Do Not Necessarily Degrade Accuracy in Extracting Information from Biomedical Text. The Python Papers 3 (1): 65-80 [Abstract] [PDF]
+[5] Ling, MHT, Lefevre, C, Nicholas, KR. 2008. [[Parts-of-Speech Tagger Errors Do Not Necessarily Degrade Accuracy in Extracting Information from Biomedical Text.]] The Python Papers 3 (1): 65-80.
 
-[4] Ling, MHT, Lefevre, C, Nicholas, KR, Lin, F. 2007. Re-construction of Protein-Protein Interaction Pathways by Mining Subject-Verb-Objects Intermediates. In J.C. Ragapakse, B. Schmidt, and G. Volkert (Eds.), Proceedings of the Second IAPR Workshop on Pattern Recognition in Bioinformatics (PRIB 2007). Lecture Notes in Bioinformatics 4774. (pp. 286-299) Springer-Verlag. [Abstract] [PDF]
+[4] Ling, MHT, Lefevre, C, Nicholas, KR, Lin, F. 2007. [[Re-construction of Protein-Protein Interaction Pathways by Mining Subject-Verb-Objects Intermediates.]] In J.C. Ragapakse, B. Schmidt, and G. Volkert (Eds.), Proceedings of the Second IAPR Workshop on Pattern Recognition in Bioinformatics (PRIB 2007). Lecture Notes in Bioinformatics 4774. (pp. 286-299) Springer-Verlag.
 
-[3] Ling, MHT. 2007. Firebird Database Backup by Serialized Database Table Dump. The Python Papers 2 (1): 12-16. [Abstract] [PDF]
+[3] Ling, MHT. 2007. [[Firebird Database Backup by Serialized Database Table Dump.]] The Python Papers 2 (1): 12-16.
 
-[2] Ling, MHT. 2006. An Anthological Review of Research Utilizing MontyLingua, a Python-Based End-to-End Text Processor. The Python Papers 1 (1): 5-12. [Abstract] [PDF]
+[2] Ling, MHT. 2006. [[An Anthological Review of Research Utilizing MontyLingua, a Python-Based End-to-End Text Processor.]] The Python Papers 1 (1): 5-12.
 
-[1] Ling, MHT and So, CW. 2003. Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB). In Rubinstein, B. I. P., Chan, N. and Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45). [Abstract] [PDF] 
+[1] Ling, MHT and So, CW. 2003. [[Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB).]] In Rubinstein, B. I. P., Chan, N. and Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
 ## My Refereed Book Chapters
 
@@ -111,7 +111,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In Zhongming Zhao(ed). Sequence and Genome Analysis: Methods and Applications. iConcept Press Pty Ltd. [PDF]
 
-[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. Biomedical Literature Analysis: Current State and Challenges. In B.G. Kutais (ed). Internet Policies and Issues, Volume 7. Nova Science Publishers, Inc. [Abstract and References]
+[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In B.G. Kutais (ed). Internet Policies and Issues, Volume 7. Nova Science Publishers, Inc. [Abstract and References]
 
 ## My Monographs and Collections
 
@@ -122,9 +122,6 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 [M1] Ling, MHT and Li, MQA (ed). 2010. Proceedings of PyCon Asia-Pacific 2010. The Python Papers Monograph 2. [Proceedings]
 
 ## My Technical Reports
-
-
-	
 
 [TR16] Ling, MHT. 2016. The Bioinformaticist’s/Computational Biologist’s Laboratory. MOJ Proteomics and Bioinformatics 3(1): 00075. [PDF]
 
