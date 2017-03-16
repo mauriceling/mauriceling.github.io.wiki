@@ -31,7 +31,7 @@
 [13] [MapMan-Tobacco.rar](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/MapMan-Tobacco.rar) (2013)
 > Data set for Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
 
-[12] [NTGI.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/NTGI.zip)
+[12] [NTGI-part1.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/NTGI-part1.zip) and [NTGI-part2.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/NTGI-part2.zip)
 > Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465.
 
 [11] [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ragaraja-1.0.zip) (2012)
