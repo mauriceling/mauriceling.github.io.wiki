@@ -66,8 +66,8 @@
 
 [20] Tahat, A, Ling, MHT. 2011. Mapping Relational Operations onto Hypergraph Model. The Python Papers 6(1): 4. [Abstract] [PDF]
 
-[19] Kuo, CJ, Ling, MHT, Hsu, CN. 2011. [[Soft Tagging of Overlapping High Confidence Gene Mention Variants for
-Cross-Species Full-Text Gene Normalization.]] BMC Bioinformatics 12(Suppl 8):S6
+[19] Kuo, CJ, Ling, MHT, Hsu, CN. 2011. [Soft Tagging of Overlapping High Confidence Gene Mention Variants for
+Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/mauriceling_portfolio/wiki/Soft-Tagging-of-Overlapping-High-Confidence-Gene-Mention-Variants-for-Cross-Species-Full-Text-Gene-Normalization.) BMC Bioinformatics 12(Suppl 8):S6
 
 [18] Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. A Genetic Algorithm Framework Grounded in Biology. The Python Papers Source Codes 2: 6. [Abstract] [PDF] [Zipped Codes]
 
