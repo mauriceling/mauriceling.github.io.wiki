@@ -7,7 +7,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
 
 ## Research Portfolio
 * [[Statement of Research Interests]]
-* Theme 1: [[How Life Works The Rules of Biological Life on Earth]]
+* Theme 1: [[How Life Works - The Rules of Biological Life on Earth]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
     * [[Biological and Biomedical Database Catalog]]
     * [[Trove-like Classifiers for Database Catalog]]
