@@ -1,6 +1,6 @@
 [[Home]]
 
-[Curriculum Vitae]
+[Curriculum Vitae](https://github.com/mauriceling/mauriceling_portfolio/blob/master/maurice_resume.pdf)
 
 [[Professional Portfolio]]
 
