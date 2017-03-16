@@ -30,7 +30,7 @@
 
 [38] Ling, MHT. 2014. [[NotaLogger: Notarization Code Generator and Logging Service.]] The Python Papers 9: 2. 
 
-[37] Chen, KFQ, Ling, MHT. 2013. COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull. The Python Papers Source Codes 5: 2. [Abstract] [PDF] [Zipped Codes]
+[37] Chen, KFQ, Ling, MHT. 2013. [[COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.]] The Python Papers Source Codes 5: 2.
 
 [36] Koh, YZ, Ling, MHT. 2013. On the Liveliness of Artificial Life. iConcept Journal of Human-Level Intelligence 3: 1. [PDF]
 
