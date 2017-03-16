@@ -1,0 +1,3 @@
+[[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/167)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/167/176)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/167/177)]
+
+This paper extends previous work on the implementation of statistical tests as described by Kanji. A total of 8 Chi-square tests, 3 F-tests and 6 t-tests routines are implemented, bringing a total of 27 out of 100 tests implemented to date. 
