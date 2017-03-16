@@ -1,0 +1,1 @@
+[PDF](https://github.com/mauriceling/mauriceling_portfolio/blob/master/refereed_works/%5B21%5D%20Integration%20of%20Standardized%20Cloning%20Methodologies%20and%20Sequence%20Handling%20to%20Support%20Synthetic%20Biology%20Studies.pdf)
