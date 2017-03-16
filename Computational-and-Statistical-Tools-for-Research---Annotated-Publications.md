@@ -115,4 +115,4 @@ Cross-Species Full-Text Gene Normalization. BMC Bioinformatics 12(Suppl 8):S6. [
 
 > In this first article, the main features of TAPPS were described: (1) a thin platform with (2) a CLI-based, domain-specific command language where (3) all analytical functions are implemented as plugins. This results in a defined plugin system, which enables rapid prototyping and testing of analysis functions. This article also describes the architecture and implementation of TAPPS in a level of detail sufficient for interested developers to fork the code for further improvements.
 
-[32] Chay, ZE, Goh, BF, Ling, MHT. 2016. [PNet: A Python Library for Petri Net Modeling and Simulation.](https://github.com/mauriceling/mauriceling_portfolio/wiki/PNet---A-Python-Library-for-Petri-Net-Modeling-and-Simulation) Advances in Computer Science: an international journal 5(4): 24-30.
+[32] Chay, ZE, Goh, BF, Ling, MHT. 2016. [[PNet: A Python Library for Petri Net Modeling and Simulation.]] Advances in Computer Science: an international journal 5(4): 24-30.
