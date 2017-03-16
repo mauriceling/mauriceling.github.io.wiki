@@ -71,7 +71,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [18] Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. A Genetic Algorithm Framework Grounded in Biology. The Python Papers Source Codes 2: 6. [Abstract] [PDF] [Zipped Codes]
 
-[17] Ling, MHT. 2010. Specifying the Behaviour of Python Programs: Language and Basic Examples. The Python Papers 5(2): 4. [Abstract] [PDF]
+[17] Ling, MHT. 2010. [[Specifying the Behaviour of Python Programs: Language and Basic Examples.]] The Python Papers 5(2): 4. 
 
 [16] Chay, ZE, Ling, MHT. 2010. COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 2:3. [Abstract] [PDF] [Zipped Codes]
 
