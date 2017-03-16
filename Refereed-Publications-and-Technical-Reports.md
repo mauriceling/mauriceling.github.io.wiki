@@ -8,15 +8,15 @@
 
 [49] Chew, JS, Ling, MHT. 2016. [[TAPPS Release 1: Plugin-Extensible Platform for Technical Analysis and Applied Statistics.]] Advances in Computer Science: an international journal 5(1): 132-141.
 
-[48] Castillo, CFG, Chay ZE, Ling, MHT. 2015. Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance. MOJ Proteomics & Bioinformatics 2(2): 00039. [PDF]
+[48] Castillo, CFG, Chay ZE, Ling, MHT. 2015. [[Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] MOJ Proteomics & Bioinformatics 2(2): 00039.
 
-[47] Ling, MHT. 2014. Applications of Artificial Life and Digital Organisms in the Study of Genetic Evolution. Advances in Computer Science: an international journal 3(4): 107-112. [Abstract] [PDF]
+[47] Ling, MHT. 2014. [[Applications of Artificial Life and Digital Organisms in the Study of Genetic Evolution.]] Advances in Computer Science: an international journal 3(4): 107-112.
 
 [46] Keng, BMH, Chan, OYW, Ling, MHT. 2014. [[Codon Usage Bias is Evolutionarily Conserved.]] Asia Pacific Journal of Life Sciences 7(3): 233-242.
 
 [45] Ling, MHT, Poh, CL. 2014. [[A Predictor for Predicting Escherichia coli Transcriptome and the Effects of Gene Perturbations.]] BMC Bioinformatics 15: 140.
 
-[44] Castillo, CFG, Ling, MHT. 2014. Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance. BioMed Research International 2014, Article ID 648389. [Full Text] [PDF]
+[44] Castillo, CFG, Ling, MHT. 2014. [[Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance.]] BioMed Research International 2014, Article ID 648389.
 
 [43] Chan, OYW, Keng, BMH, Ling, MHT. 2014. [[Bactome III: OLIgonucleotide Variable Expression Ranker (OLIVER) 1.0, Tool for Identifying Suitable Reference (Invariant) Genes from Large Microarray Datasets.]] The Python Papers Source Codes 6: 2.
 
@@ -32,7 +32,7 @@
 
 [37] Chen, KFQ, Ling, MHT. 2013. [[COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.]] The Python Papers Source Codes 5: 2.
 
-[36] Koh, YZ, Ling, MHT. 2013. On the Liveliness of Artificial Life. iConcept Journal of Human-Level Intelligence 3: 1. [PDF]
+[36] Koh, YZ, Ling, MHT. 2013. [[On the Liveliness of Artificial Life.]] iConcept Journal of Human-Level Intelligence 3: 1.
 
 [35] Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. [[Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes.]] ISRN Bioinformatics 2013, Article ID 361321.
 
@@ -40,7 +40,7 @@
 
 [33] Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2013. [[Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks.]] Electronic Physician 5:576-581.
 
-[32] Ling, MHT. 2012. Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence. iConcept Journal of Human-Level Intelligence 2: 1. [PDF]
+[32] Ling, MHT. 2012. [[Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence.]] iConcept Journal of Human-Level Intelligence 2: 1.
 
 [31] Ling, MHT. 2012. [[Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).]] The Python Papers Source Codes 4: 2.
 
