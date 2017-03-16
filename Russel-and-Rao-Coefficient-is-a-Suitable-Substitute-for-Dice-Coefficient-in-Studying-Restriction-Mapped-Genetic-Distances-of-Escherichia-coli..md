@@ -1,0 +1,3 @@
+[[PDF](http://www.iconceptpress.com/download/paper/100814093032.pdf)]
+
+Dice coefficient (also known as Nei and Li coefficient) had been commonly used as a measure of genetic similarity from DNA fingerprints. This manuscript examines 19 other coefficients for its suitability. Our results suggest that Dennis, Fossum, Matching and Russel and Rao to work as well or better than Dice. Dennis, Matching and Fossum coefficients had highest discriminatory abilities but are limited by the lack of upper or lower boundaries. Russel and Rao coefficient is highly correlated with Dice coefficient (r2 = 0.998), with both higher and lower boundaries, suggesting that Russel and Rao coefficient can be used to substitute Dice coefficient in studying genetic distances in E. coli. 
