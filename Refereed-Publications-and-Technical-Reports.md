@@ -42,7 +42,7 @@
 
 [32] Ling, MHT. 2012. Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence. iConcept Journal of Human-Level Intelligence 2: 1. [PDF]
 
-[31] Ling, MHT. 2012. Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE). The Python Papers Source Codes 4: 2. [Abstract] [PDF] [Zipped Codes]
+[31] Ling, MHT. 2012. [[Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).]] The Python Papers Source Codes 4: 2.
 
 [30] Ling, MHT. 2012. An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy. The Python Papers 7: 5. [Abstract] [PDF]
 
