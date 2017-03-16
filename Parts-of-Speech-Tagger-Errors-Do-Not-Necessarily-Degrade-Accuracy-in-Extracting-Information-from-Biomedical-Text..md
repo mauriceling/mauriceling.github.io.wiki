@@ -1,0 +1,3 @@
+[[Abstract](http://arxiv.org/abs/0804.0317)] [[PDF](http://arxiv.org/pdf/0804.0317)]
+
+This manuscript attempts to find out the reason why an un-adapted text processor can perform comparably to adapted tools. It was found that although an un-adapted text processor's parts-of-speech (POS) tagging accuracy is lower than specialized tools, it has minimal effect on the transformation to subject-verb-object structures due to complementary POS tag use in shallow parsing (breaking down sentences into phrases); thus, supporting our previous findings.
