@@ -8,11 +8,11 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
 ## Research Portfolio
 * [[Statement of Research Interests]]
 * Theme 1: [[How Life Works - The Rules of Biological Life on Earth]]
-    * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Works%3F-Annotated-Publications)
+    * [Annotated Publications](https://github.com/mauriceling/mauriceling_portfolio/wiki/How-Life-Works---Annotated-publications)
     * [[Biological and Biomedical Database Catalog]]
     * [[Trove-like Classifiers for Database Catalog]]
-* Theme 2: [[How Life Can Be? The Alternate World of Artificial Lives and Intelligences]]
-    * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
+* Theme 2: [[How Life Can Be - The Alternate World of Artificial Lives and Intelligences]]
+    * [Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be---Annotated-Publications)
     * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
 * Theme 3: [[Computational and Statistical Tools for Research]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research---Annotated-Publications)
