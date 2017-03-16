@@ -83,7 +83,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Bactome, I: Python in DNA Fingerprinting.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. 
 
-[11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. [[High Expression Stability of Microtubule Affinity Regulating Kinase 3(MARK3) Makes It a Reliable Reference Gene.]] IUBMB Life 62(3):200-203.
+[11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. [[High Expression Stability of Microtubule Affinity Regulating Kinase 3 (MARK3) Makes It a Reliable Reference Gene.]] IUBMB Life 62(3):200-203.
 
 [10] Ling, MHT. 2009. [[Understanding Mouse Lactogenesis by Transcriptomics and Literature Analysis.]] Doctor of Philosophy. Department of Zoology, The University of Melbourne, Australia.
 
