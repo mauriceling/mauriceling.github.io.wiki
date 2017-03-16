@@ -1,0 +1,3 @@
+[[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253/224)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253/225)]
+
+This manuscript illustrates the implementation and testing of eight statistical distributions, namely Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull distribution, where each distribution consists of three common functions – Probability Density Function (PDF), Cumulative Density Function (CDF) and the inverse of CDF (inverseCDF). These codes had been incorporated into COPADS codebase (https://github.com/copads/copads) are licensed under Lesser General Public Licence version 3.
