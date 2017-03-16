@@ -28,7 +28,7 @@
 
 [39] Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727. [Abstract] [PDF] [Application Download]
 
-[38] Ling, MHT. 2014. NotaLogger: Notarization Code Generator and Logging Service. The Python Papers 9: 2. [Abstract] [PDF] [Web Application]
+[38] Ling, MHT. 2014. [[NotaLogger: Notarization Code Generator and Logging Service.]] The Python Papers 9: 2. 
 
 [37] Chen, KFQ, Ling, MHT. 2013. COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull. The Python Papers Source Codes 5: 2. [Abstract] [PDF] [Zipped Codes]
 
