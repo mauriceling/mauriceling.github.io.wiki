@@ -12,9 +12,9 @@
 
 [47] Ling, MHT. 2014. Applications of Artificial Life and Digital Organisms in the Study of Genetic Evolution. Advances in Computer Science: an international journal 3(4): 107-112. [Abstract] [PDF]
 
-[46] Keng, BMH, Chan, OYW, Ling, MHT. 2014. Codon Usage Bias is Evolutionarily Conserved. Asia Pacific Journal of Life Sciences 7(3): 233-242. [Abstract and References]
+[46] Keng, BMH, Chan, OYW, Ling, MHT. 2014. [[Codon Usage Bias is Evolutionarily Conserved.]] Asia Pacific Journal of Life Sciences 7(3): 233-242.
 
-[45] Ling, MHT, Poh, CL. 2014. A Predictor for Predicting Escherichia coli Transcriptome and the Effects of Gene Perturbations. BMC Bioinformatics 15: 140. [Full Text] [PDF] [Supplementary Materials]
+[45] Ling, MHT, Poh, CL. 2014. [[A Predictor for Predicting Escherichia coli Transcriptome and the Effects of Gene Perturbations.]] BMC Bioinformatics 15: 140.
 
 [44] Castillo, CFG, Ling, MHT. 2014. Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance. BioMed Research International 2014, Article ID 648389. [Full Text] [PDF]
 
@@ -22,11 +22,11 @@
 
 [42] Koh, YZ, Ling, MHT. 2014. [[Catalog of Biological and Biomedical Databases Published in 2013.]] iConcept Journal of Computational and Mathematical Biology 3: 3.
 
-[41] Loo, BZL, Low, SXZ, Aw, ZQ, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2014. Escherichia coli ATCC 8739 Adapts Specifically to Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Prolonged Stress. Asia Pacific Journal of Life Sciences 7(3): 243-258. [Abstract and References]
+[41] Loo, BZL, Low, SXZ, Aw, ZQ, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2014. [[Escherichia coli ATCC 8739 Adapts Specifically to Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Prolonged Stress.]] Asia Pacific Journal of Life Sciences 7(3): 243-258.
 
 [40] Castillo, CFG, Ling, MHT. 2014. [[Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.]] Advances in Computer Science: an International Journal 3(1): 44-50.
 
-[39] Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727. [Abstract] [PDF] [Application Download]
+[39] Chan, OYW, Keng, BMH, Ling, MHT. 2014. [[Correlation and Variation Based Method for Reference Genes Identification from Large Datasets.]] Electronic Physician 6(1): 719-727.
 
 [38] Ling, MHT. 2014. [[NotaLogger: Notarization Code Generator and Logging Service.]] The Python Papers 9: 2. 
 
@@ -34,11 +34,11 @@
 
 [36] Koh, YZ, Ling, MHT. 2013. On the Liveliness of Artificial Life. iConcept Journal of Human-Level Intelligence 3: 1. [PDF]
 
-[35] Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes. ISRN Bioinformatics 2013, Article ID 361321. [Full Text] [PDF]
+[35] Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. [[Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes.]] ISRN Bioinformatics 2013, Article ID 361321.
 
-[34] Ling, MHT, Ban, Y, Wen, H, Wang, SM, Ge, SX. 2013. Conserved Expression of Natural Antisense Transcripts in Mammals. BMC Genomics 14(1): 243. [Abstract] [Full Text] [PDF] [Supplementary Materials] [Microarray Dataset]
+[34] Ling, MHT, Ban, Y, Wen, H, Wang, SM, Ge, SX. 2013. [[Conserved Expression of Natural Antisense Transcripts in Mammals.]] BMC Genomics 14(1): 243.
 
-[33] Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2013. Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks. Electronic Physician 5:576-581. [PDF]
+[33] Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2013. [[Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks.]] Electronic Physician 5:576-581.
 
 [32] Ling, MHT. 2012. Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence. iConcept Journal of Human-Level Intelligence 2: 1. [PDF]
 
@@ -46,19 +46,19 @@
 
 [30] Ling, MHT. 2012. [[An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy.]] The Python Papers 7: 5.
 
-[29] Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl. Electronic Physician 4(3): 527-535. [PDF]
+[29] Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. [[Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl.]] Electronic Physician 4(3): 527-535.
 
-[28] How, JA, Lim, JZR, Goh, DJW, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2013. Adaptation of Escherichia coli ATCC 8739 to 11% NaCl. Dataset Papers in Biology 2013, Article ID 219095. [Full Text] [Dataset]
+[28] How, JA, Lim, JZR, Goh, DJW, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2013. [[Adaptation of Escherichia coli ATCC 8739 to 11% NaCl.]] Dataset Papers in Biology 2013, Article ID 219095.
 
-[27] Ling, MHT , Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. Extending MapMan Ontology to Tobacco for Visualization of Gene Expression. Dataset Papers in Biology 2013, Article ID 706465. [Abstract] [Full Text] [Dataset]
+[27] Ling, MHT , Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. [[Extending MapMan Ontology to Tobacco for Visualization of Gene Expression.]] Dataset Papers in Biology 2013, Article ID 706465.
 
-[26] Lee, CH, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Escherichia coli ATCC 8739 Adapts to the Presence of Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Extended Culture. ISRN Microbiology 2012, Article ID 965356. [Full Text] [PDF]
+[26] Lee, CH, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. [[Escherichia coli ATCC 8739 Adapts to the Presence of Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Extended Culture.]] ISRN Microbiology 2012, Article ID 965356.
 
-[25] Dundas, JB, Ling, MHT. 2012. Reference Genes for Measuring mRNA Expression. Theory in Biosciences 131: 215-223. [Abstract] [Full Text]
+[25] Dundas, JB, Ling, MHT. 2012. [[Reference Genes for Measuring mRNA Expression.]] Theory in Biosciences 131: 215-223.
 
-[24] Too, IHK, Ling, MHT. 2012. Signal Peptidase Complex Subunit 1 (SPCS1) and Hydroxyacyl-CoA Dehydrogenase Beta Subunit (HADHB) are Suitable Reference Genes in Human Lungs. ISRN Bioinformatics 2012, Article ID 790452. [Full Text] [PDF]
+[24] Too, IHK, Ling, MHT. 2012. [[Signal Peptidase Complex Subunit 1 (SPCS1) and Hydroxyacyl-CoA Dehydrogenase Beta Subunit (HADHB) are Suitable Reference Genes in Human Lungs.]] ISRN Bioinformatics 2012, Article ID 790452.
 
-[23] Heng, SSJ, Chan, OYW, Keng, BMH, Ling, MHT. 2011. Glucan biosynthesis protein G (mdoG) is a Suitable Reference Gene in Escherichia coli K-12. ISRN Microbiology 2011, Article ID 469053. [Full Text] [PDF]
+[23] Heng, SSJ, Chan, OYW, Keng, BMH, Ling, MHT. 2011. [[Glucan biosynthesis protein G (mdoG) is a Suitable Reference Gene in Escherichia coli K-12.]] ISRN Microbiology 2011, Article ID 469053.
 
 [22] Ling, MHT. 2011. [[Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.]] The Python Papers Source Codes 3: 3.
 
@@ -73,9 +73,9 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [17] Ling, MHT. 2010. [[Specifying the Behaviour of Python Programs: Language and Basic Examples.]] The Python Papers 5(2): 4. 
 
-[16] Chay, ZE, Ling, MHT. 2010. [[COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 2:3. [Abstract] [PDF] [Zipped Codes]
+[16] Chay, ZE, Ling, MHT. 2010. [[COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 2:3.
 
-[15] Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli. iConcept Journal of Computational and Mathematical Biology 1:1. [PDF]
+[15] Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli.]] iConcept Journal of Computational and Mathematical Biology 1:1.
 
 [14] Ling, MHT. 2010. [[COPADS, I: Distances Measures between Two Lists or Sets.]] The Python Papers Source Codes 2:2.
 
@@ -83,7 +83,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Bactome, I: Python in DNA Fingerprinting.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. 
 
-[11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. High Expression Stability of Microtubule Affinity Regulating Kinase 3(MARK3) Makes It a Reliable Reference Gene. IUBMB Life 62(3):200-203. [Abstract]
+[11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. [[High Expression Stability of Microtubule Affinity Regulating Kinase 3(MARK3) Makes It a Reliable Reference Gene.]] IUBMB Life 62(3):200-203.
 
 [10] Ling, MHT. 2009. [[Understanding Mouse Lactogenesis by Transcriptomics and Literature Analysis.]] Doctor of Philosophy. Department of Zoology, The University of Melbourne, Australia.
 
@@ -107,7 +107,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. Identification of Reference Genes by Meta-Microarray Analyses. James V. Rogers (ed), Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc. [Abstract and References]
+[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In James V. Rogers (ed), Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc.
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In Zhongming Zhao(ed). Sequence and Genome Analysis: Methods and Applications. iConcept Press Pty Ltd. [PDF]
 
