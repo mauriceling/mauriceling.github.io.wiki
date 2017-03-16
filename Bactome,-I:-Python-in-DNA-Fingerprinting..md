@@ -1,0 +1,3 @@
+[[Abstract](http://ojs.pythonpapers.org/index.php/tpp/article/view/183/164)] [[PDF](http://ojs.pythonpapers.org/index.php/tpp/article/view/183/164)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tpp/article/view/183/170)]
+
+Bactome is a set of functions created for our analysis of DNA fingerprints. This includes functions to find suitable primers for PCR-based DNA fingerprinting given a known genome, determine restriction digestion profile, and analyse the resulting DNA fingerprint features as migration distance of the bands in gel electrophoresis. 
