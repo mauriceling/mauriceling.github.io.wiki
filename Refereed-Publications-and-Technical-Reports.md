@@ -60,7 +60,7 @@
 
 [23] Heng, SSJ, Chan, OYW, Keng, BMH, Ling, MHT. 2011. Glucan biosynthesis protein G (mdoG) is a Suitable Reference Gene in Escherichia coli K-12. ISRN Microbiology 2011, Article ID 469053. [Full Text] [PDF]
 
-[22] Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3. [Abstract] [PDF] [Zipped Codes]
+[22] Ling, MHT. 2011. [[Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.]] The Python Papers Source Codes 3: 3.
 
 [21] Ling, MHT, Jean, A, Liao, D, Tew, BBY, Ho, S, Clancy, K. 2011. [[Integration of Standardized Cloning Methodologies and Sequence Handling to Support Synthetic Biology Studies.]] Third International Workshop on Bio-Design Automation (IWBDA). San Diego, California, USA.
 
