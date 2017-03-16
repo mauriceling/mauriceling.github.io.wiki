@@ -24,7 +24,7 @@
 
 [41] Loo, BZL, Low, SXZ, Aw, ZQ, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2014. Escherichia coli ATCC 8739 Adapts Specifically to Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Prolonged Stress. Asia Pacific Journal of Life Sciences 7(3): 243-258. [Abstract and References]
 
-[40] Castillo, CFG, Ling, MHT. 2014. Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution. Advances in Computer Science: an international journal 3(1): 44-50. [Abstract] [PDF] [Release]
+[40] Castillo, CFG, Ling, MHT. 2014. [[Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.]] Advances in Computer Science: an International Journal 3(1): 44-50.
 
 [39] Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727. [Abstract] [PDF] [Application Download]
 
