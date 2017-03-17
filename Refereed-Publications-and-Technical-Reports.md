@@ -123,11 +123,11 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Technical Reports
 
-[TR16] Ling, MHT. 2016. The Bioinformaticist’s/Computational Biologist’s Laboratory. MOJ Proteomics and Bioinformatics 3(1): 00075. [PDF]
+[TR16] Ling, MHT. 2016. The Bioinformaticist’s/Computational Biologist’s Laboratory. MOJ Proteomics and Bioinformatics 3(1): 00075. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR16%5D%20Computational%20Biologist's%20Laboratory.pdf)]
 
 [TR15] Castillo, CFG, Ling, MHT. 2015. Improved Implementation of Digital Organism Simulation Environment (DOSE Version 1.0.4). Colossus Technologies LLP Technical Report Number 001.
 
-[TR14] Dundas, J, Ling, MHT. 2011. Higher Level Intelligence in Machines. iConcept Journal of Human-Level Intelligence, 2: 2. (An editorial) [PDF]
+[TR14] Dundas, J, Ling, MHT. 2011. Higher Level Intelligence in Machines. iConcept Journal of Human-Level Intelligence, 2: 2. (An editorial) [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR14%5D%20Higher%20Level%20Intelligence%20in%20Machines.pdf)]
 
 [TR13] Heng, SSJ, Chan, OYW, Keng, BMH, Ling, MHT. 2011. Identifying Invariant Genes in Escherichia coli. Proceedings of the 17th Youth Science Conference. Singapore.
 
@@ -135,15 +135,15 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [TR11] Keong, BY, Leong, APH, Weng, JY, Ling, MHT. 2011. Qualitative Study on the Dietary, Exercise and Rest Patterns on Mid-Late Teenagers Specialist Diploma in Nutrition and Health Promotion Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore.
 
-[TR10] Aw, ZQ, Low, SXZ, Loo, BZL, Ling, MHT. 2011. Adaptive Evolution of Escherichia coli: Fitness and Genetic Changes beyond 100th Passage. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [Full Text]
+[TR10] Aw, ZQ, Low, SXZ, Loo, BZL, Ling, MHT. 2011. Adaptive Evolution of Escherichia coli: Fitness and Genetic Changes beyond 100th Passage. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR10%5D%20Evolution%20of%20E%20coli%20-%20beyond%20100%20passages.pdf)]
 
-[TR9] Lim, JZR, Goh, DJW, How, JA, Ling, MHT. 2011. Adaptive Evolution of Escherichia coli: Growth Kinetics and Genetic Changes from 2 to 10% Halophilzation. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [Full Text]
+[TR9] Lim, JZR, Goh, DJW, How, JA, Ling, MHT. 2011. Adaptive Evolution of Escherichia coli: Growth Kinetics and Genetic Changes from 2 to 10% Halophilzation. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR9%5D%202-10%25%20halophilization.pdf)]
 
 [TR8] Chu, QH, Lin, YJ, Ang, EJG, Ling, MHT. 2010. Identification of Transcriptional Invariant Genes in Mouse Endocrine Glands from Microarray Data. Proceedings of the 16th Youth Science Conference. Singapore.
 
 [TR7] Ling, MHT. 2010. Lecturer's Personal Website is a Tool for Improving Lecturer-Students' Rapport. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore.
 
-[TR6] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Evolution Characterization of Escherichia coli using RFLP DNA Fingerprinting. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [Full Text]
+[TR6] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Evolution Characterization of Escherichia coli using RFLP DNA Fingerprinting. Diploma in Biotechnology Final Year Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR6%5D%20Evolution%20of%20E%20coli%20-%20first%2070%20passages.pdf)]
 
 [TR5] Teo, DCT, Lee, NFL, Tham, CCF, Ling, MHT. 2010. Health Benefits of the Sun and Yang Styles of Tai Chi : A Questionnaire Study. Specialist Diploma in Nutrition and Health Promotion Project. School of Chemical and Life Sciences, Singapore Polytechnic, Singapore.
 
