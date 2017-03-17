@@ -5,7 +5,7 @@
 > Data set for Castillo, CFG, Chay ZE, Ling, MHT. 2015. [[Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] MOJ Proteomics & Bioinformatics 2(2): 00039.
 
 [21] [resistance_no_cost.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/resistance_no_cost.xlsx) (2014)
-> Data set for Castillo, CFG, Ling, MHT. 2014. [[Resistant Traits in Digital Organisms Do Not Revert Pre-Selection Status despite Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] BioMed Research International 2014, Article ID 648389.
+> Data set for Castillo, CFG, Ling, MHT. 2014. [[Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance.]] BioMed Research International 2014, Article ID 648389.
 
 [20] [migration_heterozygosity.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/migration_heterozygosity.zip) (2014)
 > Data set for Castillo, CFG, Ling, MHT. 2014. [[Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.]] Advances in Computer Science: an International Journal 3(1): 44-50.
