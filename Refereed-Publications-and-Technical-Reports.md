@@ -64,7 +64,7 @@
 
 [21] Ling, MHT, Jean, A, Liao, D, Tew, BBY, Ho, S, Clancy, K. 2011. [[Integration of Standardized Cloning Methodologies and Sequence Handling to Support Synthetic Biology Studies.]] Third International Workshop on Bio-Design Automation (IWBDA). San Diego, California, USA.
 
-[20] Tahat, A, Ling, MHT. 2011. [[Mapping Relational Operations onto Hypergraph Model.]] The Python Papers 6(1): 4. [Abstract] [PDF]
+[20] Tahat, A, Ling, MHT. 2011. [[Mapping Relational Operations onto Hypergraph Model.]] The Python Papers 6(1): 4.
 
 [19] Kuo, CJ, Ling, MHT, Hsu, CN. 2011. [Soft Tagging of Overlapping High Confidence Gene Mention Variants for
 Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/mauriceling_portfolio/wiki/Soft-Tagging-of-Overlapping-High-Confidence-Gene-Mention-Variants-for-Cross-Species-Full-Text-Gene-Normalization.) BMC Bioinformatics 12(Suppl 8):S6
