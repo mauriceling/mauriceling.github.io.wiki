@@ -1,3 +1,7 @@
-[[PDF](http://www.iconceptpress.com/download/paper/100814093032.pdf)]
+**Citation:** Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli. iConcept Journal of Computational and Mathematical Biology 1:1.
+
+Link to [[Abstract](https://www.iconceptpress.com/journal/computational-and-mathematical-biology/article/?id=1008000063)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B15%5D%20Russel_and_Rao_substitute_Dice_in_Restriction_Mapping.pdf)] and [[Data set](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Russel-Rao-RFLP.xlsx)] in my own archive.
 
 Dice coefficient (also known as Nei and Li coefficient) had been commonly used as a measure of genetic similarity from DNA fingerprints. This manuscript examines 19 other coefficients for its suitability. Our results suggest that Dennis, Fossum, Matching and Russel and Rao to work as well or better than Dice. Dennis, Matching and Fossum coefficients had highest discriminatory abilities but are limited by the lack of upper or lower boundaries. Russel and Rao coefficient is highly correlated with Dice coefficient (r2 = 0.998), with both higher and lower boundaries, suggesting that Russel and Rao coefficient can be used to substitute Dice coefficient in studying genetic distances in E. coli. 
