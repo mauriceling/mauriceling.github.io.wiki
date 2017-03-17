@@ -1,3 +1,7 @@
-[[PDF](http://www.ephysician.ir/2012/527-535.pdf)]
+**Citation:** Goh, DJW, How, JA, Lim, JZR, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Gradual and Step-wise Halophilization Enables Escherichia coli ATCC 8739 to Adapt to 11% NaCl. Electronic Physician 4(3): 527-535.
+
+Link to [[PDF](http://www.ephysician.ir/2012/527-535.pdf)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B29%5D%20Gradual%20and%20Step-wise%20Halophilization%20Enables%20Escherichia%20coli%20ATCC%208739%20to%20Adapt%20to%2011%25%20NaCl.pdf)] in my own archive.
 
 E. coli is a non-halophilic microbe and is used to indicate faecal contamination. Salt (sodium chloride, NaCl) is a common food additive and is used in preservatives to counter microbial growth. Previous studies had shown that pathogenic E. coli has a higher salt tolerance than non-pathogenic E. coli. The effect of how E. coli interacts with the salt present in the human diet is under-studied. Thus, it is important to investigate this relationship. In this study, we observed the genetic changes and growth kinetics of E. coli ATCC 8739 under 3% - 11% NaCl over 80 passages. Growth kinetics was estimated by generation time, cell density and minimum inhibitory concentration (MIC) of NaCl. Our results suggested that E. coli was able to adapt from 1% NaCl to 11% NaCl with an increment of 1% NaCl per month. Our MIC results suggested that E. coli was able to grow at NaCl concentration of more than 7.5% based on the Area under Curve (AUC) from 5% at passage 44 (cultured in 5% NaCl) to 13% at passage 72 (cultured at 7% NaCl). We conclude that E. coli ATCC 8739 can be adapted to grow in 11% NaCl by incremental adaptation. 
