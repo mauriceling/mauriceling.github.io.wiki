@@ -2,6 +2,6 @@
 
 Link to [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/261/pdf)], [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/261/234)] and [[Application Download](http://sourceforge.net/projects/bactome/files/OLIVER/OLIVER_1.zip/download)].
 
-Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B43%5D%20OLIVER.pdf)]], [[Zipped Codes](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B43%5D%20OLIVER%201.0%20zipped%20codes.zip)] and [[Application Download](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/OLIVER_1.zip)] in my own archive. 
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B43%5D%20OLIVER.pdf)], [[Zipped Codes](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B43%5D%20OLIVER%201.0%20zipped%20codes.zip)] and [[Application Download](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/OLIVER_1.zip)] in my own archive. 
 
 This manuscript documents the implemetation for OLIgonucleotide Variable Expression Ranker (OLIVER) as described in Chan et al. (2014), which can be downloaded from http://sourceforge.net/projects/bactome/files/OLIVER/OLIVER_1.zip. These codes are licensed under GNU General Public License version 3 for academic and non-for-profit use.
