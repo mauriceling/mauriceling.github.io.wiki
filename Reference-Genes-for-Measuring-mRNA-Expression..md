@@ -1,3 +1,7 @@
-[[Abstract](http://www.ncbi.nlm.nih.gov/pubmed/22588998)] [[Full Text](http://www.springerlink.com/content/r1232k61171542n2/fulltext.pdf)]
+**Citation:** Dundas, JB, Ling, MHT. 2012. Reference Genes for Measuring mRNA Expression. Theory in Biosciences 131: 215-223.
+
+Link to [[Abstract](http://www.ncbi.nlm.nih.gov/pubmed/22588998)] and [[Full Text](http://www.springerlink.com/content/r1232k61171542n2/fulltext.pdf)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B25%5D%20Reference%20genes%20for%20measuring%20mRNA%20expression.pdf)] in my own archive.
 
 The aim of this review is to find answers to some of the questions surrounding reference genes and their reliability for quantitative experiments. Reference genes are assumed to be at a constant expression level, over a range of conditions such as temperature. These genes, such as GADPH and beta-actin, are used extensively for gene expression studies using techniques like quantitative PCR. There have been several studies carried out on identifying reference genes. However, a lot of evidence indicates issues to the general suitability of these genes. Recent studies had shown that different factors, including the environment and methods, play an important role in changing the expression levels of the reference genes. Thus, we conclude that there is no reference gene that can deemed suitable for all the experimental conditions. In addition, we believe that every experiment will require the scientific evaluation and selection of the best candidate gene for use as a reference gene in order to obtain reliable scientific results. 
