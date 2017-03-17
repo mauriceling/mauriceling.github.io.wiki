@@ -1,3 +1,9 @@
-[[Full Text](http://www.hindawi.com/dpis/biology/2013/219095/)] [[Dataset](http://maurice.vodien.com/datasets/ECO-halophilization.zip)]
+**Citation:** How, JA, Lim, JZR, Goh, DJW, NG, WC, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2013. Adaptation of Escherichia coli ATCC 8739 to 11% NaCl. Dataset Papers in Biology 2013, Article ID 219095.
+
+Link to [[Full Text](https://www.hindawi.com/journals/dpis/2013/219095/)], [[PDF](http://downloads.hindawi.com/journals/dpis/2013/219095.pdf)] and [[Data set](https://www.hindawi.com/journals/dpis/2013/219095/dataset/].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B28%5D%20Adaptation%20of%20Escherichia%20coli%20ATCC%208739%20to%2011%25%20NaCl.pdf)] and [[Data set](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ECO-halophilization.zip)] in my own archive.
 
 This manuscript describes and provides the raw data used in the halophilization project (Goh et al., 2012). 
+
+Escherichia coli (E. coli) is a nonhalophilic microbe and used to indicate faecal contamination. Salt (sodium chloride, NaCl) is a common food additive and is used in preservatives to encounter microbial growth. The effect of how E. coli interacts with the salt present in the human diet is unclear. Thus, it is important to investigate this relationship. In order to adapt and survive the changes in the environment, E. coli may undergo halophilization. In this study, we observed the genetic changes and growth kinetics of E. coli ATCC 8739 under 3%–11% NaCl over 80 passages. Our results suggest that E. coli adapted to 1% increase in NaCl every month with a successful adaptation to 11% NaCl. Gram staining and PCR/RFLP showed that the cultures are Gram negative and the DNA profiles of all 4 replicates to be similar, suggesting that the cultures had not been contaminated.
