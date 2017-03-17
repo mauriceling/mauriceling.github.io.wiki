@@ -1,4 +1,4 @@
-*Citation:** Ng, YY and Ling, MHT. 2010. Electronic Laboratory Notebook on Web2Py Framework. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 7.
+**Citation:** Ng, YY and Ling, MHT. 2010. Electronic Laboratory Notebook on Web2Py Framework. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 7.
 
 Link to [[Abstract](http://ojs.pythonpapers.org/index.php/tpp/article/view/184)] and [[PDF](http://ojs.pythonpapers.org/index.php/tpp/article/view/184/165)].
 
