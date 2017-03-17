@@ -1,3 +1,7 @@
-[[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/203)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/204)]
+**Citation:** Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3.
+
+Link to [[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234)], [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/203)] and [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/234/204)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B22%5D%20Bactome%20II%20-%20Gene%20Ontology%20Over-representation.pdf)] and [[Zipped codes](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Bactome-II.zip)] in my own archive.
 
 Microarray is an experimental tool that allows for the screening of several thousand genes in a single experiment and the analysis of which often requires mapping onto biological processes. This allows for the examination of processes that are over-represented. A number of tools have been developed but each differed in terms of organisms that can be analyzed. Gene Ontology website has a list of up-to-date annotation files for different organisms that can be used for over-representation analysis. Each file maps each gene of the organism to its ontological terms. It is a simple tool that allows users to use the up-to-date annotation files to generate the expected and observed counts for each GO identifier (GO ID) from a given gene list for further statistical analyses. 
