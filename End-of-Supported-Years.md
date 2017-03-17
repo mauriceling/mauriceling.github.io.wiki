@@ -10,7 +10,7 @@ Ten months of work <br>
 Ten thousand speak the tales <br>
  <br>      
 End at that <br>
-Thirty since first step <br>    
+Thirty since first step <br>
 Waging again  <br>
 Seems always with buckets of pain <br>
 Emotions wrecked <br>
