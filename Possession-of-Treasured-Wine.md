@@ -1,38 +1,70 @@
-`Sixty lunars of my years`
-`With friends I thought so dear`
-`Hoping the forged bonds can stay the ages`
-`But a mere stone throws off gauges`
+Sixty lunars of my years
 
-`On that day of eleven`
-`Writing scrolls upon heated head`
-`That I drop in rolls`
-`That in fate I seal`
-`To find in zeal`
+With friends I thought so dear
 
-`Thrown through shuttle`
-`Agonizing tears across flutter`
-`Waving hands to thyness above`
-`Coldness cuts I feel alone`
+Hoping the forged bonds can stay the ages
 
-`Sheering sleepless nights I thought`
-`For all the pain sustained`
-`Like sleeping on rose bed`
-`Pushing beneath thorns me bled`
-`In slain`
-`Stepping onto solemn lane`
-`Forgoing the slainful dust`
-`I mount on with new bust`
-`Welcome the warmth amist joyous tears`
-`Bathing me heart in deep sea`
-`Of cherished love`
-`Of joy`
+But a mere stone throws off gauges
 
-`Asking providence`
-`What true friends might be`
-`As the old man say`
-`They are like treasured old wine`
-`To be savoured in pleasure`
-`For it will tend your wounds in leisure`
+
+On that day of eleven
+
+Writing scrolls upon heated head
+
+That I drop in rolls
+
+That in fate I seal
+
+To find in zeal
+
+
+Thrown through shuttle
+
+Agonizing tears across flutter
+
+Waving hands to thyness above
+
+Coldness cuts I feel alone
+
+
+Sheering sleepless nights I thought
+
+For all the pain sustained
+
+Like sleeping on rose bed
+
+Pushing beneath thorns me bled
+
+
+In slain
+
+Stepping onto solemn lane
+
+Forgoing the slainful dust
+
+I mount on with new bust
+
+Welcome the warmth amist joyous tears
+
+Bathing me heart in deep sea
+
+Of cherished love
+
+Of joy
+
+
+Asking providence
+
+What true friends might be
+
+As the old man say
+
+They are like treasured old wine
+
+To be savoured in pleasure
+
+For it will tend your wounds in leisure
+
 `-- 02/02/99`
 
 **Commentary**
