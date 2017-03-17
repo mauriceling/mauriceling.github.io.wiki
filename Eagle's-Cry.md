@@ -29,7 +29,7 @@ Chained eagle is just a dead man <br>
  <br>
 **Commentary**
 
-These two poems are analogous duets of each other, in the sense that they speaks of opposite emotional tones. The emotional-existential extremeties of a youthful "great man" are imposed on two animals of majesty, the lion and the eagle.
+These two poems ([[Joy of Lion]] and [[Eagle's Cry]]) are analogous duets of each other, in the sense that they speaks of opposite emotional tones. The emotional-existential extremeties of a youthful "great man" are imposed on two animals of majesty, the lion and the eagle.
 
 The lion sets to enjoy the glamour of being in high places, the envious eyes of many sighting him. To many, a lion's achievements only exist in dreams, never attainable......
 
