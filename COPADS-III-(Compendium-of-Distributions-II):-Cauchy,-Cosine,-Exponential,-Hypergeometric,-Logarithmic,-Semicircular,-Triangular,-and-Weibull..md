@@ -2,6 +2,6 @@
 
 Link to [[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253)], [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253/224)] and [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/253/225)].
 
-Here is a permanent link to this [[PDF]https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B37%5D%20COPADS%20III%20-%20Compendium%20of%20Distributions%20II.pdf)] and [[Zipped Codes](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-III.zip)] in my own archive.
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B37%5D%20COPADS%20III%20-%20Compendium%20of%20Distributions%20II.pdf)] and [[Zipped Codes](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-III.zip)] in my own archive.
 
 This manuscript illustrates the implementation and testing of eight statistical distributions, namely Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull distribution, where each distribution consists of three common functions – Probability Density Function (PDF), Cumulative Density Function (CDF) and the inverse of CDF (inverseCDF). These codes had been incorporated into COPADS codebase (https://github.com/copads/copads) are licensed under Lesser General Public Licence version 3.
