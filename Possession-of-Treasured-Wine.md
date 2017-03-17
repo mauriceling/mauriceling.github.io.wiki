@@ -1,68 +1,40 @@
 Sixty lunars of my years <br>
-With friends I thought so dear
-Hoping the forged bonds can stay the ages
-But a mere stone throws off gauges
-
-
-On that day of eleven
-
-Writing scrolls upon heated head
-
-That I drop in rolls
-
-That in fate I seal
-
-To find in zeal
-
-
-Thrown through shuttle
-
-Agonizing tears across flutter
-
-Waving hands to thyness above
-
-Coldness cuts I feel alone
-
-
-Sheering sleepless nights I thought
-
-For all the pain sustained
-
-Like sleeping on rose bed
-
-Pushing beneath thorns me bled
-
-
-In slain
-
-Stepping onto solemn lane
-
-Forgoing the slainful dust
-
-I mount on with new bust
-
-Welcome the warmth amist joyous tears
-
-Bathing me heart in deep sea
-
-Of cherished love
-
-Of joy
-
-
-Asking providence
-
-What true friends might be
-
-As the old man say
-
-They are like treasured old wine
-
-To be savoured in pleasure
-
-For it will tend your wounds in leisure
-
-`-- 02/02/99`
+With friends I thought so dear <br>
+Hoping the forged bonds can stay the ages <br>
+But a mere stone throws off gauges <br>
+<br>
+On that day of eleven <br>
+Writing scrolls upon heated head <br>
+That I drop in rolls <br>
+That in fate I seal <br>
+To find in zeal <br>
+<br>
+Thrown through shuttle <br>
+Agonizing tears across flutter <br>
+Waving hands to thyness above <br>
+Coldness cuts I feel alone <br>
+<br>
+Sheering sleepless nights I thought <br>
+For all the pain sustained <br>
+Like sleeping on rose bed <br>
+Pushing beneath thorns me bled <br>
+<br>
+In slain <br>
+Stepping onto solemn lane <br>
+Forgoing the slainful dust <br>
+I mount on with new bust <br>
+Welcome the warmth amist joyous tears <br>
+Bathing me heart in deep sea <br>
+Of cherished love <br>
+Of joy <br>
+<br>
+Asking providence <br>
+What true friends might be <br>
+As the old man say <br>
+They are like treasured old wine <br>
+To be savoured in pleasure <br>
+For it will tend your wounds in leisure <br>
+-- 02/02/99 <br>
 
 **Commentary**
 "Possession of Treasured Wine" is one of my earliest poetry works.It speaks of an invisible "caste" system of elitism in S'pore's education structure, of which I walked from one layer to the next lower by a "sad" twist of fate. "Sad" because I've suffered but grew greatly in the process. I thought I must as well write it down before social numbness got into me......
