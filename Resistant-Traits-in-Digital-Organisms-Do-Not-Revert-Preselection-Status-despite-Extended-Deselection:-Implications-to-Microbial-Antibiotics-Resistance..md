@@ -1,3 +1,7 @@
-[[Full Text](http://www.hindawi.com/journals/bmri/2014/648389/)] [[PDF](http://downloads.hindawi.com/journals/bmri/2014/648389.pdf)]
+**Citation:** Castillo, CFG, Ling, MHT. 2014. Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance. BioMed Research International 2014, Article ID 648389.
+
+Link to [[Abstract](https://www.ncbi.nlm.nih.gov/pubmed/24977157)], [[Full Text](http://www.hindawi.com/journals/bmri/2014/648389/)] and [[PDF](http://downloads.hindawi.com/journals/bmri/2014/648389.pdf)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B44%5D%20Gain%20and%20Decay%20of%20Resistance.pdf)] in my own archive.
 
 We examined whether antibiotics resistance will decline after disuse of specific antibiotics under the assumption that there is no fitness cost for maintaining resistance. Our results show that during disuse of the specific antibiotics, a large initial loss and prolonged stabilization of resistance are observed but resistance is not lost to the stage of pre-resistance emergence. This suggests that a pool of partial resistant organisms persist long after withdrawal of selective pressure at a relatively constant proportion. Subsequent re-introduction of the same antibiotics results in rapid re-gain of resistance. Thus, our simulation results suggest that complete elimination of specific antibiotics resistance is unlikely after the disuse of antibiotics, once a resistant pool of micro-organism has been established.
