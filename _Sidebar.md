@@ -16,6 +16,6 @@
 
 [[Data Set Downloads]]
 
-[[Autobiographic Verses]](Poems that I wrote)
+[[Autobiographic Verses]] (Poems that I wrote)
 
 [Email](mailto:mauriceling@acm.org)
