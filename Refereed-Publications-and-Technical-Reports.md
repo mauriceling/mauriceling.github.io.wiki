@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[53] Wang, HJ, Ling, MHT, Chua, TK, Poh, CL. 2017. [[Two Cellular Resource Based Models Linking Growth and Parts Characteristics Aids the Study and Optimization of Synthetic Gene Circuits.]] To appear in Engineering Biology.
+
 [52] Chay, ZE, Goh, BF, Ling, MHT. 2016. [[PNet: A Python Library for Petri Net Modeling and Simulation.]] Advances in Computer Science: an international journal 5(4): 24-30. 
 
 [51] Ling, MHT. 2016. [[Of (Biological) Models and Simulations.]] MOJ Proteomics & Bioinformatics 3(4): 00093.
