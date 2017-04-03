@@ -1,3 +1,5 @@
+Any associated publications (refereed or unrefereed) are given as references - unprefixed numbers (eg. [17]) are refereed publications, 'B' prefixes (eg. [B2]) are refereed book chapters, 'M' prefixes (eg. [M2]) are monographs and collections, 'TR' prefixes (eg. [TR6]) are technical reports, and 'A' prefixes (eg. [A15]) are abstracts.
+
 {| class="wikitable sortable"
 |-
 ! Last Name
