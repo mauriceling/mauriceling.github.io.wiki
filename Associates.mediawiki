@@ -1,0 +1,297 @@
+{| class="wikitable sortable"
+|-
+! Last Name
+! First/Middle Name
+! References
+! Year
+|-
+| Ang	
+| Jin Guang Ernest
+| B3, TR8
+| 2010
+|-
+| Aung	
+| Kyi Phyu
+|
+| 2011
+|-
+| Aung
+| Hien Htat
+|
+| 2011
+|-
+| Aw
+| Zhen Qin
+| 33, 18, 41, TR10, A15
+| 2009-2011
+|-
+| Castillo
+| Clarence
+| 40, 44, 48, TR15
+| 
+|-
+| Chan
+| Yuan Wei Oliver
+| 23, 35, 39, 43, 46, B3, TR13
+| 2011-2016
+|-
+| Charoenlustavee
+| Suptakorn
+| 
+| 2010
+|-
+| Chay
+| Zhu En
+| 16, 15, 48, 52
+| 2010 - present 
+|-
+| Chen
+| Kenneth Joel
+| 37
+| 
+|-
+| Chew
+| Justin Sam
+| 49
+|
+|-
+| Chia
+| Ching Yee
+| 11, B3, TR4
+| 2009
+|-
+| Chong
+| Wee Yong
+| TR12
+| 2010-2011
+|-
+| Chu
+| Qing Hao
+| B3, TR8
+| 2010
+|-
+| Dundas
+| Jitesh
+| 25, TR14
+|
+|-
+| Goh
+| Bing Feng
+| 52
+|
+|-
+| Goh
+| Jian Wei Desmond
+| 29, 28, 18, TR9, A16
+| 2009-2011
+|-
+| Heng
+| Shao Jie Sean
+| 23, 35, B3, TR13
+|
+|-
+| How
+| Jian Ann
+| 29, 28, 18, TR9, A16
+| 2009-2011
+|-
+| Keng
+| Ming Hsun Bryan
+| 23, 35, 39, 43, 46, B3, TR13
+|
+|-
+| Keong
+| Bee Yan
+| TR11
+| 2010-2011
+|-
+| Koh
+| Yong Zher
+| 36, 42
+|
+|-
+| Kuo
+| Cheng Ju
+| 9, 19, A14, A13, A10
+| 2006 - present
+|-
+| Kyaw
+| Suyi Nandar
+|
+| 2011
+|-
+| Lee
+| Berlinda
+| TR11
+| 2010-2011
+|-
+| Lee
+| Chin How
+| 12, 15, 26, 28, 29, 11, 41, TR6, A12
+| 2009-2010
+|-
+| Lee
+| Kun Cheng
+| 12, 15, 26, 28, 29, 11, 41, TR6, A12
+| 2009-2010
+|-
+| Lee
+| Nicholas
+| TR5
+| 2009-2010
+|-
+| Leong	
+| Pui Hong Angela
+| TR11
+| 2010-2011
+|-
+| Leong
+| Wan Ting
+| 11, B3, TR4
+| 2009
+|-
+| Lim
+| Hui Juan Joan
+|
+|
+|-
+| Lim
+| Zhi Rui Joshua
+| 18, 29, 28, TR9, A16
+| 2009-2011
+|-
+| Lim
+| Zi Guang Glenn
+| 
+|
+|-
+| Lim
+| Wan Xuan Claudia
+| 11, B3, TR4
+| 2009
+|-
+| Lin
+| Yongjie
+| B3, TR8
+| 2010
+|-
+| Liu
+| Dianbo
+| 
+|
+|-
+| Loo
+| Zong Lin Bryan
+| 18, 33, 41, TR10, A15
+| 2009-2011
+|-
+| Low
+| Xin Zher Samuel
+| 18, 33, 41, TR10, A15
+| 2009-2011
+|-
+| Li
+| Qing'an Michael
+|
+|
+|-
+| Montgomery
+| Cara J.
+| 
+| 2010
+|-
+| Ng
+| Tek Ming
+|
+|
+|-
+| Ng
+| Wei Chuan
+| 28, 29, A16
+| 2010
+|-
+| Ng
+| Poh Hwee Julia
+| TR3
+| 2009
+|-
+| Ng
+| Yong Yao
+| 13
+| 2008-2009
+|-
+| Ong
+| Yan Chun
+| TR3
+| 2009
+|-
+| Oon
+| Si Hao Jack
+| 11, 12, 15, 26, 28, 29, 41, TR6, A12
+| 2009-2010
+|-
+| Pairoh
+| Gingkaew
+|
+| 2010
+|-
+| Shi
+| Dinglie Paul
+|
+|
+|-
+| Tahat
+| Amani
+| 20
+|
+|-
+| Tan
+| Jocelyn
+| TR12
+| 2010-2011
+|-
+| Teo
+| David
+| TR5
+| 2009-2010
+|-
+| Teo
+| Jing Wan
+|
+|
+|-
+| Tham
+| Corinne
+| TR5
+| 2009-2010
+|-
+| Tongpradith
+| Naritsorn
+|
+| 2010
+|-
+| Too
+| Horng Khit Issac
+| 24, B3
+|
+|-
+| Toon
+| Xiu Fang
+| 
+| 
+|-
+| Tun
+| Thiri
+| 
+| 2011
+|-
+| Weng
+| Jin Ying Jinny
+| TR11
+| 2010-2011
+|-
+| Zhang
+| Frendy
+| 
+| 2008-2009
+|}
