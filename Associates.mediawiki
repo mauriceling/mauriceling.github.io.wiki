@@ -24,7 +24,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Aw
 | Zhen Qin
-| 33, 18, 41, TR10, A15
+| 18, 33, 41, TR10, A15
 | 2009-2011
 |-
 | Castillo
@@ -44,7 +44,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Chay
 | Zhu En
-| 16, 15, 48, 52
+| 15, 16, 48, 52
 | 2010 - present 
 |-
 | Chen
@@ -55,7 +55,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Chew
 | Justin Sam
 | 49
-|
+| 2015-2016
 |-
 | Chia
 | Ching Yee
@@ -80,11 +80,11 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Goh
 | Bing Feng
 | 52
-|
+| 2016 - present
 |-
 | Goh
 | Jian Wei Desmond
-| 29, 28, 18, TR9, A16
+| 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Heng
@@ -94,7 +94,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | How
 | Jian Ann
-| 29, 28, 18, TR9, A16
+| 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Keng
@@ -129,12 +129,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Lee
 | Chin How
-| 12, 15, 26, 28, 29, 11, 41, TR6, A12
+| 11, 12, 15, 26, 28, 29, 41, TR6, A12
 | 2009-2010
 |-
 | Lee
 | Kun Cheng
-| 12, 15, 26, 28, 29, 11, 41, TR6, A12
+| 11, 12, 15, 26, 28, 29, 41, TR6, A12
 | 2009-2010
 |-
 | Lee
@@ -155,17 +155,17 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Lim
 | Hui Juan Joan
 |
-|
+| 2010
 |-
 | Lim
 | Zhi Rui Joshua
-| 18, 29, 28, TR9, A16
+| 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Lim
 | Zi Guang Glenn
 | 
-|
+| 2010
 |-
 | Lim
 | Wan Xuan Claudia
@@ -180,7 +180,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Liu
 | Dianbo
 | 
-|
+| 2010
 |-
 | Loo
 | Zong Lin Bryan
@@ -240,7 +240,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Shi
 | Dinglie Paul
 |
-|
+| 2010
 |-
 | Tahat
 | Amani
@@ -260,7 +260,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Teo
 | Jing Wan
 |
-|
+| 2010
 |-
 | Tham
 | Corinne
@@ -280,7 +280,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Toon
 | Xiu Fang
 | 
-| 
+| 2010
 |-
 | Tun
 | Thiri
