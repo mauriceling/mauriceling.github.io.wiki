@@ -125,6 +125,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Technical Reports
 
+[TR17] Ling, MHT. 2017. Problem-Based Learning (PBL), an Important Paradigm for Bioinformatics Education. MOJ Proteomics and Bioinformatics 5(4): 00166. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR17%5D%20PBL%20for%20Bioinformatics.pdf)]
+
 [TR16] Ling, MHT. 2016. The Bioinformaticist’s/Computational Biologist’s Laboratory. MOJ Proteomics and Bioinformatics 3(1): 00075. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR16%5D%20Computational%20Biologist's%20Laboratory.pdf)]
 
 [TR15] Castillo, CFG, Ling, MHT. 2015. Improved Implementation of Digital Organism Simulation Environment (DOSE Version 1.0.4). Colossus Technologies LLP Technical Report Number 001.
