@@ -90,7 +90,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Heng
 | Shao Jie Sean
 | 23, 35, B3, TR13
-|
+| 2011-2013
 |-
 | How
 | Jian Ann
@@ -100,7 +100,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Keng
 | Ming Hsun Bryan
 | 23, 35, 39, 43, 46, B3, TR13
-|
+| 2011-2016
 |-
 | Keong
 | Bee Yan
