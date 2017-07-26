@@ -1,6 +1,6 @@
-**Citation:** Wang, HJ, Ling, MHT, Chua, TK, Poh, CL. 2017. Two Cellular Resource Based Models Linking Growth and Parts Characteristics Aids the Study and Optimization of Synthetic Gene Circuits. To appear in Engineering Biology.
+**Citation:** Wang, HJ, Ling, MHT, Chua, TK, Poh, CL. 2017. Two Cellular Resource Based Models Linking Growth and Parts Characteristics Aids the Study and Optimization of Synthetic Gene Circuits. Engineering Biology 1(1): 30–39.
 
-Link to [[Full Text](http://digital-library.theiet.org/content/journals/10.1049/enb.2017.0005)], [PDF], and [[Supplementary Materials](http://digital-library.theiet.org/deliver/fulltext/10.1049/enb.2017.0005/ENB.2017.0005.SUP1.docx?itemId=/content/journals/10.1049/enb.2017.0005/sup1&mimeType=docx&isFastTrackArticle=)].
+Link to [[Full Text](http://digital-library.theiet.org/content/journals/10.1049/enb.2017.0005)], [[PDF](http://digital-library.theiet.org/deliver/fulltext/enb/1/1/ENB.2017.0005.pdf?itemId=/content/journals/10.1049/enb.2017.0005&mimeType=pdf&isFastTrackArticle=)], and [[Supplementary Materials](http://digital-library.theiet.org/deliver/fulltext/10.1049/enb.2017.0005/ENB.2017.0005.SUP1.docx?itemId=/content/journals/10.1049/enb.2017.0005/sup1&mimeType=docx&isFastTrackArticle=)].
 
 Here is a permanent link to this [PDF] in my own archive.
 
