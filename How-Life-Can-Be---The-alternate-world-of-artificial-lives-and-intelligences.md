@@ -7,5 +7,5 @@ Can we consolidate our current knowledge to re-construct a virtual representatio
 Hence, there are 2 aspects to this work. Firstly, I will need a simulator to conduct my computational experiments. In this aspect, I am developing [Digital Organisms Simulation Environment](https://github.com/mauriceling/dose/wiki) or DOSE. Secondly, I will use DOSE to to run simulations to test biological hypotheses. 
 
 ### Other pages:
-* [How Life Can Be? - Annotated Publications](https://github.com/mauriceling/life/wiki/How-Life-Can-Be%3F-Annotated-Publications)
+* [How Life Can Be? - Annotated Publications](https://github.com/mauriceling/mauriceling.github.io/wiki/How-Life-Can-Be---Annotated-Publications)
 * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
