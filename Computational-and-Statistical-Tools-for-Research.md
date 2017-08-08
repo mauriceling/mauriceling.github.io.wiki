@@ -9,7 +9,7 @@ Here is a summary of the computational and statistical tools that I am working o
 1. [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
 
 ### Other pages:
-* [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research:-Annotated-Publications)
+* [Annotated Publications](https://github.com/mauriceling/mauriceling.github.io/wiki/Computational-and-Statistical-Tools-for-Research---Annotated-Publications)
 * Tools: [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
 * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
 * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
