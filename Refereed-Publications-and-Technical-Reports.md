@@ -109,6 +109,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
+[B4] Castillo, CFG, Chay ZE, Ling, MHT. 2017. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] Accepted.
+
 [B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In James V. Rogers (ed), Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc.
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In Zhongming Zhao(ed). Sequence and Genome Analysis: Methods and Applications. iConcept Press Pty Ltd.
