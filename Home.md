@@ -6,6 +6,10 @@
 * B.Sc. in Computing - University of Portsmouth, United Kingdom
 * Adv. Dip. in Computing - National Computing Centre, United Kingdom
 
+**My Public Repositories on Github**
+* [copads](https://github.com/mauriceling/copads): Collection of Python Algorithms and Data Structures
+* [dose](https://github.com/mauriceling/dose): Digital Organism Simulation Environment
+
 **My Other (External) Profiles**
 * [Linkedin](http://sg.linkedin.com/in/mauriceling)
 * [ResearchGate](https://www.researchgate.net/profile/Maurice_HT_Ling/)
