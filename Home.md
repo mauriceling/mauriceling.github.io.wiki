@@ -9,6 +9,7 @@
 **My Public Repositories on Github**
 * [copads](https://github.com/mauriceling/copads): Collection of Python Algorithms and Data Structures
 * [dose](https://github.com/mauriceling/dose): Digital Organism Simulation Environment
+* [tapps](https://github.com/mauriceling/tapps): Technical (Analysis) and Applied Statistics System 
 
 **My Other (External) Profiles**
 * [Linkedin](http://sg.linkedin.com/in/mauriceling)
