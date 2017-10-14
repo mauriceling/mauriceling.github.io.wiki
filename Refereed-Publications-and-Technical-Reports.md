@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[54] Ling, MHT. 2017. [[A Personal Narrative of 6 Pre-University Research Projects Over 7 Years (2009-2015) Yielding 19 Manuscripts.]] Accepted.
+[54] Ling, MHT. 2017. [[A Personal Narrative of 6 Pre-University Research Projects Over 7 Years (2009-2015) Yielding 19 Manuscripts.]] To appear in MOJ Proteomics & Bioinformatics.
 
 [53] Wang, HJ, Ling, MHT, Chua, TK, Poh, CL. 2017. [[Two Cellular Resource Based Models Linking Growth and Parts Characteristics Aids the Study and Optimization of Synthetic Gene Circuits.]] Engineering Biology 1(1): 30 –39.
 
