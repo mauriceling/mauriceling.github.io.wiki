@@ -24,7 +24,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
     * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
     * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
     * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
-* Theme 4: [[Portrait (Ethnography and Biography) of Science and Education]]
+* Theme 4: [[Portraits of Science and Education]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Portrait-of-Science-and-Education---Annotated-Publications)
 * [Returns on Grants: Benchmark of Personal R&D Output](http://maurice.vodien.com/portfolio/Rreturns.html)
    
