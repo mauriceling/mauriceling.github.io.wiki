@@ -10,8 +10,6 @@ The allowable deductions are:
 * Unused deductions can be brought forward and cummulative.
 
 Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$2623</b> per manuscript equivalent. Details are as follows:
-
-
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
