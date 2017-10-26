@@ -115,7 +115,7 @@ Hence, my Return on Grants is calculated to be <b>$361</b> per manuscript equiva
 | $428360
 |}
 
-Number of manuscripts equivalents = <b>58.2</b> comprising of 
+Number of manuscripts equivalents = <b>61.0</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -123,22 +123,22 @@ Number of manuscripts equivalents = <b>58.2</b> comprising of
 ! Manuscript Equivalents
 |-
 | Peer-reviewed manuscripts
-| 52
-| 52
+| 54
+| 54
 |-
 | Books (monographs and collections)
 | 3
 | 1.8
 |-
 | Book chapters (peer-reviewed and un-reviewed)
-| 3
-| 0.9
+| 5
+| 1.5
 |-
 | Technical reports, Un-reviewed manuscripts, Abstracts, Posters and Talks
 | 37
 | 3.7
 |-
 | Total:
-| 93
-| 58.2
+| 99
+| 61.0
 |}
