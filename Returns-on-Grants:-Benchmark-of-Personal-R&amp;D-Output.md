@@ -12,7 +12,7 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 
 Hence, my Return on Grants is calculated to be **361** per manuscript equivalent. Details are as follows:
 
-{|
+{| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
 ! Grant
@@ -111,7 +111,7 @@ Hence, my Return on Grants is calculated to be **361** per manuscript equivalent
 |}
 
 Number of manuscripts equivalents = **58.2** comprising of 
-{|
+{| class="wikitable sortable"
 |-
 ! Type of Publication
 ! Count
