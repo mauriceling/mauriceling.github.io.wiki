@@ -1,16 +1,16 @@
-In the citation for Barbara McClintock's Nobel Prize, Professor Ringertz of Karolinska Institute said the following to Dr. McClintock, "**your work is encouraging because it shows that great discoveries can still be made with simple tools.**" I am a proponent of good stewardship of R&D grants as a large part of it are public funds. As an academic, I will want my students to leave me with a strong concept that R&D dollars is a privilege. However, there is no real measure and benchmark of R&D output. Hence, I am adapting the concept of "Returns on Equity" and "Returns on Investment" to measure my own efficiency in using grants, naming it "Returns on Grants" or ROG.
+In the citation for Barbara McClintock's Nobel Prize, Professor Ringertz of Karolinska Institute said the following to Dr. McClintock, "<b>your work is encouraging because it shows that great discoveries can still be made with simple tools.</b>" I am a proponent of good stewardship of R&D grants as a large part of it are public funds. As an academic, I will want my students to leave me with a strong concept that R&D dollars is a privilege. However, there is no real measure and benchmark of R&D output. Hence, I am adapting the concept of "Returns on Equity" and "Returns on Investment" to measure my own efficiency in using grants, naming it "Returns on Grants" or ROG.
 
 Grants comprises of the total amount of money I am given for research and development activities. ROG will then be the quotient of grants less allowable deductions (accessible grant) and the number of manuscripts produced.
 
 The allowable deductions are:
-* **Salary and Stipend.** If any salary (for staffs) or stipend (for students) comes from the grant, the salary or stipend can be deducted from the grant provided a peer-reviewed manuscript from the personnel is accepted within 2 years of the funding period, up to a limit of 5000 per personnel/year and only 1 deduction/year/personnel. Each peer-reviewed manuscript can only be used for 1 deduction.
-* **Equipment.** 90% of equipments shared by different R&D groups (common equipments) and 80% of other equipments can be deducted.
-* **Patents.** 30% of cost, up to 5000, incurred in the filing process of each patent may be deducted. The rest should be offset by revenue derived from the patent.
-* P**ublication cost.** Any cost related to publications can be deducted.
+* <b>Salary and Stipend.</b> If any salary (for staffs) or stipend (for students) comes from the grant, the salary or stipend can be deducted from the grant provided a peer-reviewed manuscript from the personnel is accepted within 2 years of the funding period, up to a limit of 5000 per personnel/year and only 1 deduction/year/personnel. Each peer-reviewed manuscript can only be used for 1 deduction.
+* <b>Equipment.</b> 90% of equipments shared by different R&D groups (common equipments) and 80% of other equipments can be deducted.
+* <b>Patents.</b> 30% of cost, up to 5000, incurred in the filing process of each patent may be deducted. The rest should be offset by revenue derived from the patent.
+* <b>Publication cost.<b> Any cost related to publications can be deducted.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as **1** manuscript. Each book (monograph or collection) is **0.6** manuscript. Each book chapter (both peer-reviewed and un-reviewed) is **0.3** manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is **0.1** manuscript.
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript.
 
-Hence, my Return on Grants is calculated to be **361** per manuscript equivalent. Details are as follows:
+Hence, my Return on Grants is calculated to be <b>$361</b> per manuscript equivalent. Details are as follows:
 
 {| class="wikitable sortable"
 |-
@@ -30,7 +30,8 @@ Hence, my Return on Grants is calculated to be **361** per manuscript equivalent
 | $1600
 |-
 | 2009: MOE SMP (1.5 projects)
-| $750 	
+| $750
+|
 | $750
 |-
 | 2009: 1 DBT Final Year Project
@@ -39,11 +40,13 @@ Hence, my Return on Grants is calculated to be **361** per manuscript equivalent
 | $3820
 |-
 | 2009: 1 SNHP Project
-| $350 	
+| $350
+|
 | $350
 |-
 | 2010: MOE SMP (1 project)
-| $500 	
+| $500
+|
 | $500
 |-
 | 2010: 2 DBT Final Year Projects
@@ -52,11 +55,13 @@ Hence, my Return on Grants is calculated to be **361** per manuscript equivalent
 | $8000
 |-
 | 2010: 2 SNHP Projects
-| $700 	
+| $700
+|
 | $700
 |-
 | 2011: MOE SMP (1 project)
-| $500 	
+| $500
+|
 | $500
 |-
 | 2011: EBD Grant (paying half of my salary in Life Technologies)
@@ -110,7 +115,7 @@ Hence, my Return on Grants is calculated to be **361** per manuscript equivalent
 | $428360
 |}
 
-Number of manuscripts equivalents = **58.2** comprising of 
+Number of manuscripts equivalents = <b>58.2</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -136,5 +141,4 @@ Number of manuscripts equivalents = **58.2** comprising of
 | Total:
 | 93
 | 58.2
-|-
 |}
