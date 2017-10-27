@@ -124,6 +124,12 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $25000  (1 manuscript in 2016 [52])
 | $0
 | $213480
+|-
+| 2017: NEWRI Grant (100% of salary)
+| $4800
+| $25000  (1 manuscript in 2017 [53])
+| $0
+| $213480
 |}
 
 Number of manuscripts equivalents = <b>61.0</b> comprising of 
