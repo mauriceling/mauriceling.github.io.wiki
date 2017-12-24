@@ -17,4 +17,4 @@ To tackle furry milk <br>
 My arcane on silk <br>
 -- 13/7/04 <br>
 <br>
-*Commentary:* Wrote this poem at the end of my 3rd year undergraduate before I go into honours year. It was a tough year and a difficult time as I did not do well for my first semester of my 3rd year; hence, pulled down my overall grades to merely a 3rd class honours. It was an uphill battle for my honours project and I need to do very well to get into graduate studies.
+**Commentary:** Wrote this poem at the end of my 3rd year undergraduate before I go into honours year. It was a tough year and a difficult time as I did not do well for my first semester of my 3rd year; hence, pulled down my overall grades to merely a 3rd class honours. It was an uphill battle for my honours project and I need to do very well to get into graduate studies.
