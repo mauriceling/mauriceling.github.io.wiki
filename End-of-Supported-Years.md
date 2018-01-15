@@ -23,3 +23,5 @@ Still placed among all <br>
 What meanings <br>
 This war wage? <br>
 -- 19/05/04 <br>
+<br>
+**Commentary:** This was written at the end of my honours year in Melbourne, which signifies the end of a road. The next road, if any, depends on myself. The pain stems from the fact that I did not get the grade that I wanted – I was a mark short from first class honours. Is it worth fighting this war? 
