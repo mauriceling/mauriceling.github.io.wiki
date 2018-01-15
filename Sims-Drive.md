@@ -38,3 +38,4 @@ The place ……  <br>
 The place …… <br>
 -- 21/06/16 <br>
  <br>
+**Commentary:** Block 41, Sims Drive, is the place I spend my childhood – my paternal grandparents’ place. It is right beside Manjusri Secondary School where there were 2 stone lions at the school gate. The stone lions which I had sat on many times as a kid. If the walls can talk, there are many tales that it can tell. After grandma’s passing in June 2008, I never visited it again. It was eventually sold in 2009.
