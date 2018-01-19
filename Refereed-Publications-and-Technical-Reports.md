@@ -113,9 +113,13 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B5] Ling, MHT. 2017. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] Accepted.
+[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] Accepted.
 
-[B4] Castillo, CFG, Ling, MHT. 2017. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] Accepted.
+[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] Accepted.
+
+[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] Accepted.
+
+[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] Accepted.
 
 [B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In James V. Rogers (ed), Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc.
 
