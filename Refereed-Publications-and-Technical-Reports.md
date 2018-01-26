@@ -121,11 +121,11 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] Accepted.
 
-[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In [Microarrays: Principles, Applications and Technologies(https://www.novapublishers.com/catalog/product_info.php?products_id=46951)]. Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
+[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In [Microarrays: Principles, Applications and Technologies](https://www.novapublishers.com/catalog/product_info.php?products_id=46951). Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
 
-[B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications(https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/)]. iConcept Press Pty Ltd. ISBN 978-1-453753-859.
+[B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/). iConcept Press Pty Ltd. ISBN 978-1-453753-859.
 
-[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In [Internet Policies and Issues, Volume 7(https://www.novapublishers.com/catalog/product_info.php?products_id=13932)]. Nova Science Publishers, Inc. ISBN 978-1-61668-745-8.
+[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8.
 
 ## My Monographs and Collections
 
