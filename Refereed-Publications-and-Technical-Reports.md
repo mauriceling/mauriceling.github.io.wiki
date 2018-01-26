@@ -113,6 +113,12 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
+[--] Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] Submitted.
+
+[--] Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] Submitted.
+
+[--] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Submitted.
+
 [B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] Accepted.
 
 [B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] Accepted.
