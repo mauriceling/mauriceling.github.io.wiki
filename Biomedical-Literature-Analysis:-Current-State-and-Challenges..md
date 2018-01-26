@@ -1,4 +1,4 @@
-**Citation:** Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. Biomedical Literature Analysis: Current State and Challenges. In B.G. Kutais (ed). Internet Policies and Issues, Volume 7. Nova Science Publishers, Inc.
+**Citation:** Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. Biomedical Literature Analysis: Current State and Challenges. In Internet Policies and Issues, Volume 7. Nova Science Publishers, Inc.
 
 Link to [Abstract and References](https://github.com/mauriceling/mauriceling_portfolio/blob/master/refereed_works/%5BB1%5D%20Biomedical%20Literature%20Analysis%20(abstract%20and%20references).pdf)
 
