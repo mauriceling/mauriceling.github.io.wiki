@@ -1,4 +1,4 @@
-**Citation:** Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. Identification of Reference Genes by Meta-Microarray Analyses. In James V. Rogers (ed), Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc.
+**Citation:** Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. Identification of Reference Genes by Meta-Microarray Analyses. In Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc.
 
 Link to the [[Abstract and References](https://github.com/mauriceling/mauriceling_portfolio/blob/master/refereed_works/%5BB3%5D%20Reference%20Genes%20by%20Meta-Microarray%20Analyses%20(abstract%20and%20references).pdf)].
 
