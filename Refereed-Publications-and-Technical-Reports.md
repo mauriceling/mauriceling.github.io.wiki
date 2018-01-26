@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[--] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] Submitted.
+
 [55] Ling, MHT. 2017. [[Towards Portrait [(Auto) Ethnography, Narrative, and Action Research] of Bioinformatics.]] EC Proteomics and Bioinformatics 2(1): 29-35.
 
 [54] Ling, MHT. 2017. [[A Personal Narrative of 6 Pre-University Research Projects Over 7 Years (2009-2015) Yielding 19 Manuscripts.]] MOJ Proteomics & Bioinformatics 6(3): 00193.
