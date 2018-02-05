@@ -1,8 +1,8 @@
 ## My Refereed Publications
 
-[--] Ling, MHT. 2018. [[Back-of-the-Envelope Guide (A Tutorial) to 10 Intracellular Landscapes.]] Submitted.
-
 [--] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] Submitted.
+
+[56] Ling, MHT. 2018. [[Back-of-the-Envelope Guide (A Tutorial) to 10 Intracellular Landscapes.]] To appear in MOJ Proteomics & Bioinformatics.
 
 [55] Ling, MHT. 2017. [[Towards Portrait [(Auto) Ethnography, Narrative, and Action Research] of Bioinformatics.]] EC Proteomics and Bioinformatics 2(1): 29-35.
 
