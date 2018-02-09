@@ -131,7 +131,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] Accepted.
 
-[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] Accepted.
+[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM , Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310). Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
 [B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In [Microarrays: Principles, Applications and Technologies](https://www.novapublishers.com/catalog/product_info.php?products_id=46951). Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
 
