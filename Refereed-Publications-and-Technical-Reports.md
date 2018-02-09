@@ -141,7 +141,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Monographs and Collections
 
-[M4] Ling, MHT. 2018. Seeds and Stones. ISBN 978-1-387-57971-6. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/Seeds%20and%20Stones_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/seeds-and-stones/ebook/product-23519178.html)]
+[M4] Ling, MHT. 2018. Stones and Seeds. ISBN 978-1-387-57971-6. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/StonesAndSeeds_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/stones-and-seeds/ebook/product-23519828.html)]
 
 [M3] Ling, MHT. 2014. Hormonal Regulation of Mouse Lactogenesis: Using Transcriptomics and Literature Analysis. Scholars’ Press. ISBN 978-3-639-66810-0. [[Amazon Link](https://www.amazon.com/Hormonal-Regulation-Mouse-Lactogenesis-Transcriptomics/dp/3639668103)]
 
