@@ -125,11 +125,11 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [--] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Submitted.
 
-[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] Accepted.
+[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM , Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310). Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
-[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] Accepted.
+[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM , Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310). Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
-[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] Accepted.
+[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM , Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310). Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
 [B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM , Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310). Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
