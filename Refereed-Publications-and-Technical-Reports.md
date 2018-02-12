@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[--] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] Submitted.
+[57] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] To appear in Advances in Biotechnology and Microbiology.
 
 [56] Ling, MHT. 2018. [[Back-of-the-Envelope Guide (A Tutorial) to 10 Intracellular Landscapes.]] MOJ Proteomics & Bioinformatics 7(1): 00209.
 
