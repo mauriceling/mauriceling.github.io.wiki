@@ -34,7 +34,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Chan
 | Yuan Wei Oliver
-| 23, 35, 39, 43, 46, B3, TR13
+| 23, 35, 39, 43, 46, 57, B3, TR13
 | 2011-2016
 |-
 | Charoenlustavee
@@ -99,7 +99,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Keng
 | Ming Hsun Bryan
-| 23, 35, 39, 43, 46, B3, TR13
+| 23, 35, 39, 43, 46, 57, B3, TR13
 | 2011-2016
 |-
 | Keong
