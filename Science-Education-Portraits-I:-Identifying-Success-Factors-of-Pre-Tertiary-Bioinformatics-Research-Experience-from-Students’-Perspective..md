@@ -1,1 +1,7 @@
+**Citation:** Chan, OYW, Keng, BMH, Ling, MHT. 2018. Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective. Advances in Biotechnology and Microbiology 8(2): 555734.
+
+Link to [[PDF](https://juniperpublishers.com/aibm/pdf/AIBM.MS.ID.555734.pdf)].
+
+Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B57%5D%20SEP1%20Success%20Factors%20of%20Pre-Tertiary%20Bioinformatics%20Research%20Experience.pdf)] in my own archive.
+
 Many studies suggest substantial benefits in incorporating research experience into science education, with several studies examining the success factors for undergraduate research experience. It has been known that early research experience has an impact on the career paths of the students. However, little has been known about the success factors of research experience at a high-school level. This study uses a reflective email interview method (2 years post-completion of the research experience) to identify success factors from the perspective of the students on their pre-tertiary bioinformatics research experience. Six success factors emerge from this analysis: (a) student’s intrinsic motivation / interests, and goals, (b) peer pressure, (c) student’s perceived workload, (d) context of project, (e) culture of science and recognition of student’s work, and (f) quality of supervision.
