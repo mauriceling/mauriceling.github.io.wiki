@@ -6,7 +6,7 @@
 
 [A21] Ling, MHT, Fane, AG, Poh, CL. 2016. Right Enzyme Concentration is Needed to Reduce Initial Biofilm Formation. Biosystems Design 2.0, Singapore. [[Poster](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BA21%5D%20Biofilm_poster.pdf)]
 
-[A20] Ling, MHT, Poh, CL. 2013. Predicting Transcriptome of Escherichia coli using "Marker" Genes. Proceedings of Synthethic Biology 6.0. Imperial College, London, UK. 9-11 July 2013.
+[A20] Ling, MHT, Poh, CL. 2013. Predicting Transcriptome of Escherichia coli using "Marker" Genes. Proceedings of Synthethic Biology 6.0. Imperial College, London, UK. 9-11 July 2013. [[Poster](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BA20%5D%20SB6.pdf)]
 
 [A19] Ling, MHT, Ban, YG, Ge, XJ. 2012. Evolution of Natural Antisense Transcripts. Computational Sciences and Statistics Seminar. Department of Mathematics and Statistics, South Dakota State University, USA. [[Slides](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BA19%5D%20Evolution%20of%20Natural%20Antisense%20Transcripts.pdf)]
 
