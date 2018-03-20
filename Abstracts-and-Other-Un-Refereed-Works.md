@@ -1,3 +1,9 @@
+[A23] Ling, MHT. 2018. Studying Evolution by Laboratory Experimentation and Digital Organism. Public Seminar. School of Data Sciences, Perdana University, Malaysia.
+
+[A22] Ling, MHT. 2017. AdvanceSyn Studio(TM): A BioCad Tool for Designing and Modeling Microbes in SynBio. Synthetic Biology and the Bio economy – Accelerating Industrialisation, Commercialisation and Productivity, Singapore. 23-24 January 2017.
+
+[A21] Ling, MHT, Fane, AG, Poh, CL. 2016. Right Enzyme Concentration is Needed to Reduce Initial Biofilm Formation. Biosystems Design 2.0, Singapore.
+
 [A20] Ling, MHT, Poh, CL. 2013. Predicting Transcriptome of Escherichia coli using "Marker" Genes. Proceedings of Synthethic Biology 6.0. Imperial College, London, UK. 9-11 July 2013.
 
 [A19] Ling, MHT, Ban, YG, Ge, XJ. 2012. Evolution of Natural Antisense Transcripts. Computational Sciences and Statistics Seminar. Department of Mathematics and Statistics, South Dakota State University, USA.
