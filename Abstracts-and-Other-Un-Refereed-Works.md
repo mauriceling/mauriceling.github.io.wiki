@@ -1,4 +1,4 @@
-[A23] Ling, MHT. 2018. Studying Evolution by Laboratory Experimentation and Digital Organism. Public Seminar. School of Data Sciences, Perdana University, Malaysia.
+[A23] Ling, MHT. 2018. Studying Evolution by Laboratory Experimentation and Digital Organism. Public Seminar. School of Data Sciences, Perdana University, Malaysia. [[Abstract](http://www.perdanauniversity.edu.my/event/studying-evolution-laboratory-experimentation-digital-organism-simulations/)]
 
 [A22] Ling, MHT. 2017. AdvanceSyn Studio(TM): A BioCad Tool for Designing and Modeling Microbes in SynBio. Synthetic Biology and the Bio economy – Accelerating Industrialisation, Commercialisation and Productivity, Singapore. 23-24 January 2017.
 
