@@ -125,11 +125,11 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [--] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Submitted.
 
-[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5BB7%5D%20ODE%20solver.pdf)] 
 
-[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5BB6%5D%20Lindenmayer.pdf)]
 
-[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5BB5%5D%20Jigsaw%20cryptography.pdf)]
 
 [B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 1-106. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5BB4%5D%20DOSE%201.0.4%20codes.pdf)]
 
@@ -137,7 +137,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/). iConcept Press Pty Ltd. ISBN 978-1-453753-859. [[PDF](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/1005000013/)]
 
-[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8. [[Abstract and References](https://github.com/mauriceling/mauriceling_portfolio/blob/master/refereed_works/%5BB%5%20Biomedical%20Literature%20Analysis%20(abstract%20and%20references).pdf)]
+[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8. [[Abstract and References](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5BB1%5D%20Biomedical%20Literature%20Analysis%20(abstract%20and%20references).pdf)]
 
 ## My Monographs and Collections
 
