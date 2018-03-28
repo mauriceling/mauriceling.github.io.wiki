@@ -152,10 +152,20 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 11, B3, TR4
 | 2009
 |-
+| Li
+| Bryan Tao
+| B8
+| 2017-
+|-
 | Lim
 | Hui Juan Joan
 |
 | 2010
+|-
+| Lim
+| Jin Xing
+| B8
+| 2017-
 |-
 | Lim
 | Zhi Rui Joshua
