@@ -117,13 +117,13 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[--] Lim, JX, Li, BT, Ling, MHT. 2018. [[Sequence Composition.]] Submitted.
-
 [--] Li, BT, Lim, JX, Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] Submitted.
 
 [--] Wong, A, Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] Submitted.
 
 [--] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Submitted.
+
+[B8] Lim, JX, Li, BT, Ling, MHT. 2018. [[Sequence Composition.]] Accepted.
 
 [B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
 
