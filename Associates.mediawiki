@@ -164,7 +164,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 | Lim
 | Jin Xing
-| B8
+| B8, B10
 | 2017-
 |-
 | Lim
@@ -206,6 +206,11 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Qing'an Michael
 |
 |
+|-
+| Li
+| Tao Bryan
+| B8, B10
+| 2017-
 |-
 | Montgomery
 | Cara J.
@@ -301,6 +306,11 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Jin Ying Jinny
 | TR11
 | 2010-2011
+|-
+| Wong
+| Choon Kit Adison
+| B11
+| 2017-
 |-
 | Zhang
 | Frendy
