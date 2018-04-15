@@ -117,11 +117,11 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[--] Li, BT, Lim, JX, Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] Submitted.
+[B11] Wong, A, Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] Accepted.
 
-[--] Wong, A, Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] Submitted.
+[B10] Li, BT, Lim, JX, Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] Accepted.
 
-[--] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Submitted.
+[B9] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] Accepted.
 
 [B8] Lim, JX, Li, BT, Ling, MHT. 2018. [[Sequence Composition.]] Accepted.
 
