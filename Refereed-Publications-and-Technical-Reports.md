@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[58] Ling, MHT. 2018. [[Science/Education Portraits II: Pre-Tertiary and Undergraduate Research Mentors Should Consider Publication as Project Endpoint.]] Accepted.
+
 [57] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] Advances in Biotechnology and Microbiology 8(2): 555734.
 
 [56] Ling, MHT. 2018. [[Back-of-the-Envelope Guide (A Tutorial) to 10 Intracellular Landscapes.]] MOJ Proteomics & Bioinformatics 7(1): 00209.
