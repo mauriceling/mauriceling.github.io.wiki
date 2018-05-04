@@ -8,7 +8,7 @@
 
 [Hosted Applications (My Virtual Laboratory)](http://mauricelab.pythonanywhere.com/)
 
-[[Associates]]
+[[Research Associates]]
 
 [[Refereed Publications and Technical Reports]]
 
