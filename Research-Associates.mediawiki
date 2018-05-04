@@ -66,7 +66,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Kenneth Joel
 | Student (Polytechnic)
 | 37
-| 
+| 2010
 |-
 | Chew
 | Justin Sam
@@ -150,7 +150,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Yong Zher
 | Intern
 | 36, 42
-|
+| 2013-2014
 |-
 | Kuo
 | Cheng Ju
