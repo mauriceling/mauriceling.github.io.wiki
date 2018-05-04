@@ -128,6 +128,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 18, 28, 29, TR9, A16
 | 2009-2011
 |-
+| Hsu
+| Chunnan
+| Collaborator
+| 9, 19, A10, A13, A14
+| 2008-2011
+|-
 | Keng
 | Ming Hsun Bryan
 | Student (Pre-Tertiary)
@@ -345,7 +351,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 2010-2011
 |-
 | Tan
-| Jocelyn
+| Jocelyn Xin Hui
 | Student (Undergraduate)
 | 
 | 2018
