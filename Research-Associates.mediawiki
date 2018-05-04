@@ -4,7 +4,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 ! Last Name
 ! First/Middle Name
-! Relationship
+! Professional / Research Relationship
 ! References
 ! Year
 |-
