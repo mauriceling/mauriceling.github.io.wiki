@@ -207,9 +207,9 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 2009
 |-
 | Li
-| Bryan Tao
+| Tao Bryan
 | Collaborator
-| B8
+| B8, B10
 | 2017-
 |-
 | Lim
@@ -327,13 +327,13 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 2010
 |-
 | Sim
-| Braxton Jun Heng
+| Jun Heng Braxton
 | Student (Undergraduate)
 | 
 | 2018-2019
 |-
 | Soh
-| Jaron Jie Rong
+| Jie Rong Jaron
 | Student (Undergraduate)
 | 
 | 2018-2019
@@ -351,7 +351,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 2010-2011
 |-
 | Tan
-| Jocelyn Xin Hui
+| Xin Hui Jocelyn
 | Student (Undergraduate)
 | 
 | 2018
