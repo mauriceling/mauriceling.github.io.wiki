@@ -56,6 +56,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 15, 16, 48, 52
 | 2010 - present 
 |-
+| Cheah
+| Wei Jie
+| Student (Undergraduate)
+| 
+| 2018
+|-
 | Chen
 | Kenneth Joel
 | Student (Polytechnic)
@@ -90,7 +96,13 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Jitesh
 | Collaborator
 | 25, TR14
-|
+| 2010-2012
+|-
+| Fong
+| Lai Guan
+| Student (Undergraduate)
+| 
+| 2018
 |-
 | Goh
 | Bing Feng
@@ -127,6 +139,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Polytechnic)
 | TR11
 | 2010-2011
+|-
+| Koh
+| Min Yi
+| Student (Undergraduate)
+| 
+| 2018
 |-
 | Koh
 | Yong Zher
@@ -254,6 +272,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | B8, B10
 | 2017-
 |-
+| Maitra
+| Argho
+| Student (Undergraduate)
+| 
+| 2018
+|-
 | Montgomery
 | Cara J.
 | Intern (Graduate)
@@ -308,6 +332,18 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |
 | 2010
 |-
+| Sim
+| Braxton
+| Student (Undergraduate)
+| 
+| 2018-2019
+|-
+| Soh
+| Jaron Jie Rong
+| Student (Undergraduate)
+| 
+| 2018-2019
+|-
 | Tahat
 | Amani
 | Collaborator
@@ -319,6 +355,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Polytechnic)
 | TR12
 | 2010-2011
+|-
+| Tan
+| Jocelyn
+| Student (Undergraduate)
+| 
+| 2018
 |-
 | Teo
 | David
