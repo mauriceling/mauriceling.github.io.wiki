@@ -260,18 +260,6 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 18, 33, 41, TR10, A15
 | 2009-2011
 |-
-| Li
-| Qing'an Michael
-| Collaborator
-|
-|
-|-
-| Li
-| Tao Bryan
-| Collaborator
-| B8, B10
-| 2017-
-|-
 | Maitra
 | Argho
 | Student (Undergraduate)
@@ -348,7 +336,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Amani
 | Collaborator
 | 20
-|
+| 2011
 |-
 | Tan
 | Jocelyn
