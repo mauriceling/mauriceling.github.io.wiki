@@ -4,316 +4,379 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |-
 ! Last Name
 ! First/Middle Name
+! Relationship
 ! References
 ! Year
 |-
 | Ang	
 | Jin Guang Ernest
+| Student (Secondary)
 | B3, TR8
 | 2010
 |-
 | Aung	
 | Kyi Phyu
+| Student (Polytechnic)
 |
 | 2011
 |-
 | Aung
 | Hien Htat
+| Student (Polytechnic)
 |
 | 2011
 |-
 | Aw
 | Zhen Qin
+| Student (Polytechnic)
 | 18, 33, 41, TR10, A15
 | 2009-2011
 |-
 | Castillo
 | Clarence
+| Student (Polytechnic / Undergraduate)
 | 40, 44, 48, TR15
 | 2014 - present
 |-
 | Chan
 | Yuan Wei Oliver
+| Student (Pre-Tertiary)
 | 23, 35, 39, 43, 46, 57, B3, TR13
 | 2011-2016
 |-
 | Charoenlustavee
 | Suptakorn
+| Intern (Undergraduate)
 | 
 | 2010
 |-
 | Chay
 | Zhu En
+| Intern turned Collaborator
 | 15, 16, 48, 52
 | 2010 - present 
 |-
 | Chen
 | Kenneth Joel
+| Student (Polytechnic)
 | 37
 | 
 |-
 | Chew
 | Justin Sam
+|
 | 49
 | 2015-2016
 |-
 | Chia
 | Ching Yee
+| Student (Secondary)
 | 11, B3, TR4
 | 2009
 |-
 | Chong
 | Wee Yong
+| Student (Polytechnic)
 | TR12
 | 2010-2011
 |-
 | Chu
 | Qing Hao
+| Student (Secondary)
 | B3, TR8
 | 2010
 |-
 | Dundas
 | Jitesh
+| Collaborator
 | 25, TR14
 |
 |-
 | Goh
 | Bing Feng
+| Intern (Undergraduate)
 | 52
 | 2016 - present
 |-
 | Goh
 | Jian Wei Desmond
+| Student (Polytechnic)
 | 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Heng
 | Shao Jie Sean
+| Student (Secondary)
 | 23, 35, B3, TR13
 | 2011-2013
 |-
 | How
 | Jian Ann
+| Student (Polytechnic)
 | 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Keng
 | Ming Hsun Bryan
+| Student (Pre-Tertiary)
 | 23, 35, 39, 43, 46, 57, B3, TR13
 | 2011-2016
 |-
 | Keong
 | Bee Yan
+| Student (Polytechnic)
 | TR11
 | 2010-2011
 |-
 | Koh
 | Yong Zher
+| Intern
 | 36, 42
 |
 |-
 | Kuo
 | Cheng Ju
+| Collaborator
 | 9, 19, A14, A13, A10
 | 2006 - present
 |-
 | Kyaw
 | Suyi Nandar
+| Student (Polytechnic)
 |
 | 2011
 |-
 | Lee
 | Berlinda
+| Student (Polytechnic)
 | TR11
 | 2010-2011
 |-
 | Lee
 | Chin How
+| Student (Polytechnic)
 | 11, 12, 15, 26, 28, 29, 41, TR6, A12
 | 2009-2010
 |-
 | Lee
 | Kun Cheng
+| Student (Polytechnic)
 | 11, 12, 15, 26, 28, 29, 41, TR6, A12
 | 2009-2010
 |-
 | Lee
 | Nicholas
+| Student (Polytechnic)
 | TR5
 | 2009-2010
 |-
 | Leong	
 | Pui Hong Angela
+| Student (Polytechnic)
 | TR11
 | 2010-2011
 |-
 | Leong
 | Wan Ting
+| Student (Secondary)
 | 11, B3, TR4
 | 2009
 |-
 | Li
 | Bryan Tao
+| Collaborator
 | B8
 | 2017-
 |-
 | Lim
 | Hui Juan Joan
+| Student (Undergraduate)
 |
 | 2010
 |-
 | Lim
 | Jin Xing
+| Collaborator
 | B8, B10
 | 2017-
 |-
 | Lim
 | Zhi Rui Joshua
+| Student (Polytechnic)
 | 18, 28, 29, TR9, A16
 | 2009-2011
 |-
 | Lim
 | Zi Guang Glenn
+| Student (Polytechnic)
 | 
 | 2010
 |-
 | Lim
 | Wan Xuan Claudia
+| Student (Secondary)
 | 11, B3, TR4
 | 2009
 |-
 | Lin
 | Yongjie
+| Student (Secondary)
 | B3, TR8
 | 2010
 |-
 | Liu
 | Dianbo
+| Student (Polytechnic)
 | 
 | 2010
 |-
 | Loo
 | Zong Lin Bryan
+| Student (Polytechnic)
 | 18, 33, 41, TR10, A15
 | 2009-2011
 |-
 | Low
 | Xin Zher Samuel
+| Student (Polytechnic)
 | 18, 33, 41, TR10, A15
 | 2009-2011
 |-
 | Li
 | Qing'an Michael
+| Collaborator
 |
 |
 |-
 | Li
 | Tao Bryan
+| Collaborator
 | B8, B10
 | 2017-
 |-
 | Montgomery
 | Cara J.
+| Intern (Graduate)
 | 
 | 2010
 |-
 | Ng
 | Tek Ming
+| Collaborator
 |
 |
 |-
 | Ng
 | Wei Chuan
+| Student (Polytechnic)
 | 28, 29, A16
 | 2010
 |-
 | Ng
 | Poh Hwee Julia
+| Student (Secondary)
 | TR3
 | 2009
 |-
 | Ng
 | Yong Yao
+| Intern (Polytechnic)
 | 13
 | 2008-2009
 |-
 | Ong
 | Yan Chun
+| Student (Secondary)
 | TR3
 | 2009
 |-
 | Oon
 | Si Hao Jack
+| Student (Polytechnic)
 | 11, 12, 15, 26, 28, 29, 41, TR6, A12
 | 2009-2010
 |-
 | Pairoh
 | Gingkaew
+| Intern (Undergraduate)
 |
 | 2010
 |-
 | Shi
 | Dinglie Paul
+| Student (Polytechnic)
 |
 | 2010
 |-
 | Tahat
 | Amani
+| Collaborator
 | 20
 |
 |-
 | Tan
 | Jocelyn
+| Student (Polytechnic)
 | TR12
 | 2010-2011
 |-
 | Teo
 | David
+| Student (Polytechnic)
 | TR5
 | 2009-2010
 |-
 | Teo
 | Jing Wan
+| Student (Polytechnic)
 |
 | 2010
 |-
 | Tham
 | Corinne
+| Student (Polytechnic)
 | TR5
 | 2009-2010
 |-
 | Tongpradith
 | Naritsorn
+| Intern (Undergraduate)
 |
 | 2010
 |-
 | Too
 | Horng Khit Issac
+| Intern (Undergraduate)
 | 24, B3
 | 2013-2014
 |-
 | Toon
 | Xiu Fang
+| Student (Polytechnic)
 | 
 | 2010
 |-
 | Tun
 | Thiri
+| Student (Polytechnic)
 | 
 | 2011
 |-
 | Weng
 | Jin Ying Jinny
+| Student (Polytechnic)
 | TR11
 | 2010-2011
 |-
 | Wong
 | Choon Kit Adison
+| Collaborator
 | B11
 | 2017-
 |-
 | Zhang
 | Frendy
+| Intern (Polytechnic)
 | 
 | 2008-2009
 |}
