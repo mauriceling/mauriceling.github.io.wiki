@@ -8,4 +8,4 @@ To do so; I have to synthesize various aspects of biology, computer science, and
 
 Science is as much a social and cultural pursuit as a rational one. Hence, I am also interested in the social, cultural, and educational aspect of science. How we do science? How we teach science? How we interact with seniors, colleagues, and students? How we agree to disagree, argue professionally; and yet, maintain professional and personal friendships? This, I explore through an (auto)ethnographical and (auto)biographical point of view. 
 
-In the primary research to product development continuum, I place myself at the application-directed research to product prototype stage. Naturally, I have the need to see where can my research eventuate without the full enthusiasm to bring the research to result in an actual product. As a result, I will rather pass the baton to the next in line to finish the home-run.
+In the primary research to product development continuum, I place myself at the application-directed research to product prototype stage. I will prefer to handover to the next team to actualize the eventual product. 
