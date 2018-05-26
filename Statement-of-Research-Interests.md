@@ -1,6 +1,6 @@
 I am interested in life itself. My approach towards understanding the many mysteries of life is through the use of bioinformatics and computational biology - the interdisciplinary area of biology, computer science, and statistics. 
 
-Current bio-experimental techniques often produced large volumes of data. The bottleneck is usingthese data efficiently. I believe that much of science has been deductionist (breaking down to study each component in detail). Do we know enough to "re-design" or "re-build" a cell? What are the construction rules?
+Current bio-experimental techniques often produced large volumes of data. The bottleneck is using these data efficiently. I believe that much of science has been deductionist (breaking down to study each component in detail). Do we know enough to "re-design" or "re-build" a cell? What are the construction rules?
 
 I view this through 2 different lenses. 
 
