@@ -1,3 +1,5 @@
+[A25] (Invited Talk) Ling, MHT. 2018. Digital Organism for Evolutionary Insights. National Supercomputing Centre (Singapore) and the Association for Medical and Bioinformatics Singapore (AMBIS) Public Seminar. May 25, 2018. [[Abstract](https://mailchi.mp/efdacb5b822a/nscc-ambis-343611)]
+
 [A24] (Invited Talk) Ling, MHT. 2018. Studying Evolution by Laboratory Experimentation and Digital Organism. Public Seminar. School of Data Sciences, Perdana University, Malaysia. [[Abstract](http://www.perdanauniversity.edu.my/event/studying-evolution-laboratory-experimentation-digital-organism-simulations/)]
 
 [A23] (Invited Talk) Ling, MHT. 2017. AdvanceSyn Studio(TM): A BioCad Tool for Designing and Modeling Microbes in SynBio. Synthetic Biology and the Bio economy – Accelerating Industrialisation, Commercialisation and Productivity, Singapore. 23-24 January 2017.
