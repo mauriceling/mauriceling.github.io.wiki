@@ -6,7 +6,7 @@ Here is a summary of the computational and statistical tools that I am working o
 1. [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
 1. [[Notarization Code Generator and Logging Service (NotaLogger)]]
 1. [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
-1. [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
+1. [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
 
 ### Other pages:
 * [Annotated Publications](https://github.com/mauriceling/mauriceling.github.io/wiki/Computational-and-Statistical-Tools-for-Research---Annotated-Publications)
@@ -17,4 +17,4 @@ Here is a summary of the computational and statistical tools that I am working o
 * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
 * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
 * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
-* Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
+* Tools: [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
