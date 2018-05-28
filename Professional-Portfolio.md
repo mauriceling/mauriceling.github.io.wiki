@@ -23,7 +23,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
     * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
     * Tools: [[Notarization Code Generator and Logging Service (NotaLogger)]]
     * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
-    * Tools: [[A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)]]
+    * Tools: [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
 * Theme 4: [[Portraits of Science and Education]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Portrait-of-Science-and-Education---Annotated-Publications)
 * [[Returns on Grants: Benchmark of Personal R&D Output]]
