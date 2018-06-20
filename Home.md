@@ -9,6 +9,7 @@
 **My Public Repositories on Github**
 * [copads](https://github.com/mauriceling/copads): Collection of Python Algorithms and Data Structures
 * [dose](https://github.com/mauriceling/dose): Digital Organism Simulation Environment
+* [serebo](https://github.com/mauriceling/serebo): Secured Recorder Box based on Blockchain
 * [tapps](https://github.com/mauriceling/tapps): Technical (Analysis) and Applied Statistics System 
 
 **My Other (External) Profiles**
