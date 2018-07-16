@@ -8,7 +8,7 @@ The allowable deductions are:
 * <b>Patents.</b> 30% of cost, up to 5000, incurred in the filing process of each patent may be deducted. The rest should be offset by revenue derived from the patent.
 * <b>Publication cost.</b> Any cost related to publications can be deducted.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$3122</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$3077</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -138,7 +138,7 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $213480
 |}
 
-Number of manuscripts equivalents = <b>68.4</b> comprising of 
+Number of manuscripts equivalents = <b>69.4</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -146,8 +146,8 @@ Number of manuscripts equivalents = <b>68.4</b> comprising of
 ! Manuscript Equivalents
 |-
 | Peer-reviewed manuscripts
-| 58
-| 58
+| 59
+| 59
 |-
 | Books (monographs and collections)
 | 5
@@ -162,6 +162,6 @@ Number of manuscripts equivalents = <b>68.4</b> comprising of
 | 4.1
 |-
 | Total:
-| 115
-| 68.4
+| 116
+| 69.4
 |}
