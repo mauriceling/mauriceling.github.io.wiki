@@ -121,13 +121,13 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B11] Wong, A, Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds). Encyclopedia of Bioinformatics and Computational Biology. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204469)]
+[B11] Wong, A, Ling, MHT. 2018. [[Characterization of Transcriptional Activities.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds) Encyclopedia of Bioinformatics and Computational Biology, 1st Edition. ISBN 978-0-12811-414-8. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204469)]
 
-[B10] Li, BT, Lim, JX, Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds). Encyclopedia of Bioinformatics and Computational Biology. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338201647)]
+[B10] Li, BT, Lim, JX, Ling, MHT. 2018. [[Analyzing Transcriptome-Phenotype Correlations.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds) Encyclopedia of Bioinformatics and Computational Biology, 1st Edition. ISBN 978-0-12811-414-8. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338201647)]
 
-[B9] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds). Encyclopedia of Bioinformatics and Computational Biology. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204652)]
+[B9] Ling, MHT. 2018. [[Survey of Antisense Transcription.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds) Encyclopedia of Bioinformatics and Computational Biology, 1st Edition. ISBN 978-0-12811-414-8. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204652)]
 
-[B8] Lim, JX, Li, BT, Ling, MHT. 2018. [[Sequence Composition.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds). Encyclopedia of Bioinformatics and Computational Biology. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204391)]
+[B8] Lim, JX, Li, BT, Ling, MHT. 2018. [[Sequence Composition.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds) Encyclopedia of Bioinformatics and Computational Biology, 1st Edition. ISBN 978-0-12811-414-8. [[Abstract](https://www.sciencedirect.com/science/article/pii/B9780128096338204391)]
 
 [B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
 
