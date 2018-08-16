@@ -31,5 +31,5 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
 ## Teaching Portfolio
 * [[Statement of Teaching Philosophy]]
 * [[Course Development]]
-* [[Courses Taught]]
+* [[Teaching Experiences]]
 
