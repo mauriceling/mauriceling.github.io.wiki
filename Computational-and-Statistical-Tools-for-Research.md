@@ -1,5 +1,5 @@
-Here is a summary of the computational and statistical tools that I am working or had worked on:
-1. [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki) is compilation of Python data structures and its algorithms, which I can reuse in various projects/tools. As a result, COPADS does serve as a germination ground for potential projects/tools.
+List of computational and statistical tools that I am working or had worked on:
+1. [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
 1. [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
 1. [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
 1. [[Hypergraph Database Management System (HygDAS)]]
