@@ -107,6 +107,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [29] Koh, YZ, Ling, MHT. 2014. [[Catalog of Biological and Biomedical Databases Published in 2013.]] iConcept Journal of Computational and Mathematical Biology 3: 3.
 
+> There had been a large number of biological and biomedical related databases being created over the years with a steady rise of about 10% from 2005 to 2012. However, it is difficult to navigate the range of databases as there is no current database inventory and links to databases are embedded in their respective publications. In this study, we developed a set of 91 cataloging tags based on software repositories and listed 379 database papers published in 2013. Of which, only 290 database papers have URL links to the databases. Therefore, only 290 databases were cataloged. Our catalog is given in appendix.
+
 [30] Chew, JS, Ling, MHT. 2016. [[TAPPS Release 1: Plugin-Extensible Platform for Technical Analysis and Applied Statistics.]] Advances in Computer Science: an international journal 5(1): 132-141.
 
 > In this first article, the main features of TAPPS were described: (1) a thin platform with (2) a CLI-based, domain-specific command language where (3) all analytical functions are implemented as plugins. This results in a defined plugin system, which enables rapid prototyping and testing of analysis functions. This article also describes the architecture and implementation of TAPPS in a level of detail sufficient for interested developers to fork the code for further improvements.
