@@ -11,3 +11,5 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 1. **Research Skills: Approaches, Designs & Methods** for Northumbria University Master of Science in Health Sciences (Management) since 2017
 1. **Introduction to Coding using Python**, 1-day workshop for corporate clients via NTUC Learning Hub since 2018
 1. **iGEM (International Genetically Engineered Machine)** team mentoring for National University of Singapore since 2017
+
+Total cumulative contact hours is **560 hours**.
