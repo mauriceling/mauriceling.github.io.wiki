@@ -16,6 +16,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
     * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
 * Theme 3: [[Computational and Statistical Tools for Research]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Computational-and-Statistical-Tools-for-Research---Annotated-Publications)
+    * Tools: [AdvanceSyn Toolkit](https://github.com/mauriceling/advancesyntoolkit/wiki)
     * Tools: [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
     * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
     * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
