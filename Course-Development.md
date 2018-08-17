@@ -1,4 +1,4 @@
-Since February 1st, 2017; I was involved in developing the following course materials:
+Since February 1st, 2017; I developed the following course materials:
 1. 6-hour workshop for staff development training (for Temasek Polytechnic) on **Basic Sequence Analysis using Web-Based Tools**
 1. 45-hour module for continuing education and training (for Temasek Polytechnic) on **Introductory Biology**
 1. 45-hour module for continuing education and training (for Temasek Polytechnic) on **Introduction to Genomic Techniques**
