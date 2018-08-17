@@ -1,4 +1,5 @@
 List of computational and statistical tools that I am working or had worked on:
+1. [AdvanceSyn Toolkit](https://github.com/mauriceling/advancesyntoolkit/wiki)
 1. [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
 1. [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
 1. [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
@@ -10,6 +11,7 @@ List of computational and statistical tools that I am working or had worked on:
 
 ### Other pages:
 * [Annotated Publications](https://github.com/mauriceling/mauriceling.github.io/wiki/Computational-and-Statistical-Tools-for-Research---Annotated-Publications)
+* Tools: [AdvanceSyn Toolkit](https://github.com/mauriceling/advancesyntoolkit/wiki)
 * Tools: [Collection of Python Algorithms and Data Structures (COPADS)](https://github.com/mauriceling/copads/wiki)
 * Tools: [[Cyber Laboratory Notebook for Biologists and Bioinformaticists (CyNote)]]
 * Tools: [Digital Organisms Simulation Environment (DOSE)](https://github.com/mauriceling/dose/wiki)
