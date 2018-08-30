@@ -3,7 +3,7 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * **Bioinformatics** for MDIS International Foundation Diploma in Biomedical Sciences since 2017
 * _[Retired in 2018]_ **Professional Skills** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 1 module via MDIS from 2017 to 2018
 * _[Retired in 2018]_ **Practical Skills in Biosciences** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 1 module via MDIS from 2017 to 2018
-* _[Retired in 2018]_ Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via MDIS from 2017 to 2018
+* _[Retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via MDIS from 2017 to 2018
 * **Research Skills in Applied Sciences** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 2 module via MDIS since 2017
 * **Investigative Microbiology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via MDIS since 2017
 * **Applied Bioinformatics** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via MDIS since 2017
