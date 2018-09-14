@@ -123,7 +123,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B11] Wong, A, Ling, MHT. 2019. [[Characterization of Transcriptional Activities.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 830-841. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20446-9)]
 
-[B10] Li, BT, Lim, JX, Ling, MHT. 2019. [[Analyzing Transcriptome-Phenotype Correlations.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 819-824. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20164-7)]
+[B10] Li, BT, Lim, JX, Ling, MHT. 2019. [[Analyzing Transcriptome-Phenotype Correlations.]] In:
+Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 819-824. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20164-7)]
 
 [B9] Ling, MHT. 2019. [[Survey of Antisense Transcription.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 842-846. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20465-2)]
 
