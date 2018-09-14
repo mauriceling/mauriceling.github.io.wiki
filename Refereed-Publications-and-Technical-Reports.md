@@ -121,14 +121,14 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B11] Wong, A, Ling, MHT. 2019. [[Characterization of Transcriptional Activities.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 830-841. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20446-9)]
+[B11] Wong, A, Ling, MHT. 2019. [[Characterization of Transcriptional Activities.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 830-841. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20446-9)]
 
 [B10] Li, BT, Lim, JX, Ling, MHT. 2019. [[Analyzing Transcriptome-Phenotype Correlations.]] In:
 Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 819-824. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20164-7)]
 
-[B9] Ling, MHT. 2019. [[Survey of Antisense Transcription.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 842-846. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20465-2)]
+[B9] Ling, MHT. 2019. [[Survey of Antisense Transcription.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 842-846. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20465-2)]
 
-[B8] Lim, JX, Li, BT, Ling, MHT. 2019. [[Sequence Composition.]] In Shoba Ranganathan, Kenta Nakai, Christian Schonbach (eds), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 323-326. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20439-1)]
+[B8] Lim, JX, Li, BT, Ling, MHT. 2019. [[Sequence Composition.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 323-326. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20439-1)]
 
 [B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
 
