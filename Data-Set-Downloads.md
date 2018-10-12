@@ -1,3 +1,5 @@
+[24] [GO_KO_Pstutzeri.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GO_KO_Pstutzeri.zip)
+
 [23] [COPADS-IV.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-IV.xlsx) (2015)
 > Data set for Ling, MHT. 2016. [[COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.]] Advances in Computer Science: an international journal 5(3): 5-11.
 
