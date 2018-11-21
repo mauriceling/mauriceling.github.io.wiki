@@ -18,4 +18,4 @@
 
 > Scholarly publication is a common productivity metric for researchers of all levels. Despite the benefits of publications to pre-undergraduate and undergraduate research students, they tend to be less productive in terms of publication counts than graduate research students. Here, I narrate my personal experiences as an attempt to try to convince fellow pre-tertiary and undergraduate research mentors research mentors to consider publications as a suitable endpoint for any research projects, as they can have lasting mutual benefits to both the student / mentee, and project mentors.
 
-[7] Ling, MHT. 2018. Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research. To appear in Advances in Biotechnology and Microbiology.
+[7] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] To appear in Advances in Biotechnology and Microbiology.
