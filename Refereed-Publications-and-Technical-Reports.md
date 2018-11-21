@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[61] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] To appear in Advances in Biotechnology and Microbiology.
+
 [60] Lim, JX, Ling, MHT. 2018. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] To appear in EC Proteomics and Bioinformatics.
 
 [59] Ling MHT. 2018. [[RANDOMSEQ: Python Command‒line Random Sequence Generator.]] MOJ Proteomics & Bioinformatics 7(4):206‒208. 
