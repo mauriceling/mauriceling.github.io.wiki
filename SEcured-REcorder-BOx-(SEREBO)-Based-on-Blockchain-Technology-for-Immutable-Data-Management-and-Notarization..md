@@ -1,4 +1,4 @@
-Citation: Ling, MHT. 2018. SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization. MOJ Proteomics & Bioinformatics 7(6):169‒174.
+**Citation:** Ling, MHT. 2018. SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization. MOJ Proteomics & Bioinformatics 7(6):169‒174.
 
 Link to [[PDF](https://medcraveonline.com/MOJPB/MOJPB-07-00253.pdf)]. Link to [wiki](https://github.com/mauriceling/serebo/wiki) in [repository](https://github.com/mauriceling/serebo).
 
