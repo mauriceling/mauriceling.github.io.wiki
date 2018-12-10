@@ -1,6 +1,8 @@
 ## My Refereed Publications
 
-[61] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] To appear in Advances in Biotechnology and Microbiology.
+[62] Ling, MHT. 2018. [[SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization.]] MOJ Proteomics & Bioinformatics 7(6):169‒174.
+
+[61] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] Advances in Biotechnology and Microbiology 11(5):555824.
 
 [60] Lim, JX, Ling, MHT. 2018. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] To appear in EC Proteomics and Bioinformatics.
 
