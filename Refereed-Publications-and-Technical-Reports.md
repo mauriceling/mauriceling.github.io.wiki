@@ -136,15 +136,15 @@ Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computati
 
 [B8] Lim, JX, Li, BT, Ling, MHT. 2019. [[Sequence Composition.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 323-326. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20439-1)]
 
-[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
+[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
 
-[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
-[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
-[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM, Volume 1](https://www.novapublishers.com/catalog/product_info.php?products_id=64310), page 1-106. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 1-106. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
-[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In [Microarrays: Principles, Applications and Technologies](https://www.novapublishers.com/catalog/product_info.php?products_id=46951). Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
+[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/). iConcept Press Pty Ltd. ISBN 978-1-453753-859.
 
