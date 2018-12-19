@@ -166,3 +166,5 @@ Number of manuscripts equivalents = <b>72.4</b> comprising of
 | 119
 | 72.4
 |}
+
+<b>My gross grant amount of <i>$525480</i> (before any of my listed deductions) divided by <i>72.4</i> manuscript equivalents still put me at <i>$7082</i> per manuscript equivalent.</b>
