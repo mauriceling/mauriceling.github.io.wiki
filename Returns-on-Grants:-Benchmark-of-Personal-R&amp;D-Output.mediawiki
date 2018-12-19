@@ -3,7 +3,7 @@ In the citation for Barbara McClintock's Nobel Prize, Professor Ringertz of Karo
 Grants comprises of the total amount of money I am given for research and development activities. ROG will then be the quotient of grants less allowable deductions (accessible grant) and the number of manuscripts produced.
 
 The allowable deductions are:
-* <b>Manpower.</b> $25000 per personnel/year and only 1 deduction/year/personnel can be deducted as manpower cost provided a peer-reviewed manuscript from the personnel is accepted within 2 years of the funding period. Each peer-reviewed manuscript can only be used for 1 deduction.
+* <b>Manpower.</b> Each peer-reviewed manuscript can only be used for 1 deduction of $25000 as manpower cost provided that the peer-reviewed manuscript is accepted within 2 years of the funding period. 
 * <b>Equipment.</b> 90% of equipment shared by different R&D groups (common equipment) and 80% of other equipment can be deducted.
 * <b>Patents.</b> 30% of cost, up to 5000, incurred in the filing process of each patent may be deducted. The rest should be offset by revenue derived from the patent.
 * <b>Publication cost.</b> Any cost related to publications can be deducted.
