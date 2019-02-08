@@ -1,6 +1,6 @@
 **Citation:** Lee, CH, Oon, JSH, Lee, KC, Lee, CH, Ling, MHT. 2012. Escherichia coli ATCC 8739 Adapts to the Presence of Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Extended Culture. ISRN Microbiology 2012, Article ID 965356.
 
-Link to [[Full Text](http://www.isrn.com/journals/microbiology/2012/965356/)] and [[PDF](http://downloads.isrn.com/journals/microbiology/2012/965356.pdf)].
+Link to [[Abstract](https://www.ncbi.nlm.nih.gov/pubmed/23724334)], [[Full Text](https://dx.doi.org/10.5402/2012/965356)] and [[PDF](http://downloads.hindawi.com/archive/2012/965356.pdf)].
 
 Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B26%5D%20Escherichia%20coli%20ATCC%208739%20Adapts%20to%20the%20Presence%20of%20Sodium%20Chloride%2C%20Monosodium%20Glutamate%2C%20and%20Benzoic%20Acid%20after%20Extended%20Culture.pdf)] in my own archive.
 
