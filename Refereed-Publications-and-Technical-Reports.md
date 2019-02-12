@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[63] Suwinski, P, Ong, CK, Ling, MH, Poh, YM, Khan, AM, Ong, HS. 2019. [[Advancing Personalized Medicine through the Application of Whole Exome Sequencing and Big Data Analytics.]]
+[63] Suwinski, P, Ong, CK, Ling, MH, Poh, YM, Khan, AM, Ong, HS. 2019. [[Advancing Personalized Medicine through the Application of Whole Exome Sequencing and Big Data Analytics.]] Frontiers in Genetics 10: 49. 
 
 [62] Ling, MHT. 2018. [[SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization.]] MOJ Proteomics & Bioinformatics 7(6):169‒174.
 
