@@ -4,3 +4,16 @@ Overall, I had received good feedback from my students. A sample of feedback are
 * Understanding, knowledgeable and relatable
 * Well-versed in executing Excel functions and also imparting knowledge regarding its functions
 * Gives many examples
+
+**Trainer's effectiveness from corporate training sessions at NTUC Learning Hub):**
+* 4.3 out of 5 (n = 17), Introduction to Coding using Python (NTUH-UDSIT03-18-0654) on 02 November 2018
+* 4.5 out of 5 (n = 20), Introduction to Coding using Python (NTUH-UDSIT03-18-0656) on 14 November 2018
+* 4.3 out of 5 (n = 17), Introduction to Coding using Python (NTUH-UDSIT03-18-0657) on 19 November 2018
+* 4.5 out of 5 (n = 19), Introduction to Coding using Python (NTUH-UDSIT03-18-0658) on 10 December 2018
+* 4.2 out of 5 (n = 25), Basic Python Programming for Analytics (NTUH-E2IMS05-18-0659) on 14 December 2018
+* 4.2 out of 5 (n = 13), Introduction to Coding using Python (NTUH-UDSIT03-18-0659) on 19 December 2018
+* 4.2 out of 5 (n = 10), Data Analytics with Python (NTUH-UDSIT09-19-0650) on 07 January 2019
+* 4.1 out of 5 (n = 18), Introduction to Coding using Python (NTUH-UDSIT03-19-0651) on 28 January 2019
+
+**Students' evaluation scores from teaching in Temasek Polytechnic to the statement "_Overall, the lecturer has been effective in facilitating student learning._":**
+* 91.5% in agreement (43 out of 47 surveyed students), Statistics for Applied Science, October 2018 semester
