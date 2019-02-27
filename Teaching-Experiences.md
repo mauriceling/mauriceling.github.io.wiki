@@ -16,5 +16,6 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * **Research Skills: Approaches, Designs & Methods** for Northumbria University Master of Science in Health Sciences (Management) via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 * **Research Skills in Applied Sciences** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 2 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 * _[Module retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
+* **Statistics for Applied Science** for various diplomas under School of Applied Sciences in [Temasek Polytechnic](http://www.tp.edu.sg/) from 2018
 
 Total cumulative contact hours is **1100 hours**.
