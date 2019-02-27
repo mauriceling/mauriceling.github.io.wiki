@@ -5,7 +5,7 @@ Overall, I had received good feedback from my students. A sample of feedback are
 * Well-versed in executing Excel functions and also imparting knowledge regarding its functions
 * Gives many examples
 
-**Trainer's effectiveness from corporate training sessions at NTUC Learning Hub):**
+**Trainer's effectiveness from corporate training sessions at NTUC Learning Hub:**
 * 4.3 out of 5 (n = 17), Introduction to Coding using Python (NTUH-UDSIT03-18-0654) on 02 November 2018
 * 4.5 out of 5 (n = 20), Introduction to Coding using Python (NTUH-UDSIT03-18-0656) on 14 November 2018
 * 4.3 out of 5 (n = 17), Introduction to Coding using Python (NTUH-UDSIT03-18-0657) on 19 November 2018
