@@ -1,6 +1,7 @@
 Since February 1st, 2017; I was involved in the teaching / delivery of the following courses:
 * **Animal and Plant Biology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2019
 * **Applied Bioinformatics** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
+* **Basic Python Programming for Analytics**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 * **Basic Sequence Analysis using Web-Based Tools**, 1-day staff development workshop for Temasek Polytechnic in 2017
 * **Bioinformatics** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2017
 * **Business Analytics with Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
