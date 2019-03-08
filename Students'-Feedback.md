@@ -14,6 +14,7 @@ Overall, I had received good feedback from my students. A sample of feedback are
 * 4.2 out of 5 (n = 13), Introduction to Coding using Python (NTUH-UDSIT03-18-0659) on 19 December 2018
 * 4.2 out of 5 (n = 10), Data Analytics with Python (NTUH-UDSIT09-19-0650) on 07 January 2019
 * 4.1 out of 5 (n = 18), Introduction to Coding using Python (NTUH-UDSIT03-19-0651) on 28 January 2019
+* 4.4 out of 5 (n = 09), Data Analytics with Python (NTUH-UDSIT09-19-0652) on 03 March 2019
 
 **Students' evaluation scores from teaching in Temasek Polytechnic to the statement "_Overall, the lecturer has been effective in facilitating student learning._":**
 * 91.5% in agreement (43 out of 47 surveyed students), Statistics for Applied Science, October 2018 semester
