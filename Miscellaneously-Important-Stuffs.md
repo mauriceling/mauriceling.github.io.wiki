@@ -1,1 +1,1 @@
-1. [[Setting up your system for bioinformatics]]
+1. [[Setting up your system for bioinformatics (Git and Python)]]
