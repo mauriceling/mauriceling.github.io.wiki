@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[65] Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Accepted.
+
 [64] Ling, MHT. 2019. [[Science/Education Portraits IV: Experiences from a Decade as Informal Career Counsellor can be Summarized as Personopreneurship.]] Acta Scientific Medical Sciences 3(3): 151-156.
 
 [63] Suwinski, P, Ong, CK, Ling, MH, Poh, YM, Khan, AM, Ong, HS. 2019. [[Advancing Personalized Medicine through the Application of Whole Exome Sequencing and Big Data Analytics.]] Frontiers in Genetics 10: 49. 
