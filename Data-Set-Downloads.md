@@ -1,3 +1,5 @@
+[25] [DeNovoProteinDomains.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovoProteinDomains.zip) (2019)
+
 [24] [GO_KO_Pstutzeri.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GO_KO_Pstutzeri.zip)
 
 [23] [COPADS-IV.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-IV.xlsx) (2015)
