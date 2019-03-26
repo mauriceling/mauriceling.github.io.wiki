@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[65] Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Accepted.
+[65] Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Acta Scientific Microbiology 2(4): 109-112.
 
 [64] Ling, MHT. 2019. [[Science/Education Portraits IV: Experiences from a Decade as Informal Career Counsellor can be Summarized as Personopreneurship.]] Acta Scientific Medical Sciences 3(3): 151-156.
 
