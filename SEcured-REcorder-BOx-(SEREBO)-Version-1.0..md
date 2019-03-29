@@ -1,0 +1,3 @@
+**Citation:** Ling, MHT. 2019. SEcured REcorder BOx (SEREBO) Version 1.0. To appear in Current STEM, Volume 1. Nova Science Publishers, Inc.
+
+Data authenticity is crucial in many industries. A major aspect of data authenticity is to ensure that a created file is not fraudulently or purposefully edited; for example, changing the data file without affecting the date time stamp. Blockchain technology ensures data authenticity as recorded data is not mutable. This manuscript documents the implementation and the codes of SEREBO and licensed under GNU General Public License version 3. SEREBO codebase is hosted and available for forking at https://github.com/mauriceling/serebo.
