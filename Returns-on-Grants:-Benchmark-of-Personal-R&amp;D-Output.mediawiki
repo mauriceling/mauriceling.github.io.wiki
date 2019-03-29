@@ -9,7 +9,7 @@ The allowable deductions are:
 * <b>Publication cost.</b> Any cost related to publications can be deducted.
 * <b>Bringing forward of unused deductions.</b> 25% of unused deductions can be brought forward to the following years. This is in concordance to how company losses can be brought forward to negate profits in subsequent years for tax computation.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$2194</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$2185</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -161,16 +161,16 @@ Number of manuscripts equivalents = <b>75.4</b> comprising of
 | 3.0
 |-
 | Book chapters (peer-reviewed and un-reviewed)
-| 11
-| 3.3
+| 12
+| 3.6
 |-
 | Technical reports, Un-reviewed manuscripts, Abstracts, Posters and Talks
 | 41
 | 4.1
 |-
 | Total:
-| 122
-| 75.4
+| 123
+| 75.7
 |}
 
-<b>My gross grant amount of <u>$532680</u> (before any of my listed deductions) divided by <u>75.4</u> manuscript equivalents still put me at <u>$7065</u> per manuscript equivalent.</b>
+<b>My gross grant amount of <u>$532680</u> (before any of my listed deductions) divided by <u>75.7</u> manuscript equivalents still put me at <u>$7037</u> per manuscript equivalent.</b>
