@@ -1,4 +1,8 @@
+[26] [Pseudomonas-balearica.xlsx](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/Pseudomonas-balearica.xlsx) (2019)
+> Data set for Maitra, A, Ling, MHT. 2019. [[Codon Usage Bias and Peptide Properties of Pseudomonas balearica DSM 6083T.]] MOJ Proteomics & Bioinformatics 8(2):27‒39.
+
 [25] [DeNovoProteinDomains.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovoProteinDomains.zip) (2019)
+> Data set for Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Acta Scientific Microbiology 2(4): 109-112.
 
 [24] [GO_KO_Pstutzeri.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GO_KO_Pstutzeri.zip)
 
