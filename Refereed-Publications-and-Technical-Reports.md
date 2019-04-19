@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[67] Maitra, A, Ling, MHT. 2019. [[Codon Usage Bias and Peptide Properties of Pseudomonas balearica DSM 6083T.]] MOJ Proteomics & Bioinformatics 8(2):27‒39.
+
 [66] Kim, JH, Ling, MHT. 2019. [[Proteome Diversities Among 19 Archaebacterial Species.]] Acta Scientific Microbiology 2(5): 20-27.
 
 [65] Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Acta Scientific Microbiology 2(4): 109-112.
