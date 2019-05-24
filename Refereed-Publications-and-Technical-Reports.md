@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[68] Thong-Ek, C, Usman, S, Woo, JH, Chua, JW, Kwek, BZN, Ardhanari-Shanmugam, KD, B, V, Shahrukh, K, Ling, MHT. 2019. [[Potential De Novo Origins of Archaebacterial Glycerol-1-Phosphate Dehydrogenase (G1PDH).]] Acta Scientific Microbiology 2(6): 106-110.
+
 [67] Maitra, A, Ling, MHT. 2019. [[Codon Usage Bias and Peptide Properties of Pseudomonas balearica DSM 6083T.]] MOJ Proteomics & Bioinformatics 8(2):27‒39.
 
 [66] Kim, JH, Ling, MHT. 2019. [[Proteome Diversities Among 19 Archaebacterial Species.]] Acta Scientific Microbiology 2(5): 20-27.
