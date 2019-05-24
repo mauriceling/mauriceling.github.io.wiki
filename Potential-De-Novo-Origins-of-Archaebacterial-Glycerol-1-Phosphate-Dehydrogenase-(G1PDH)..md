@@ -2,6 +2,6 @@
 
 Link to [[PDF](https://actascientific.com/ASMI/pdf/ASMI-02-0249.pdf)].
 
-Here is the permanent [PDF] link to my archive.
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B68%5D%20G1PDH.pdf)] link to my archive.
 
 Eubacterial glycerol-1-phosphate dehydrogenase (G1PDH) may originate from archaebacteria by horizontal gene transfer; however, the origins of archaebacterial G1PDH remains unanswered. While recent studies show possible de novo origination of protein encoding genes and functional promoters, the mechanism of de novo origins of functional genes remains debatable. In this study, we examine the probability of de novo emergence of putative G1PDH from random sequences. Our results show that high number of open reading frames in random sequences and 71.8% of randomly generated sequences have 9.88% probability of being putative G1PDH. Hence, de novo origination archaebacterial G1PDH from random sequences is plausible.
