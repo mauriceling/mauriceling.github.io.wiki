@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[69] Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences
+
 [68] Thong-Ek, C, Usman, S, Woo, JH, Chua, JW, Kwek, BZN, Ardhanari-Shanmugam, KD, B, V, Shahrukh, K, Ling, MHT. 2019. [[Potential De Novo Origins of Archaebacterial Glycerol-1-Phosphate Dehydrogenase (G1PDH).]] Acta Scientific Microbiology 2(6): 106-110.
 
 [67] Maitra, A, Ling, MHT. 2019. [[Codon Usage Bias and Peptide Properties of Pseudomonas balearica DSM 6083T.]] MOJ Proteomics & Bioinformatics 8(2):27‒39.
