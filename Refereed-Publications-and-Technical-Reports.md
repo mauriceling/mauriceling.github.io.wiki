@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[69] Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences
+[69] Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences 3(7): 113-117.
 
 [68] Thong-Ek, C, Usman, S, Woo, JH, Chua, JW, Kwek, BZN, Ardhanari-Shanmugam, KD, B, V, Shahrukh, K, Ling, MHT. 2019. [[Potential De Novo Origins of Archaebacterial Glycerol-1-Phosphate Dehydrogenase (G1PDH).]] Acta Scientific Microbiology 2(6): 106-110.
 
