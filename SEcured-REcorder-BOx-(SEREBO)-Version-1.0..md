@@ -1,4 +1,4 @@
-**Citation:** Ling, MHT. 2019. SEcured REcorder BOx (SEREBO) Version 1.0.  In Current STEM, Volume 2. pp. 67-154. Nova Science Publishers, Inc.
+**Citation:** Ling, MHT. 2019. SEcured REcorder BOx (SEREBO) Version 1.0.  In Current STEM, Volume 2. pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
 
 Link to the [[volume](https://novapublishers.com/shop/current-stem-volume-2/)].
 
