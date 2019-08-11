@@ -143,7 +143,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc.
+[B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
 
 [B11] Wong, A, Ling, MHT. 2019. [[Characterization of Transcriptional Activities.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 830-841. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20446-9)]
 
