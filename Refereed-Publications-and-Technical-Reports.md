@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[71] Chang, ED, Ling, MHT. 2019. [[Explaining Monod in Terms of Escherichia coli Metabolism.]] Acta Scientific Microbiology 2(9): 66-71.
+
 [70] Ling, MHT. 2019. [[Science/Education Portraits V: The Scientific Tertiary Education that I had Envisioned.]] Acta Scientific Medical Sciences 2(8): 75-79.
 
 [69] Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C, Ling, MHT. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences 3(7): 113-117.
