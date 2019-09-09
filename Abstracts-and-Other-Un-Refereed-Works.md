@@ -1,3 +1,5 @@
+(Interview) Vavitsas, K. 2019. Strain improvement via computer modelling: an interview with AdvanceSyn. [[Online Interview](https://blogs.plos.org/synbio/2019/09/09/strain-improvement-via-computer-modelling-and-interview-with-advancesyn/)]
+
 [A25] (Invited Talk) Ling, MHT. 2018. Digital Organism for Evolutionary Insights. National Supercomputing Centre (Singapore) and the Association for Medical and Bioinformatics Singapore (AMBIS) Public Seminar. May 25, 2018. [[Abstract](https://mailchi.mp/efdacb5b822a/nscc-ambis-343611)] [[Video Recording](https://youtu.be/DVbmgRoJSWg)]
 
 [A24] (Invited Talk) Ling, MHT. 2018. Studying Evolution by Laboratory Experimentation and Digital Organism. Public Seminar. School of Data Sciences, Perdana University, Malaysia. [[Abstract](http://www.perdanauniversity.edu.my/event/studying-evolution-laboratory-experimentation-digital-organism-simulations/)]
