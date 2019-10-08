@@ -1,4 +1,4 @@
-Here are some of the interesting lineages from myself to some of the greatest minds in scientific history (for fun and entertainment purposes): 
+Here are some of the interesting lineages from myself to some of the greatest minds in scientific history (**for fun and entertainment purposes only**): 
 
 * [6 steps](https://academictree.org/physics/distance.php?username=mauriceling&sessionid=&refresh=1&search1=Maurice+HT+Ling&pid1=37786&search2=Thomas+Hunt+Morgan&pid2=467&includera=1&includepd=1&includers=1&Update=Find+Connection) to [Thomas Hunt Morgan](https://en.wikipedia.org/wiki/Thomas_Hunt_Morgan) (the Morgan of centi-Morgans, unit for genetic/linkage distance)
 * [7 steps](https://academictree.org/physics/distance.php?username=mauriceling&sessionid=&refresh=1&search1=Maurice+HT+Ling&pid1=37786&search2=Jacques+Lucien+Monod&pid2=3350&includera=1&includepd=1&includers=1&Update=Find+Connection) to [Jacques L. Monod](https://en.wikipedia.org/wiki/Jacques_Monod) (the Monod of Monod Equation)
