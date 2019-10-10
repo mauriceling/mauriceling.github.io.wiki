@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[72] Ardhanari-Shanmugam, KD, Shahrukh, K, B, V, Woo, JH, Thong-Ek, C, Usman, S, Kwek, BZN, Chua, JW, Ling, MHT. 2019. [[De Novo Origination of Bacillus subtilis 168 Promoters from Random Sequences.]] Acta Scientific Microbiology 2(11): 07-10.
+
 [71] Chang, ED, Ling, MHT. 2019. [[Explaining Monod in Terms of Escherichia coli Metabolism.]] Acta Scientific Microbiology 2(9): 66-71.
 
 [70] Ling, MHT. 2019. [[Science/Education Portraits V: The Scientific Tertiary Education that I had Envisioned.]] Acta Scientific Medical Sciences 2(8): 75-79.
