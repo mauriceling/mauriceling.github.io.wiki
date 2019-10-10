@@ -1,6 +1,6 @@
 **Citation:** Ardhanari-Shanmugam, KD, Shahrukh, K, B, V, Woo, JH, Thong-Ek, C, Usman, S, Kwek, BZN, Chua, JW, Ling, MHT. 2019. De Novo Origination of Bacillus subtilis 168 Promoters from Random Sequences. Acta Scientific Microbiology 2(11): 07-10.
 
-Link to [[PDF](https://www.actascientific.com/ASMI/pdf/ASMI-02-0336.pdf)].
+Link to [[PDF](https://www.actascientific.com/ASMI/pdf/ASMI-02-0390.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B72%5D%20B%20subtilis%20promoter.pdf)] link to my archive.
 
