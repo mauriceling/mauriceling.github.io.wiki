@@ -5,6 +5,7 @@
 > Data set for Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Acta Scientific Microbiology 2(4): 109-112.
 
 [24] [GO_KO_Pstutzeri.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GO_KO_Pstutzeri.zip)
+> Data set for Lim, JX, Ling, MHT. 2019. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] EC Proteomics and Bioinformatics 3(1): 12-18.
 
 [23] [COPADS-IV.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-IV.xlsx) (2015)
 > Data set for Ling, MHT. 2016. [[COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.]] Advances in Computer Science: an international journal 5(3): 5-11.
