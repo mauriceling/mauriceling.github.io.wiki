@@ -24,7 +24,7 @@
 
 [61] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] Advances in Biotechnology and Microbiology 11(5):555824.
 
-[60] Lim, JX, Ling, MHT. 2018. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] To appear in EC Proteomics and Bioinformatics.
+[60] Lim, JX, Ling, MHT. 2018. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] EC Proteomics and Bioinformatics 3(1): 12-18.
 
 [59] Ling MHT. 2018. [[RANDOMSEQ: Python Command‒line Random Sequence Generator.]] MOJ Proteomics & Bioinformatics 7(4):206‒208. 
 
