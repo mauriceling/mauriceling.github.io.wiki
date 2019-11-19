@@ -4,6 +4,7 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * **Basic Python Programming for Analytics**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 * **Basic Sequence Analysis using Web-Based Tools**, 1-day staff development workshop for Temasek Polytechnic in 2017
 * **Bioinformatics** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2017
+* **Biological Data Analysis** for Diploma in Medical Biotechnology under School of Applied Sciences in [Temasek Polytechnic](http://www.tp.edu.sg/) from 2019
 * **Business Analytics with Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 * **Data Analytics with Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 * **Honours Project** supervision for Northumbria University Bachelor of Science (Hons) in Biotechnology and Bachelor of Science (Hons) in Biomedical Science via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2018
