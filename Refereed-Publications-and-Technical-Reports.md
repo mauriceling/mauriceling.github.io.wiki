@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[73] Ling, MHT. 2019. [[Draft Implementation of a Method to Secure Data by File Fragmentation.]] Acta Scientific Computer Sciences 1(2): 10-13.
+
 [72] Ardhanari-Shanmugam, KD, Shahrukh, K, B, V, Woo, JH, Thong-Ek, C, Usman, S, Kwek, BZN, Chua, JW, Ling, MHT. 2019. [[De Novo Origination of Bacillus subtilis 168 Promoters from Random Sequences.]] Acta Scientific Microbiology 2(11): 07-10.
 
 [71] Chang, ED, Ling, MHT. 2019. [[Explaining Monod in Terms of Escherichia coli Metabolism.]] Acta Scientific Microbiology 2(9): 66-71.
