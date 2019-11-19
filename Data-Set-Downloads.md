@@ -1,3 +1,15 @@
+[30] [DeNovo_BSUpromoter.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovo_BSUpromoter.zip) (2019)
+> Data set for Ardhanari-Shanmugam, KD, Shahrukh, K, B, V, Woo, JH, Thong-Ek, C, Usman, S, Kwek, BZN, Chua, JW, Ling, MHT. 2019. [[De Novo Origination of Bacillus subtilis 168 Promoters from Random Sequences.]] Acta Scientific Microbiology 2(11): 07-10.
+
+[29] [ECO_Monod.xlsx](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/ECO_Monod.xlsx) (2019)
+> Data set or Chang, ED, Ling, MHT. 2019. [[Explaining Monod in Terms of Escherichia coli Metabolism.]] Acta Scientific Microbiology 2(9): 66-71.
+
+[28] [DeNovo_Beta-lactamase.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovo_Beta-lactamase.zip) (2019)
+> Data set for Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C, Ling, MHT. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences 3(7): 113-117.
+
+[27] [DeNovo_G1PDH.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovo_G1PDH.zip) (2019)
+> Data set for Thong-Ek, C, Usman, S, Woo, JH, Chua, JW, Kwek, BZN, Ardhanari-Shanmugam, KD, B, V, Shahrukh, K, Ling, MHT. 2019. [[Potential De Novo Origins of Archaebacterial Glycerol-1-Phosphate Dehydrogenase (G1PDH).]] Acta Scientific Microbiology 2(6): 106-110.
+
 [26] [Pseudomonas-balearica.xlsx](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/Pseudomonas-balearica.xlsx) (2019)
 > Data set for Maitra, A, Ling, MHT. 2019. [[Codon Usage Bias and Peptide Properties of Pseudomonas balearica DSM 6083T.]] MOJ Proteomics & Bioinformatics 8(2):27‒39.
 
