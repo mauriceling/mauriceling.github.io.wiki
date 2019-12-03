@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[74] Ling, MHT. 2019. [[Island: A Simple Forward Simulation Tool for Population Genetics.]] Acta Scientific Computer Sciences 1(2): 20-22.
+
 [73] Ling, MHT. 2019. [[Draft Implementation of a Method to Secure Data by File Fragmentation.]] Acta Scientific Computer Sciences 1(2): 10-13.
 
 [72] Ardhanari-Shanmugam, KD, Shahrukh, K, B, V, Woo, JH, Thong-Ek, C, Usman, S, Kwek, BZN, Chua, JW, Ling, MHT. 2019. [[De Novo Origination of Bacillus subtilis 168 Promoters from Random Sequences.]] Acta Scientific Microbiology 2(11): 07-10.
