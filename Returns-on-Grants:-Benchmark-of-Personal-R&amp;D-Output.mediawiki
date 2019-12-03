@@ -9,7 +9,7 @@ The allowable deductions are:
 * <b>Publication cost.</b> Any cost related to publications can be deducted.
 * <b>Bringing forward of unused deductions.</b> 25% of unused deductions can be brought forward to the following years. This is in concordance to how company losses can be brought forward to negate profits in subsequent years for tax computation.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$1990</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$1967</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -145,7 +145,7 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $166535
 |}
 
-Number of manuscripts equivalents = <b>83.7</b> comprising of 
+Number of manuscripts equivalents = <b>84.7</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -153,8 +153,8 @@ Number of manuscripts equivalents = <b>83.7</b> comprising of
 ! Manuscript Equivalents
 |-
 | Peer-reviewed manuscripts
-| 73
-| 73
+| 74
+| 74
 |-
 | Books (monographs and collections)
 | 5
@@ -169,8 +169,8 @@ Number of manuscripts equivalents = <b>83.7</b> comprising of
 | 4.1
 |-
 | Total:
-| 131
-| 83.7
+| 132
+| 84.7
 |}
 
-<b>My gross grant amount of <u>$537180</u> (before any of my listed deductions) divided by <u>83.7</u> manuscript equivalents still put me at <u>$6418</u> per manuscript equivalent.</b>
+<b>My gross grant amount of <u>$537180</u> (before any of my listed deductions) divided by <u>84.7</u> manuscript equivalents still put me at <u>$6343</u> per manuscript equivalent.</b>
