@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[75] Usman, S, Chua, JW, Ardhanari-Shanmugam, KD, Thong-Ek C, B, V, Shahrukh, K, Woo, JH, Kwek, BZN, Ling, MHT. 2019. [[Pseudomonas balearica DSM 6083T promoters can potentially originate from random sequences.]] MOJ Proteomics & Bioinformatics 8(2): 66‒70.
+
 [74] Ling, MHT. 2019. [[Island: A Simple Forward Simulation Tool for Population Genetics.]] Acta Scientific Computer Sciences 1(2): 20-22.
 
 [73] Ling, MHT. 2019. [[Draft Implementation of a Method to Secure Data by File Fragmentation.]] Acta Scientific Computer Sciences 1(2): 10-13.
