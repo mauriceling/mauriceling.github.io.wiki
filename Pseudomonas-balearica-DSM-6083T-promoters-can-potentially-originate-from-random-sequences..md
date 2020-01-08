@@ -1,0 +1,7 @@
+Citation: Usman, S, Chua, JW, Ardhanari-Shanmugam, KD, Thong-Ek C, B, V, Shahrukh, K, Woo, JH, Kwek, BZN, Ling, MHT. 2019. Pseudomonas balearica DSM 6083T promoters can potentially originate from random sequences. MOJ Proteomics & Bioinformatics 8(2): 66‒70.
+
+Link to [[PDF](https://medcraveonline.com/MOJPB/MOJPB-08-00268.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B75%5D%20P%20balearica%20promoter.pdf)] link to my archive.
+
+Recent studies and researches have proposed that many genes are plausibly emerged from previously non-coding genomic regions. However, how a promoter can emerge and function properly from de novo genes remain debatable as this has not been show in large numbers of organisms. Therefore, this study aims to explore the possibility of de novo evolution of a promoter from random sequences by using Pseudomonas balearica DSM 6083T as the model organism. Our result shows that 39.3% of the generated random sequences have 68.6% probability to be a functional promoter. Evolution simulation was carried out to observe the effect of evolution in the putative P. balearica promoter over generations. The simulation result proves that selection enhances the functionality of the generated random sequences overtime. Therefore, it is plausible that P. balearica promoter could emerge from random sequences, which is consistent with findings from previous studies.
