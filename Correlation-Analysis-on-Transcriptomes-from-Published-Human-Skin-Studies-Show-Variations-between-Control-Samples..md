@@ -1,0 +1,7 @@
+Citation: Teng, RSY, Kwang, JCY, Chin, ASQ, Sanders, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples. EC Clinical and Medical Case Reports 3(6): 143-146.
+
+Link to [[Abstract](https://www.ecronicon.com/eccmc/ECCMC-03-00240.php)] and [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-03-00240.pdf)].
+
+Here is the permanent [[PDF]()] link to my archive.
+
+Reproducibility has been shown to be a problem in many areas of science, leading to a “reproducibility crisis”. Many studies had examined factors limiting experimental reproducibility and one of the factors suggested is the stability of control samples underpinning all experimental findings. This study examines the transcriptomes of the control samples from three published human skin studies using correlation analysis to evaluate the stability of clinical control samples. Our results show significant differences (t-test p-value < 5.4E-5, Mann-Whitney U p-value < 0.00001) between within data set correlations and between data set correlations, suggesting significant differences between control samples from different data sets. This may have potential implications on the interpretation of clinically important results.
