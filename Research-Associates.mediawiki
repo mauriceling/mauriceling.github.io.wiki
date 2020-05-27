@@ -14,6 +14,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | B3, TR8
 | 2010
 |- 
+| Ang
+| Irwin ZL
+| Student (Polytechnic)
+| 77
+| 2019 - 2020
+|-
 | Ardhanari Shanmugam
 | Keerthana Devi
 | Student (Undergraduate)
@@ -86,6 +92,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 37
 | 2010
 |-
+| Cheong
+| Kar Chi
+| Student (Polytechnic)
+| 77
+| 2019 - 2020
+|-
 | Chew
 | Justin Sam
 | Intern (Casual)
@@ -97,6 +109,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Secondary)
 | 11, B3, TR4
 | 2009
+|-
+| Chin
+| Angelena SQ
+| Student (Polytechnic)
+| 77
+| 2020
 |-
 | Chong
 | Wee Yong
@@ -128,11 +146,17 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 
 | 2018
 |-
+| Foong
+| Jun Hang
+| Student (Polytechnic)
+| 77
+| 2020
+|-
 | Goh
 | Bing Feng
 | Intern (Undergraduate)
 | 52
-| 2016 - present
+| 2016 - 2019
 |-
 | Goh
 | Jian Wei Desmond
@@ -145,6 +169,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Secondary)
 | 23, 35, B3, TR13
 | 2011-2013
+|-
+| Hon
+| Raphael YH
+| Student (Polytechnic)
+| 77
+| 2019 - 2020
 |-
 | How
 | Jian Ann
@@ -193,6 +223,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Collaborator
 | 9, 19, A14, A13, A10
 | 2006 - present
+|-
+| Kwang
+| Jasmine CY
+| Student (Polytechnic)
+| 77
+| 2020
 |-
 | Kwek
 | Brenda ZN
@@ -356,6 +392,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |
 | 2010
 |-
+| Sanders
+| Clara J
+| Student (Polytechnic)
+| 77
+| 2019 - 2020
+|-
 | Shahrukh
 | Khadija
 | Student (Undergraduate)
@@ -367,6 +409,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Polytechnic)
 |
 | 2010
+|-
+| Sim
+| Kun Yi Benjamin
+| Intern (Undergraduate)
+| 78
+| 2015-2017
 |-
 | Sim
 | Jun Heng Braxton
@@ -397,6 +445,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Undergraduate)
 | 
 | 2018
+|-
+| Teng
+| SY Rebecca
+| Student (Polytechnic)
+| 77
+| 2020
 |-
 | Teo
 | David
