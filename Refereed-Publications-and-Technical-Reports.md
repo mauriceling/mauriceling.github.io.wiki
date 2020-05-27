@@ -1,5 +1,9 @@
 ## My Refereed Publications
 
+[78] Sim, BKY, Ling, MHT. 2020. [[Possibility of Abiotic Genesis of Biochemistry.]] EC Microbiology 16(6): 104-109.
+
+[77] Teng, RSY, Kwang, JCY, Chin, ASQ, Sanders, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. [[Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples.]] EC Clinical and Medical Case Reports 3(6): 143-146.
+
 [76] Ling, MHT. 2020. [[SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis.]] Acta Scientific Microbiology 3(6): 103-106.
 
 [75] Usman, S, Chua, JW, Ardhanari-Shanmugam, KD, Thong-Ek C, B, V, Shahrukh, K, Woo, JH, Kwek, BZN, Ling, MHT. 2019. [[Pseudomonas balearica DSM 6083T promoters can potentially originate from random sequences.]] MOJ Proteomics & Bioinformatics 8(2): 66‒70.
