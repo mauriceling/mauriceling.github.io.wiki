@@ -1,4 +1,4 @@
-Citation: Teng, RSY, Kwang, JCY, Chin, ASQ, Sanders, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples. EC Clinical and Medical Case Reports 3(6): 143-146.
+Citation: Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples. EC Clinical and Medical Case Reports 3(6): 143-146.
 
 Link to [[Abstract](https://www.ecronicon.com/eccmc/ECCMC-03-00240.php)] and [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-03-00240.pdf)].
 
