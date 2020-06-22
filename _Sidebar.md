@@ -20,4 +20,4 @@
 
 [[Miscellaneously Important Stuffs]]
 
-[[Video Series]]
+Video series: [[10-Minutes Python]]
