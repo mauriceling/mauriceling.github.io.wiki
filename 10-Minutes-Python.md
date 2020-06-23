@@ -2,10 +2,10 @@
 
 Here is the list of videos so far: 
 
-* Video 01 (June 22, 2020): [Launch and Self-Introduction](https://www.youtube.com/watch?v=eNuyfGz1Yhw)
-* Video 02 (June 22, 2020): [Numbers (Integer and Float) vs Strings](https://youtu.be/-xiq9VVu3WU)
-* Video 03 (June 23, 2020): [Setting up Python Environment (Anaconda and Spyder)](https://youtu.be/cTPqZMwxrXM)
-* Video 04 (June 23, 2020): [Variable Names](https://youtu.be/HL6RaYrjQkU)
-* Video 05 (June 23, 2020): [Arithmetic Operators](https://youtu.be/z3SIjyFJQkQ)
-* Video 06 (June 23, 2020): [Logical (Comparison) Operators](https://youtu.be/Ziqi3zBfEhE)
-* Video 07 (June 23, 2020): [Comments](https://youtu.be/bZfNKvZLN9s)
+* Video 01 (June 22, 2020; 3:07 minutes): [Launch and Self-Introduction](https://www.youtube.com/watch?v=eNuyfGz1Yhw)
+* Video 02 (June 22, 2020; 5:08 minutes): [Numbers (Integer and Float) vs Strings](https://youtu.be/-xiq9VVu3WU)
+* Video 03 (June 23, 2020; 4:11 minutes): [Setting up Python Environment (Anaconda and Spyder)](https://youtu.be/cTPqZMwxrXM)
+* Video 04 (June 23, 2020; 5.46 minutes): [Variable Names](https://youtu.be/HL6RaYrjQkU)
+* Video 05 (June 23, 2020; 4:46 minutes): [Arithmetic Operators](https://youtu.be/z3SIjyFJQkQ)
+* Video 06 (June 23, 2020; 5:39 minutes): [Logical (Comparison) Operators](https://youtu.be/Ziqi3zBfEhE)
+* Video 07 (June 23, 2020; 4:47 minutes): [Comments](https://youtu.be/bZfNKvZLN9s)
