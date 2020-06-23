@@ -8,4 +8,4 @@ Here is the list of videos so far:
 * Video 04 (June 23, 2020): [Variable Names](https://youtu.be/HL6RaYrjQkU)
 * Video 05 (June 23, 2020): [Arithmetic Operators](https://youtu.be/z3SIjyFJQkQ)
 * Video 06 (June 23, 2020): [Logical (Comparison) Operators](https://youtu.be/Ziqi3zBfEhE)
-* Video 07 (June 23, 2020): [Comments]()
+* Video 07 (June 23, 2020): [Comments](https://youtu.be/bZfNKvZLN9s)
