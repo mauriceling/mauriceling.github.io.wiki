@@ -9,3 +9,4 @@ Here is the list of videos so far:
 * Video 05 (June 23, 2020; 4:46 minutes): [Arithmetic Operators](https://youtu.be/z3SIjyFJQkQ)
 * Video 06 (June 23, 2020; 5:39 minutes): [Logical (Comparison) Operators](https://youtu.be/Ziqi3zBfEhE)
 * Video 07 (June 23, 2020; 4:47 minutes): [Comments](https://youtu.be/bZfNKvZLN9s)
+* Video 08 (June 23, 2020; 5:09 minutes): [Importance of Indentations](https://youtu.be/_LK8kIr-xBc)
