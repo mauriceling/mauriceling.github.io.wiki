@@ -4,3 +4,4 @@ Here is the list of videos so far:
 
 * Video 01 (June 22, 2020): [Launch and Self-Introduction](https://www.youtube.com/watch?v=eNuyfGz1Yhw)
 * Video 02 (June 22, 2020): [Numbers (Integer and Float) vs Strings](https://youtu.be/-xiq9VVu3WU)
+* Video 03 (June 23, 2020): [10M Python 3 Setting up Python Environment (Anaconda and Spyder)](https://youtu.be/cTPqZMwxrXM)
