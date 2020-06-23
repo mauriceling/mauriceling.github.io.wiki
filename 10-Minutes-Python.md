@@ -1,4 +1,4 @@
-10-Minutes Python video series is a project to deliver bite-size Python training and education to the masses. My aim is to cap each video at 10 minutes maximum so that it can be digested easily. The full listing is at [https://github.com/mauriceling/mauriceling.github.io/wiki/10-Minutes-Python](https://github.com/mauriceling/mauriceling.github.io/wiki/10-Minutes-Python) and all the videos will be posted at my [10-Minutes Python YouTube Channel](https://www.youtube.com/playlist?list=PLU_8JKrbfTV0X8_zRDt1xJkFmRcmQbHRf).
+10-Minutes Python video series is a project to deliver bite-size Python training and education to the masses. My aim is to cap each video at 10 minutes maximum so that it can be digested easily. The full listing is at [https://bit.ly/10-minutes-python](https://bit.ly/10-minutes-python) and all the videos will be posted at my [10-Minutes Python YouTube Channel](https://www.youtube.com/playlist?list=PLU_8JKrbfTV0X8_zRDt1xJkFmRcmQbHRf).
 
 Here is the list of videos so far: 
 
