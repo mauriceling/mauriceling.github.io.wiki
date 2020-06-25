@@ -2,6 +2,6 @@ Citation: Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Che
 
 Link to [[Abstract](https://www.ecronicon.com/eccmc/ECCMC-03-00240.php)] and [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-03-00240.pdf)].
 
-Here is the permanent [[PDF]()] link to my archive.
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B77%5D%20Skin%20Controls.pdf)] link to my archive.
 
 Reproducibility has been shown to be a problem in many areas of science, leading to a “reproducibility crisis”. Many studies had examined factors limiting experimental reproducibility and one of the factors suggested is the stability of control samples underpinning all experimental findings. This study examines the transcriptomes of the control samples from three published human skin studies using correlation analysis to evaluate the stability of clinical control samples. Our results show significant differences (t-test p-value < 5.4E-5, Mann-Whitney U p-value < 0.00001) between within data set correlations and between data set correlations, suggesting significant differences between control samples from different data sets. This may have potential implications on the interpretation of clinically important results.
