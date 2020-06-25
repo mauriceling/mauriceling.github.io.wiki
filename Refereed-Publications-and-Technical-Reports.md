@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[79] Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
+
 [78] Sim, BKY, Ling, MHT. 2020. [[Possibility of Abiotic Genesis of Biochemistry.]] EC Microbiology 16(6): 104-109.
 
 [77] Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. [[Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples.]] EC Clinical and Medical Case Reports 3(6): 143-146.
