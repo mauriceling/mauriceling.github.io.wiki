@@ -1,3 +1,9 @@
+[33] [RandomORF.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/RandomORF.zip) (2020)
+> Data set for Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
+
+[32] [SkinControls.xlsx](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/SkinControls.xlsx) (2020)
+> Data set for Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. [[Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples.]] EC Clinical and Medical Case Reports 3(6): 143-146.
+
 [31] [DeNovo_PBMpromoter.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovo_PBMpromoter.zip) (2019)
 > Data set for Usman, S, Chua, JW, Ardhanari-Shanmugam, KD, Thong-Ek C, B, V, Shahrukh, K, Woo, JH, Kwek, BZN, Ling, MHT. 2019. [[Pseudomonas balearica DSM 6083T promoters can potentially originate from random sequences.]] MOJ Proteomics & Bioinformatics 8(2): 66‒70.
 
