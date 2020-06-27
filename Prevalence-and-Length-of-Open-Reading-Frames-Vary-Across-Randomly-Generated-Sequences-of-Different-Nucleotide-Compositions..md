@@ -1,6 +1,6 @@
 Citation: Neo, CY, Ling, MHT. 2020. Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions. EC Microbiology 16(7): 72-78.
 
-Link to [[PDF](https://www.ecronicon.com/ecmi/pdf/ECMI-16-00955.pdf)].
+Link to [[abstract](https://www.ecronicon.com/ecmi/ECMI-16-00955.php)] and [[PDF](https://www.ecronicon.com/ecmi/pdf/ECMI-16-00955.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B79%5D%20ORF.pdf)] and [[data set](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/RandomORF.zip)] link to my archive.
 
