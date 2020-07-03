@@ -2,6 +2,6 @@
 
 Link to [[PDF](https://www.actascientific.com/ASMI/pdf/ASMI-02-0390.pdf)].
 
-Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B72%5D%20B%20subtilis%20promoter.pdf)] link to my archive.
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B72%5D%20B%20subtilis%20promoter.pdf)] and [[data set](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DeNovo_BSUpromoter.zip)] link to my archive.
 
 How the first promoters may have originated is of evolutionary curiosity. Several studies have shown that new promoters arise by copying over an existing promoter sequence. Although de novo origination of promoters has also been suggested, there has been limited evidence. Hence, we investigate the possibility of de novo origination of promoters in this study using the model organism Bacillus subtilis 168. 10,000 random sequences were generated and alignment to known promoter sequences from B. subtilis 168 were used to assess their probability of being putative promoters. Results showed that 380 out of 10,000 random sequences have ≥97% probability. In silico evolution was performed to test the possibility of promoter selection using selective pressure and our simulation results suggest that the functionality of a random sequence may increase overtime. Therefore, de novo origination of promoters from random sequences is possible.
