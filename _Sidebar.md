@@ -20,4 +20,5 @@
 
 [[Miscellaneously Important Stuffs]]
 
+[[Videos on YouTube]]
 Video series: [[10-Minutes Python]]
