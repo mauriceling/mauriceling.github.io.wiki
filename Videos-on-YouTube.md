@@ -1,4 +1,6 @@
-This page is a listing of all my videos on [[my YouTube channel](https://www.youtube.com/channel/UCglG4DlHG5JfgWEzVOlHYhw)], please subscribe...
+During COVID-19, all my lectures were moved online. This gave me the impetus to explore this medium. Hence, I thought that since I am already doing it, why not put my contents on YouTube? As such, this page is a listing of all my videos on [my YouTube channel](https://www.youtube.com/channel/UCglG4DlHG5JfgWEzVOlHYhw). I am learning how to be comfortable as I go along and all these videos are mostly live recordings with no rehearsals nor editing; hence, I do apologize for some of my Freudian slips (also known as "slip of tongue").
+
+Nevertheless, please subscribe...
 
 ## Video Series: 10-Minutes Python
 10-Minutes Python video series is a project to deliver bite-size Python training and education to the masses. My aim is to cap each video at 10 minutes maximum so that it can be digested easily. The full listing is at [https://bit.ly/10-minutes-python](https://bit.ly/10-minutes-python) and all the videos will be posted at my [10-Minutes Python YouTube Channel](https://www.youtube.com/playlist?list=PLU_8JKrbfTV0X8_zRDt1xJkFmRcmQbHRf). Here is the list of videos so far: 
