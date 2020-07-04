@@ -78,7 +78,7 @@ Nevertheless, please subscribe...
 ## Video Series: Biological Data Analysis
 1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
 1. Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
-1. Laboratory 6: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
+1. Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
