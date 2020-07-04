@@ -13,6 +13,15 @@ Nevertheless, please subscribe...
 1. [Comments](https://youtu.be/bZfNKvZLN9s): June 23, 2020; 4:47 minutes
 1. [Importance of Indentations](https://youtu.be/_LK8kIr-xBc): June 23, 2020; 5:09 minutes
 
+## Video Series: Scripting in Bioinformatics
+1. Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
+1. Lecture 1B: [Primitives](https://youtu.be/P7DfY5qMIsY)
+1. Lecture 2: [Collections](https://youtu.be/WuriGnqtuRY)
+1. Lecture 2
+1. Lecture 2
+1. Lecture 2
+
+
 ## Video Series: Digital Organism Simulation Environment (DOSE)
 1. [Digital Organism for Evolutionary Insights](https://youtu.be/DVbmgRoJSWg) - Talk given at National Supercomputing Centre Singapore on May 25, 2018; organized by Association for Medical and Bioinformatics Singapore (AMBIS)
 1. [How to run a DOSE simulation](https://youtu.be/gTvLNRS6cQo)
