@@ -17,10 +17,13 @@ Nevertheless, please subscribe...
 1. Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
 1. Lecture 1B: [Primitives](https://youtu.be/P7DfY5qMIsY)
 1. Lecture 2: [Collections](https://youtu.be/WuriGnqtuRY)
-1. Lecture 2
-1. Lecture 2
-1. Lecture 2
-
+1. Lecture 3: [Control Statements](https://youtu.be/k9aGJNvqxvs)
+1. Lecture 4: [User Defined Functions](https://youtu.be/uO-zKaNTQHc)
+1. Lecture 5: [Modules, Packages and Reading Files](https://youtu.be/YHjodsDzz3I)
+1. Lecture 6: [Introduction to Biopython](https://youtu.be/JdegXV1tWDM)
+1. Lecture 7: [Sequence Annotation Objects](https://youtu.be/nojSnzP5rtY)
+1. Lecture 8: [Sequence Input/Output](https://youtu.be/1UqQRdwkjis)
+1. Lecture 9: [BLAST]()
 
 ## Video Series: Digital Organism Simulation Environment (DOSE)
 1. [Digital Organism for Evolutionary Insights](https://youtu.be/DVbmgRoJSWg) - Talk given at National Supercomputing Centre Singapore on May 25, 2018; organized by Association for Medical and Bioinformatics Singapore (AMBIS)
