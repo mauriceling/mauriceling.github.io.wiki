@@ -17,13 +17,55 @@ This page is a listing of all my videos on [[my YouTube channel](https://www.you
 
 ## Video Series: Applied Bioinformatics
 1. Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
+1. Laboratory 1: [Identifying Tumour Subtypes](https://youtu.be/m9WrQ5Ktot0)
+1. Lecture 2: [Genome-Scale Analysis 2](https://youtu.be/6otd9z8OK7o)
+1. Laboratory 2: [Identifying Differentially Expressed Genes](https://youtu.be/ZjEBuLkKH1o)
+1. Lecture 3: [Machine Learning Classification of Tumour Subtypes](https://youtu.be/J-6eHJQbVg0)
 
 ## Video Series: Statistics and Excel
+1. [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
+1. [Statistics and Analysis (Part 2 of 2)](https://youtu.be/YCPLpAnOpao)
 1. [How to get Data Analysis and Solver tabs in Excel](https://youtu.be/Uh_wUPTQVmQ)
+1. [Descriptive Statistics with Excel](https://youtu.be/xxu9a5_yR2A)
+1. [3 Types of t-tests (paired, and 2-samples with equal or unequal variances) with Excel](https://youtu.be/fw2aqO8pDqo)
+1. [One-way ANOVA with Excel](https://youtu.be/Hi_Y3Lpjp_U)
+1. [Summarize data using Pivot Tables in Excel](https://youtu.be/PySZT0HEOWs)
+1. [Using Excel's Pivot Table to Calculate Relative Risk and Odds Ratio](https://youtu.be/DCPhczagsxY)
+1. [VLookup function in Excel](https://youtu.be/6ZY87Mf8Wzg)
+1. [Statistics Revision for Microbiology](https://youtu.be/qWmabYljKvY), 1st Edition
+1. [Statistics Revision for Microbiology](https://youtu.be/AmRjenRPpUA), 2nd Edition
+1. [Simple Linear Regression in Excel](https://youtu.be/a4ocTg1oHnc)
 1. [Multiple Regression in Excel](https://youtu.be/NSi7mRQpq4I)
+1. [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
+1. [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
+
+## Video Series: Science Related
+1. [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
+1. [Scientific Communication (Part 2 of 2)](https://youtu.be/-KEGj9x995U)
+1. [Scientific Writing](https://youtu.be/AceYiOK1Krw)
+1. [Scientific Posters](https://youtu.be/qp_QFtAsSdo)
+1. [Research Ethics](https://youtu.be/CUdAk7WoLvg)
+1. [Introduction to Molecular Tools in Biotechnology (Part 1 of 3)](https://youtu.be/xtPVIuABbfU)
+1. [Introduction to Molecular Tools in Biotechnology (Part 2 of 3)](https://youtu.be/1RAGoaAVZls)
+1. [Introduction to Molecular Tools in Biotechnology (Part 3 of 3)](https://youtu.be/dY42BVlSJMA)
+1. [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
+1. [Magnetism](https://youtu.be/AGPo_pfO7kk)
+
+## Video Series: Laboratory Briefings
+1. [Pipetting](https://youtu.be/2A6psDllt3w)
+1. [Microscopy](https://youtu.be/WCcswAkKKEA)
+1. [Using Spectrophotometer (Brief Introduction)](https://youtu.be/qSJyBdATpGA)
+1. [Preparing Solutions](https://youtu.be/tHJEaX7cl-A)
+1. [pH and Buffers](https://youtu.be/IjJy7XqvmMk)
+1. [Spectrophotometry](https://youtu.be/dqXgKZ6KWic)
+1. [Sterile Technique (Part 1 of 2)](https://youtu.be/Vu-wMvyTC1Q)
+1. [Sterile Technique (Part 2 of 2)](https://youtu.be/VtSmxyRo6wQ)
 
 ## Video Series: Biological Data Analysis
 1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
+1. Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
+1. [Introduction to R](https://youtu.be/QqxyFvZYx3A)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
+1. [Membrane transport pathways that regulate β-amyloid precursor protein (APP) processing and β-amyloid (Aβ) production in Alzheimer’s disease](https://youtu.be/nky38RlRZ2o) - Dr. Anson Tan: Public Seminar at IMCB, Singapore; on 3rd September 2019.
