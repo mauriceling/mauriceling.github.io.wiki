@@ -14,7 +14,6 @@ Nevertheless, please subscribe...
 1. [Importance of Indentations](https://youtu.be/_LK8kIr-xBc): June 23, 2020; 5:09 minutes
 
 ## Video Series: Scripting in Bioinformatics
-Scripting in Bioinformatics is a Diploma Year 3 module.
 1. Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
 1. Lecture 1B: [Primitives](https://youtu.be/P7DfY5qMIsY)
 1. Lecture 2: [Collections](https://youtu.be/WuriGnqtuRY)
@@ -32,7 +31,6 @@ Scripting in Bioinformatics is a Diploma Year 3 module.
 1. [How to run a DOSE simulation](https://youtu.be/gTvLNRS6cQo)
 
 ## Video Series: Applied Bioinformatics
-Applied Bioinformatics is an Undergraduate Year 3 module.
 1. Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
 1. Laboratory 1: [Identifying Tumour Subtypes](https://youtu.be/m9WrQ5Ktot0)
 1. Lecture 2: [Genome-Scale Analysis 2](https://youtu.be/6otd9z8OK7o)
@@ -57,30 +55,29 @@ Applied Bioinformatics is an Undergraduate Year 3 module.
 1. Excel: [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
 
 ## Video Series: Science Related
-1. Undergraduate Year 1 lecture: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
-1. Undergraduate Year 1 lecture: [Scientific Communication (Part 2 of 2)](https://youtu.be/-KEGj9x995U)
-1. Undergraduate Year 1 lecture: [Scientific Writing](https://youtu.be/AceYiOK1Krw)
-1. Undergraduate Year 1 lecture: [Scientific Posters](https://youtu.be/qp_QFtAsSdo)
-1. Undergraduate Year 1 lecture: [Research Ethics](https://youtu.be/CUdAk7WoLvg)
-1. Undergraduate Year 2 lecture: [Introduction to Molecular Tools in Biotechnology (Part 1 of 3)](https://youtu.be/xtPVIuABbfU)
-1. Undergraduate Year 2 lecture: [Introduction to Molecular Tools in Biotechnology (Part 2 of 3)](https://youtu.be/1RAGoaAVZls)
-1. Undergraduate Year 2 lecture: [Introduction to Molecular Tools in Biotechnology (Part 3 of 3)](https://youtu.be/dY42BVlSJMA)
-1. Diploma Year 1 lecture: [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
-1. Diploma Year 1 lecture:[Magnetism](https://youtu.be/AGPo_pfO7kk)
+1. [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
+1. [Scientific Communication (Part 2 of 2)](https://youtu.be/-KEGj9x995U)
+1. [Scientific Writing](https://youtu.be/AceYiOK1Krw)
+1. [Scientific Posters](https://youtu.be/qp_QFtAsSdo)
+1. [Research Ethics](https://youtu.be/CUdAk7WoLvg)
+1. [Introduction to Molecular Tools in Biotechnology (Part 1 of 3)](https://youtu.be/xtPVIuABbfU)
+1. [Introduction to Molecular Tools in Biotechnology (Part 2 of 3)](https://youtu.be/1RAGoaAVZls)
+1. [Introduction to Molecular Tools in Biotechnology (Part 3 of 3)](https://youtu.be/dY42BVlSJMA)
+1. [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
+1. [Magnetism](https://youtu.be/AGPo_pfO7kk)
 
 ## Video Series: Laboratory Briefings
-1. Undergraduate Year 1 laboratory: [Pipetting](https://youtu.be/2A6psDllt3w)
-1. Undergraduate Year 1 laboratory: [Microscopy](https://youtu.be/WCcswAkKKEA)
-1. Undergraduate Year 1 laboratory: [Using Spectrophotometer (Brief Introduction)](https://youtu.be/qSJyBdATpGA)
-1. Undergraduate Year 1 laboratory: [Preparing Solutions](https://youtu.be/tHJEaX7cl-A)
-1. Undergraduate Year 1 laboratory: [pH and Buffers](https://youtu.be/IjJy7XqvmMk)
-1. Undergraduate Year 1 laboratory: [Spectrophotometry](https://youtu.be/dqXgKZ6KWic)
-1. Undergraduate Year 1 laboratory: [Sterile Technique (Part 1 of 2)](https://youtu.be/Vu-wMvyTC1Q)
-1. Undergraduate Year 1 laboratory: [Sterile Technique (Part 2 of 2)](https://youtu.be/VtSmxyRo6wQ)
-1. Undergraduate Year 1 laboratory: [Dilution and Colourimetry]()
+1. [Pipetting](https://youtu.be/2A6psDllt3w)
+1. [Microscopy](https://youtu.be/WCcswAkKKEA)
+1. [Using Spectrophotometer (Brief Introduction)](https://youtu.be/qSJyBdATpGA)
+1. [Preparing Solutions](https://youtu.be/tHJEaX7cl-A)
+1. [pH and Buffers](https://youtu.be/IjJy7XqvmMk)
+1. [Spectrophotometry](https://youtu.be/dqXgKZ6KWic)
+1. [Sterile Technique (Part 1 of 2)](https://youtu.be/Vu-wMvyTC1Q)
+1. [Sterile Technique (Part 2 of 2)](https://youtu.be/VtSmxyRo6wQ)
+1. [Dilution and Colourimetry]()
 
 ## Video Series: Biological Data Analysis
-Biological Data Analysis is a Diploma Year 2 module.
 1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
 1. Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
 1. Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
