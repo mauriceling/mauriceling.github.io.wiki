@@ -37,21 +37,21 @@ Nevertheless, please subscribe...
 1. Lecture 3: [Machine Learning Classification of Tumour Subtypes](https://youtu.be/J-6eHJQbVg0)
 
 ## Video Series: Statistics and Excel
-1. [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
-1. [Statistics and Analysis (Part 2 of 2)](https://youtu.be/YCPLpAnOpao)
-1. [How to get Data Analysis and Solver tabs in Excel](https://youtu.be/Uh_wUPTQVmQ)
-1. [Descriptive Statistics with Excel](https://youtu.be/xxu9a5_yR2A)
-1. [3 Types of t-tests (paired, and 2-samples with equal or unequal variances) with Excel](https://youtu.be/fw2aqO8pDqo)
-1. [One-way ANOVA with Excel](https://youtu.be/Hi_Y3Lpjp_U)
-1. [Summarize data using Pivot Tables in Excel](https://youtu.be/PySZT0HEOWs)
-1. [Using Excel's Pivot Table to Calculate Relative Risk and Odds Ratio](https://youtu.be/DCPhczagsxY)
-1. [VLookup function in Excel](https://youtu.be/6ZY87Mf8Wzg)
-1. [Statistics Revision for Microbiology](https://youtu.be/qWmabYljKvY), 1st Edition
-1. [Statistics Revision for Microbiology](https://youtu.be/AmRjenRPpUA), 2nd Edition
-1. [Simple Linear Regression in Excel](https://youtu.be/a4ocTg1oHnc)
-1. [Multiple Regression in Excel](https://youtu.be/NSi7mRQpq4I)
-1. [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
-1. [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
+1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
+1. Concept: [Statistics and Analysis (Part 2 of 2)](https://youtu.be/YCPLpAnOpao)
+1. Excel: [How to get Data Analysis and Solver tabs in Excel](https://youtu.be/Uh_wUPTQVmQ)
+1. Excel: [Descriptive Statistics with Excel](https://youtu.be/xxu9a5_yR2A)
+1. Excel: [3 Types of t-tests (paired, and 2-samples with equal or unequal variances) with Excel](https://youtu.be/fw2aqO8pDqo)
+1. Excel: [One-way ANOVA with Excel](https://youtu.be/Hi_Y3Lpjp_U)
+1. Excel: [Summarize data using Pivot Tables in Excel](https://youtu.be/PySZT0HEOWs)
+1. Excel: [Using Excel's Pivot Table to Calculate Relative Risk and Odds Ratio](https://youtu.be/DCPhczagsxY)
+1. Excel: [VLookup function in Excel](https://youtu.be/6ZY87Mf8Wzg)
+1. Concept: [Statistics Revision for Microbiology](https://youtu.be/qWmabYljKvY), 1st Edition
+1. Concept: [Statistics Revision for Microbiology](https://youtu.be/AmRjenRPpUA), 2nd Edition
+1. Excel: [Simple Linear Regression in Excel](https://youtu.be/a4ocTg1oHnc)
+1. Excel: [Multiple Regression in Excel](https://youtu.be/NSi7mRQpq4I)
+1. Concept: [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
+1. Excel: [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
 
 ## Video Series: Science Related
 1. [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
