@@ -26,7 +26,7 @@ Nevertheless, please subscribe...
 1. Lecture 9: [BLAST]()
 
 ## Video Series: Digital Organism Simulation Environment (DOSE)
-1. [Using Artificial Life Simulation to Gain Insights into Contradictory Field Evidence](https://www.youtube.com/watch?v=zz2Ox25eNxo) - Talk presented at PyConSG 2016 on July 6, 2016.
+1. [Using Artificial Life Simulation to Gain Insights into Contradictory Field Evidence](https://www.youtube.com/watch?v=zz2Ox25eNxo) - Talk presented at PyConSG 2016 in June 2016.
 1. [Digital Organism for Evolutionary Insights](https://youtu.be/DVbmgRoJSWg) - Talk given at National Supercomputing Centre Singapore on May 25, 2018; organized by Association for Medical and Bioinformatics Singapore (AMBIS)
 1. [How to run a DOSE simulation](https://youtu.be/gTvLNRS6cQo)
 
