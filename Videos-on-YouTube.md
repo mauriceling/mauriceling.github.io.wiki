@@ -75,7 +75,7 @@ Nevertheless, please subscribe...
 1. [Spectrophotometry](https://youtu.be/dqXgKZ6KWic)
 1. [Sterile Technique (Part 1 of 2)](https://youtu.be/Vu-wMvyTC1Q)
 1. [Sterile Technique (Part 2 of 2)](https://youtu.be/VtSmxyRo6wQ)
-1. [Dilution and Colourimetry]()
+1. [Dilution and Colourimetry](https://youtu.be/C9VR2gfpTlo)
 
 ## Video Series: Biological Data Analysis
 1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
