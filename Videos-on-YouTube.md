@@ -36,6 +36,7 @@ Nevertheless, please subscribe...
 1. Lecture 2: [Genome-Scale Analysis 2](https://youtu.be/6otd9z8OK7o)
 1. Laboratory 2: [Identifying Differentially Expressed Genes](https://youtu.be/ZjEBuLkKH1o)
 1. Lecture 3: [Machine Learning Classification of Tumour Subtypes](https://youtu.be/J-6eHJQbVg0)
+1. Laboratory 3: [Support Vector Machine to Classify Microarray Data into Tumour Subtypes](https://youtu.be/PFTt2kXq20I)
 
 ## Video Series: Statistics and Excel
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
