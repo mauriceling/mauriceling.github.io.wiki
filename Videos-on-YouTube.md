@@ -23,7 +23,7 @@ Nevertheless, please subscribe...
 1. Lecture 6: [Introduction to Biopython](https://youtu.be/JdegXV1tWDM)
 1. Lecture 7: [Sequence Annotation Objects](https://youtu.be/nojSnzP5rtY)
 1. Lecture 8: [Sequence Input/Output](https://youtu.be/1UqQRdwkjis)
-1. Lecture 9: [BLAST]()
+1. Lecture 9: [BLAST](https://youtu.be/ltCskhnEuTc)
 
 ## Video Series: Digital Organism Simulation Environment (DOSE)
 1. [Using Artificial Life Simulation to Gain Insights into Contradictory Field Evidence](https://www.youtube.com/watch?v=zz2Ox25eNxo) - Talk presented at PyConSG 2016 in June 2016.
