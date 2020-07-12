@@ -54,7 +54,7 @@ Nevertheless, please subscribe...
 1. Excel: [Multiple Regression in Excel](https://youtu.be/NSi7mRQpq4I)
 1. Concept: [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
 1. Excel: [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
-1. Excel: [Are 2 Regression Coefficients Significantly Different](https://youtu.be/5wyeMOG6eZ0)
+1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 
 ## Video Series: Science Related
 1. [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
