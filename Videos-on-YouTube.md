@@ -68,7 +68,7 @@ Nevertheless, please subscribe...
 1. [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
 1. [Magnetism](https://youtu.be/AGPo_pfO7kk)
 1. [Introduction to Bioinformatics (Molecular Tools)](https://youtu.be/7yTQqDLtINI)
-1. [Units]()
+1. [Physical Units](https://youtu.be/5liv5AYa7mQ)
 
 ## Video Series: Laboratory Briefings
 1. [Pipetting](https://youtu.be/2A6psDllt3w)
