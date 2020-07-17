@@ -17,7 +17,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Ang
 | Irwin ZL
 | Student (Polytechnic)
-| 77
+| 77, 80
 | 2019 - 2020
 |-
 | Ardhanari Shanmugam
@@ -95,7 +95,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Cheong
 | Kar Chi
 | Student (Polytechnic)
-| 77
+| 77, 80
 | 2019 - 2020
 |-
 | Chew
@@ -103,6 +103,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Intern (Casual)
 | 49
 | 2015-2016
+|-
+| Chew
+| Si Min Shermaine
+| Student (Undergraduate)
+| 82
+| 2020
 |-
 | Chia
 | Ching Yee
@@ -149,7 +155,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Foong
 | Jun Hang
 | Student (Polytechnic)
-| 77
+| 77, 80
 | 2020
 |-
 | Goh
@@ -164,6 +170,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 18, 28, 29, TR9, A16
 | 2009-2011
 |-
+| Gunalan
+| Krithiga
+| Student (Undergraduate)
+| 81
+| 2019
+|-
 | Heng
 | Shao Jie Sean
 | Student (Secondary)
@@ -173,7 +185,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Hon
 | Raphael YH
 | Student (Polytechnic)
-| 77
+| 77, 80
 | 2019 - 2020
 |-
 | How
@@ -187,6 +199,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Collaborator
 | 9, 19, A10, A13, A14
 | 2008-2011
+|-
+| Kamarudin
+| Chun Chieh Victor
+| Student (Undergraduate)
+| 82
+| 2020
 |-
 | Keng
 | Ming Hsun Bryan
@@ -344,17 +362,35 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 67
 | 2018
 |-
+| Mathivanan
+| Karthiga
+| Student (Undergraduate)
+| 82
+| 2020
+|-
 | Montgomery
 | Cara J.
 | Intern (Graduate)
 | 
 | 2010
 |-
+| Muthy
+| Madhurya V
+| Student (Undergraduate)
+| 82
+| 2020
+|-
 | Neo
 | Chuan Yang
 | Intern (Polytechnic)
 | 79
 | 2019-2020
+|-
+| Neo
+| Poh Yu Marilyn 
+| Student (Undergraduate)
+| 81
+| 2019
 |-
 | Ng
 | Tek Ming
@@ -398,10 +434,16 @@ Any associated publications (refereed or unrefereed) are given as references - u
 |
 | 2010
 |-
+| Ramesh
+| Avettra
+| Student (Undergraduate)
+| 82
+| 2020
+|-
 | Sander
 | Clara J
 | Student (Polytechnic)
-| 77
+| 77, 80
 | 2019 - 2020
 |-
 | Shahrukh
@@ -451,6 +493,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Student (Undergraduate)
 | 
 | 2018
+|-
+| Tan
+| Xue Ting
+| Student (Undergraduate)
+| 82
+| 2020
 |-
 | Teng
 | SY Rebecca
@@ -512,6 +560,12 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 68, 69, 72, 75
 | 2019
 |-
+| Wang
+| Chun Chieh Victor
+| Student (Undergraduate)
+| 82
+| 2020
+|-
 | Weng
 | Jin Ying Jinny
 | Student (Polytechnic)
@@ -524,11 +578,23 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | B11
 | 2017-
 |-
+| Wong
+| Qi Lin Celine
+| Student (Undergraduate)
+| 81
+| 2019
+|-
 | Woo
 | Junhong
 | Student (Undergraduate)
 | 68, 69, 72, 75
 | 2019
+|-
+| Yablochkin
+| Nikita V
+| Student (Undergraduate)
+| 82
+| 2020
 |-
 | Zhang
 | Frendy
