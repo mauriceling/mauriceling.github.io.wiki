@@ -1,3 +1,9 @@
+[36] [GeneticDriftA.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/GeneticDriftA.zip) (2020)
+
+[35] [CorePseudomonas.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/CorePseudomonas.zip) (2020)
+
+[34] [ECO_PutativeBetaLactamases.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/ECO_PutativeBetaLactamases.zip) (2020)
+
 [33] [RandomORF.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/RandomORF.zip) (2020)
 > Data set for Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
 
