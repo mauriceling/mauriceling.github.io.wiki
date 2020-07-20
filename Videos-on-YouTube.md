@@ -86,6 +86,7 @@ Nevertheless, please subscribe...
 1. [Dilution and Colourimetry](https://youtu.be/C9VR2gfpTlo)
 1. [Quantitative Microbiology 1](https://youtu.be/8G-F7SVLJkc)
 1. [Quantitative Microbiology 2](https://youtu.be/T_D0KM9e2SE)
+1. [Laboratory Investigation 1](https://youtu.be/DqVX-euOC3Y)
 
 ## Video Series: Biological Data Analysis
 1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
