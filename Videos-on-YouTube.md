@@ -12,6 +12,7 @@ Nevertheless, please subscribe...
 1. [Logical (Comparison) Operators](https://youtu.be/Ziqi3zBfEhE): June 23, 2020; 5:39 minutes
 1. [Comments](https://youtu.be/bZfNKvZLN9s): June 23, 2020; 4:47 minutes
 1. [Importance of Indentations](https://youtu.be/_LK8kIr-xBc): June 23, 2020; 5:09 minutes
+1. [Simple IF Statement](https://youtu.be/PvTkVp7MnVU): July 20, 2020; 6:03 minutes
 
 ## Video Series: Scripting in Bioinformatics
 1. Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
