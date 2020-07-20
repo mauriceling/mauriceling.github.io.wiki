@@ -70,6 +70,7 @@ Nevertheless, please subscribe...
 1. [Introduction to Bioinformatics (Molecular Tools, Part 1)](https://youtu.be/7yTQqDLtINI)
 1. [Physical Units](https://youtu.be/5liv5AYa7mQ)
 1. [Introduction to Bioinformatics (Molecular Tools, Part 2; and Databases)](https://youtu.be/Ge41VWkRFYA)
+1. [Structure of Matter](https://youtu.be/c9hTft1nDZg)
 
 ## Video Series: Laboratory Briefings
 1. [Pipetting](https://youtu.be/2A6psDllt3w)
