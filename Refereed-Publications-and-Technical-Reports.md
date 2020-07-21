@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[82] Tan, XT, Ramesh, A, Wang, VCC W, Kamarudin, NJ, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Core Pseudomonas Genome From 10 Pseudomonas Species.]] Accepted
+[82] Tan, XT, Ramesh, A, Wang, VCC W, Kamarudin, NJ, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Core Pseudomonas Genome From 10 Pseudomonas Species.]] MOJ Proteomics & Bioinformatics 9(3): 68‒71.
 
 [81] Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] Accepted
 
