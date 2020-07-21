@@ -1,4 +1,5 @@
 [36] [GeneticDriftA.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/GeneticDriftA.zip) (2020)
+> Data set for Tan, XT, Ramesh, A, Wang, VCC W, Kamarudin, NJ, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Core Pseudomonas Genome From 10 Pseudomonas Species.]] MOJ Proteomics & Bioinformatics 9(3): 68‒71.
 
 [35] [CorePseudomonas.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/CorePseudomonas.zip) (2020)
 
