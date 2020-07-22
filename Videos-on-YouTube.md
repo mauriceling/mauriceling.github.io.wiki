@@ -74,6 +74,8 @@ Nevertheless, please subscribe...
 1. [Introduction to Bioinformatics (Molecular Tools, Part 2; and Databases)](https://youtu.be/Ge41VWkRFYA)
 1. [Structure of Matter](https://youtu.be/c9hTft1nDZg)
 1. [NCBI Databases and BLAST](https://youtu.be/5rEnE-M45XQ)
+1. [Essential IT Skills for Biology Students](https://youtu.be/NxalywgXv2k)
+1. [Investigative Biotechnology Laboratory Demonstration](https://youtu.be/ljwdzdNT4H4)
 
 ## Video Series: Laboratory Briefings
 1. [Pipetting](https://youtu.be/2A6psDllt3w)
