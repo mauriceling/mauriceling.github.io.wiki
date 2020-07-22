@@ -15,32 +15,34 @@ Nevertheless, please subscribe...
 1. [Simple IF Statement](https://youtu.be/PvTkVp7MnVU): July 20, 2020; 6:03 minutes
 1. [Multiple IF Statements](https://youtu.be/E6fJMTBnLrc): July 20, 2020; 6:16 minutes
 
-## Video Series: Scripting in Bioinformatics
-1. Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
-1. Lecture 1B: [Primitives](https://youtu.be/P7DfY5qMIsY)
-1. Lecture 2: [Collections](https://youtu.be/WuriGnqtuRY)
-1. Lecture 3: [Control Statements](https://youtu.be/k9aGJNvqxvs)
-1. Lecture 4: [User Defined Functions](https://youtu.be/uO-zKaNTQHc)
-1. Lecture 5: [Modules, Packages and Reading Files](https://youtu.be/YHjodsDzz3I)
-1. Lecture 6: [Introduction to Biopython](https://youtu.be/JdegXV1tWDM)
-1. Lecture 7: [Sequence Annotation Objects](https://youtu.be/nojSnzP5rtY)
-1. Lecture 8: [Sequence Input/Output](https://youtu.be/1UqQRdwkjis)
-1. Lecture 9: [BLAST](https://youtu.be/ltCskhnEuTc)
-
 ## Video Series: Digital Organism Simulation Environment (DOSE)
 1. [Using Artificial Life Simulation to Gain Insights into Contradictory Field Evidence](https://www.youtube.com/watch?v=zz2Ox25eNxo) - Talk presented at PyConSG 2016 in June 2016.
 1. [Digital Organism for Evolutionary Insights](https://youtu.be/DVbmgRoJSWg) - Talk given at National Supercomputing Centre Singapore on May 25, 2018; organized by Association for Medical and Bioinformatics Singapore (AMBIS)
 1. [How to run a DOSE simulation](https://youtu.be/gTvLNRS6cQo)
 
-## Video Series: Applied Bioinformatics
-1. Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
-1. Laboratory 1: [Identifying Tumour Subtypes](https://youtu.be/m9WrQ5Ktot0)
-1. Lecture 2: [Genome-Scale Analysis 2](https://youtu.be/6otd9z8OK7o)
-1. Laboratory 2: [Identifying Differentially Expressed Genes](https://youtu.be/ZjEBuLkKH1o)
-1. Lecture 3: [Machine Learning Classification of Tumour Subtypes](https://youtu.be/J-6eHJQbVg0)
-1. Laboratory 3: [Support Vector Machine to Classify Microarray Data into Tumour Subtypes](https://youtu.be/PFTt2kXq20I)
+## Video Series: Bioinformatics
+1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
+1. Bachelor, Applied Bioinformatics, Laboratory 1: [Identifying Tumour Subtypes](https://youtu.be/m9WrQ5Ktot0)
+1. Bachelor, Applied Bioinformatics, Lecture 2: [Genome-Scale Analysis 2](https://youtu.be/6otd9z8OK7o)
+1. Bachelor, Applied Bioinformatics, Laboratory 2: [Identifying Differentially Expressed Genes](https://youtu.be/ZjEBuLkKH1o)
+1. Bachelor, Applied Bioinformatics, Lecture 3: [Machine Learning Classification of Tumour Subtypes](https://youtu.be/J-6eHJQbVg0)
+1. Bachelor, Applied Bioinformatics, Laboratory 3: [Support Vector Machine to Classify Microarray Data into Tumour Subtypes](https://youtu.be/PFTt2kXq20I)
+1. Diploma, Scripting in Bioinformatics, Lecture 1A: [Briefing and Primitives](https://youtu.be/jkJI1AbFgkI)
+1. Diploma, Scripting in Bioinformatics, Lecture 1B: [Primitives](https://youtu.be/P7DfY5qMIsY)
+1. Diploma, Scripting in Bioinformatics, Lecture 2: [Collections](https://youtu.be/WuriGnqtuRY)
+1. Diploma, Scripting in Bioinformatics, Lecture 3: [Control Statements](https://youtu.be/k9aGJNvqxvs)
+1. Diploma, Scripting in Bioinformatics, Lecture 4: [User Defined Functions](https://youtu.be/uO-zKaNTQHc)
+1. Diploma, Scripting in Bioinformatics, Lecture 5: [Modules, Packages and Reading Files](https://youtu.be/YHjodsDzz3I)
+1. Diploma, Scripting in Bioinformatics, Lecture 6: [Introduction to Biopython](https://youtu.be/JdegXV1tWDM)
+1. Diploma, Scripting in Bioinformatics, Lecture 7: [Sequence Annotation Objects](https://youtu.be/nojSnzP5rtY)
+1. Diploma, Scripting in Bioinformatics, Lecture 8: [Sequence Input/Output](https://youtu.be/1UqQRdwkjis)
+1. Diploma, Scripting in Bioinformatics, Lecture 9: [BLAST](https://youtu.be/ltCskhnEuTc)
+1. Diploma, Bioinformatics, Lecture 1: [Introduction to Bioinformatics (Molecular Tools, Part 1)](https://youtu.be/7yTQqDLtINI)
+1. Diploma, Bioinformatics, Lecture 2: [Introduction to Bioinformatics (Molecular Tools, Part 2; and Databases)](https://youtu.be/Ge41VWkRFYA)
+1. Diploma, Bioinformatics, Lecture 3: [NCBI Databases and BLAST](https://youtu.be/5rEnE-M45XQ)
+1. Diploma, Bioinformatics, Lecture 4: [Sequence Comparison]()
 
-## Video Series: Statistics and Excel
+## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
 1. Concept: [Statistics and Analysis (Part 2 of 2)](https://youtu.be/YCPLpAnOpao)
 1. Excel: [How to get Data Analysis and Solver tabs in Excel](https://youtu.be/Uh_wUPTQVmQ)
@@ -56,6 +58,10 @@ Nevertheless, please subscribe...
 1. Excel: [Multiple Regression in Excel](https://youtu.be/NSi7mRQpq4I)
 1. Concept: [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
 1. Excel: [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
+1. Diploma, Biological Data Analysis, Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
+1. Diploma, Biological Data Analysis,Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
+1. Diploma, Biological Data Analysis,Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
+1. Diploma, Biological Data Analysis,Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 
 ## Video Series: Science Related
@@ -69,11 +75,8 @@ Nevertheless, please subscribe...
 1. [Introduction to Molecular Tools in Biotechnology (Part 3 of 3)](https://youtu.be/dY42BVlSJMA)
 1. [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
 1. [Magnetism](https://youtu.be/AGPo_pfO7kk)
-1. [Introduction to Bioinformatics (Molecular Tools, Part 1)](https://youtu.be/7yTQqDLtINI)
 1. [Physical Units](https://youtu.be/5liv5AYa7mQ)
-1. [Introduction to Bioinformatics (Molecular Tools, Part 2; and Databases)](https://youtu.be/Ge41VWkRFYA)
 1. [Structure of Matter](https://youtu.be/c9hTft1nDZg)
-1. [NCBI Databases and BLAST](https://youtu.be/5rEnE-M45XQ)
 1. [Essential IT Skills for Biology Students](https://youtu.be/NxalywgXv2k)
 1. [Investigative Biotechnology Laboratory Demonstration](https://youtu.be/ljwdzdNT4H4)
 
@@ -90,12 +93,6 @@ Nevertheless, please subscribe...
 1. [Quantitative Microbiology 1](https://youtu.be/8G-F7SVLJkc)
 1. [Quantitative Microbiology 2](https://youtu.be/T_D0KM9e2SE)
 1. [Laboratory Investigation 1](https://youtu.be/DqVX-euOC3Y)
-
-## Video Series: Biological Data Analysis
-1. Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
-1. Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
-1. Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
-1. Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
