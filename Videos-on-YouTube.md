@@ -40,7 +40,7 @@ Nevertheless, please subscribe...
 1. Diploma, Bioinformatics, Lecture 1: [Introduction to Bioinformatics (Molecular Tools, Part 1)](https://youtu.be/7yTQqDLtINI)
 1. Diploma, Bioinformatics, Lecture 2: [Introduction to Bioinformatics (Molecular Tools, Part 2; and Databases)](https://youtu.be/Ge41VWkRFYA)
 1. Diploma, Bioinformatics, Lecture 3: [NCBI Databases and BLAST](https://youtu.be/5rEnE-M45XQ)
-1. Diploma, Bioinformatics, Lecture 4: [Sequence Comparison]()
+1. Diploma, Bioinformatics, Lecture 4: [Sequence Comparison](https://youtu.be/5q5QksTZZ7c)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
