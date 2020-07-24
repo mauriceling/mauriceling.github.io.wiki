@@ -107,7 +107,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Chew
 | Si Min Shermaine
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Chia
@@ -201,9 +201,9 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | 2008-2011
 |-
 | Kamarudin
-| Chun Chieh Victor
+| Nur Jannah
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Keng
@@ -365,7 +365,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Mathivanan
 | Karthiga
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Montgomery
@@ -377,7 +377,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Muthy
 | Madhurya Vinayaka
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Neo
@@ -437,7 +437,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Ramesh
 | Avettra
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Sander
@@ -497,7 +497,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Tan
 | Xue Ting
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Teng
@@ -563,7 +563,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Wang
 | Chun Chieh Victor
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Weng
@@ -593,7 +593,7 @@ Any associated publications (refereed or unrefereed) are given as references - u
 | Yablochkin
 | Nikita Vyacheslavovich
 | Student (Undergraduate)
-| 82
+| 82, 83
 | 2020
 |-
 | Zhang
