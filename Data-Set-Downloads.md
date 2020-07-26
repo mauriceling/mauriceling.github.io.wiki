@@ -2,6 +2,8 @@
 
 [36] [GeneticDriftA.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/GeneticDriftA.zip) (2020)
 
+> Data set for Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[A Simulation Study on the Effects of Founding Population Size and Number of Alleles Per Locus on the Observed Population Genetic Profile: Implications to Broodstock Management.]] Accepted
+
 [35] [CorePseudomonas.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/CorePseudomonas.zip) (2020)
 
 > Data set for Tan, XT, Ramesh, A, Wang, VCC W, Kamarudin, NJ, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Core Pseudomonas Genome From 10 Pseudomonas Species.]] MOJ Proteomics & Bioinformatics 9(3): 68‒71.
