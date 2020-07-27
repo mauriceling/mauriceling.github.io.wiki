@@ -79,6 +79,7 @@ Nevertheless, please subscribe...
 1. [Structure of Matter](https://youtu.be/c9hTft1nDZg)
 1. [Essential IT Skills for Biology Students](https://youtu.be/NxalywgXv2k)
 1. [Investigative Biotechnology Laboratory Demonstration](https://youtu.be/ljwdzdNT4H4)
+1. [Electricity](https://youtu.be/JS6ceOr0Sms)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -93,6 +94,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Practical Skills, Laboratory 9: [Quantitative Microbiology 1](https://youtu.be/8G-F7SVLJkc)
 1. Bachelors, Practical Skills, Laboratory 10: [Quantitative Microbiology 2](https://youtu.be/T_D0KM9e2SE)
 1. Bachelors, Practical Skills, Laboratory 11: [Laboratory Investigation 1](https://youtu.be/DqVX-euOC3Y)
+1. Bachelors, Practical Skills, Laboratory 11: [Laboratory Investigation 2]()
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
