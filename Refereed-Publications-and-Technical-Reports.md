@@ -6,7 +6,7 @@
 
 [81] Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] Accepted
 
-[80] Cheong, KC, Hon, RYH, Sander, CJ, Ang, IZL, Foong, JH, Ling, MHT. 2020. [[A Simulation Study on the Effects of Media Composition on the Growth Rate of Escherichia coli MG1655 using iAF1260 Model.]] Accepted
+[80] Cheong, KC, Hon, RYH, Sander, CJ, Ang, IZL, Foong, JH, Ling, MHT. 2020. [[A Simulation Study on the Effects of Media Composition on the Growth Rate of Escherichia coli MG1655 using iAF1260 Model.]] Acta Scientific Microbiology 3(8): 40-44.
 
 [79] Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
 
