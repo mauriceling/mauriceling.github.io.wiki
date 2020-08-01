@@ -98,3 +98,4 @@ Nevertheless, please subscribe...
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
 1. [Membrane transport pathways that regulate β-amyloid precursor protein (APP) processing and β-amyloid (Aβ) production in Alzheimer’s disease](https://youtu.be/nky38RlRZ2o) - Dr. Anson Tan: Public Seminar at IMCB, Singapore; on 3rd September 2019.
+1. [Creating a encrypted compressed folder using 7-zip](https://youtu.be/tl71Lh2VkXI)
