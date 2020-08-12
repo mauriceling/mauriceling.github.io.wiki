@@ -42,6 +42,7 @@ Nevertheless, please subscribe...
 1. Diploma, Bioinformatics, Lecture 3: [NCBI Databases and BLAST](https://youtu.be/5rEnE-M45XQ)
 1. Diploma, Bioinformatics, Lecture 4: [Sequence Comparison](https://youtu.be/5q5QksTZZ7c)
 1. Tutorial: [How to Download Genomic Sequences from GenBank](https://youtu.be/y8CQAJysH5I)
+1. Diploma, Bioinformatics, Lecture 5: [Protein Families and Domains](https://youtu.be/ZABwMQuoxXU)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
