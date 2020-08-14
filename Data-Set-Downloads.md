@@ -10,7 +10,7 @@
 
 [34] [ECO_PutativeBetaLactamases.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/ECO_PutativeBetaLactamases.zip) (2020)
 
-> Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] Accepted
+> Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] EC Microbiology 16(8): 73-79.
 
 [33] [RandomORF.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/RandomORF.zip) (2020)
 > Data set for Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
