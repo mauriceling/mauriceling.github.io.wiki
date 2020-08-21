@@ -1,6 +1,6 @@
 **Citation:** Dundas, JB, Ling, MHT. 2012. Reference Genes for Measuring mRNA Expression. Theory in Biosciences 131: 215-223.
 
-Link to [[Abstract](http://www.ncbi.nlm.nih.gov/pubmed/22588998)] and [[Full Text](http://www.springerlink.com/content/r1232k61171542n2/fulltext.pdf)].
+Link to [[Abstract](http://www.ncbi.nlm.nih.gov/pubmed/22588998)] and [[Full Text](https://dx.doi.org/10.1007/s12064-012-0152-5)].
 
 Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B25%5D%20Reference%20genes%20for%20measuring%20mRNA%20expression.pdf)] in my own archive.
 
