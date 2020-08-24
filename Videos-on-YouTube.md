@@ -83,6 +83,7 @@ Nevertheless, please subscribe...
 1. [Essential IT Skills for Biology Students](https://youtu.be/NxalywgXv2k)
 1. [Investigative Biotechnology Laboratory Demonstration](https://youtu.be/ljwdzdNT4H4)
 1. [Electricity](https://youtu.be/JS6ceOr0Sms)
+1. [Waves and Sound](https://youtu.be/uQV_sSqqimI)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
