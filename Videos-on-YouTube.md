@@ -3,7 +3,7 @@ During COVID-19, all my lectures were moved online. This gave me the impetus to 
 Nevertheless, please subscribe...
 
 ## Video Series: 10-Minutes Python
-10-Minutes Python video series is a project to deliver bite-size Python training and education to the masses. My aim is to cap each video at 10 minutes maximum so that it can be digested easily. The full listing is at [https://bit.ly/10-minutes-python](https://bit.ly/10-minutes-python) and all the videos will be posted at my [10-Minutes Python YouTube Channel](https://www.youtube.com/playlist?list=PLU_8JKrbfTV0X8_zRDt1xJkFmRcmQbHRf). Here is the list of videos so far: 
+10-Minutes Python video series is a project to deliver bite-size Python training and education to the masses. My aim is to cap each video at 10 minutes maximum so that it can be digested easily. All the videos will be posted at my [10-Minutes Python YouTube Channel](https://www.youtube.com/playlist?list=PLU_8JKrbfTV0X8_zRDt1xJkFmRcmQbHRf). Here is the list of videos so far: 
 1. [Launch and Self-Introduction](https://www.youtube.com/watch?v=eNuyfGz1Yhw): June 22, 2020; 3:07 minutes
 1. [Numbers (Integer and Float) vs Strings](https://youtu.be/-xiq9VVu3WU): June 22, 2020; 5:08 minutes
 1. [Setting up Python Environment (Anaconda and Spyder)](https://youtu.be/cTPqZMwxrXM): June 23, 2020; 4:11 minutes
