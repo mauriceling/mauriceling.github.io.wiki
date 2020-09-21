@@ -86,6 +86,7 @@ Nevertheless, please subscribe...
 1. [Electricity](https://youtu.be/JS6ceOr0Sms)
 1. [Waves and Sound](https://youtu.be/uQV_sSqqimI)
 1. [Light](https://youtu.be/1N5M8W6S_pQ)
+1. [Motion](https://youtu.be/CBRT0P93grY)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
