@@ -1,4 +1,10 @@
-[37] [UniKin1.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/UniKin1.zip) (2020)
+[38] [UniKin1.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/UniKin1.zip) (2020)
+
+> Data set for Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.]] Acta Scientific Microbiology 3(10): 04-08.
+
+[37] [DiprotodontiaMitochondria.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DiprotodontiaMitochondria.zip) (2020)
+
+> Data set for Wang, VCC, Kamarudin, NJ, Tan, XT, Ramesh, A, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[A Case Study using Mitochondrial Genomes of the Order Diprotodontia (Australasian Marsupials) Suggests that Single Ortholog is Not Sufficient for Phylogeny.]] EC Clinical and Medical Case Reports 3(9): 93-114.
 
 [36] [GeneticDriftA.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/GeneticDriftA.zip) (2020)
 
