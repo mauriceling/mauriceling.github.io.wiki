@@ -85,7 +85,7 @@ Nevertheless, please subscribe...
 1. Diploma, Physics I, Lecture 4: [Waves and Sound](https://youtu.be/uQV_sSqqimI)
 1. Diploma, Physics I, Lecture 5: [Light](https://youtu.be/1N5M8W6S_pQ)
 1. Diploma, Physics II, Lecture 1: [Motion](https://youtu.be/CBRT0P93grY)
-1. Diploma, Physics II, Lecture 2: [Forces and Energy]()
+1. Diploma, Physics II, Lecture 2: [Forces and Energy](https://youtu.be/Ou4c74mrgdQ)
 1. Diploma, Physics II, Lecture 3: [Pressure, Density & Elasticity]()
 1. Diploma, Physics II, Lecture 4: [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
 1. Diploma, Physics II, Lecture 5: [Magnetism](https://youtu.be/AGPo_pfO7kk)
