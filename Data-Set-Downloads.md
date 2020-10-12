@@ -1,3 +1,7 @@
+[39] [AdvanceSynToolkit.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/AdvanceSynToolkit.zip) (2020)
+
+> Data set for Ling MHT. 2020. [[AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.]] MOJ Proteomics & Bioinformatics 9(4):83‒86.
+
 [38] [UniKin1.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/UniKin1.zip) (2020)
 
 > Data set for Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.]] Acta Scientific Microbiology 3(10): 04-08.
