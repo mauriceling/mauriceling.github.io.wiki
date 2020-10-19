@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[88] Chew, SSM, Murthy, MV, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Rapid Genetic Diversity with Variability between Replicated Digital Organism Simulations and its Implications on Cambrian Explosion.]]
+
 [87] Liu, TT, Ling, MHT. 2020. [[BactClass: Simplifying the Use of Machine Learning in Biology and Medicine.]] Acta Scientific Medical Sciences 4(11): 43-47.
 
 [86] Ling, MHT. 2020. [[AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.]] MOJ Proteomics & Bioinformatics 9(4):83‒86.
