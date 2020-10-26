@@ -88,7 +88,7 @@ Nevertheless, please subscribe...
 1. Diploma, Physics II, Lecture 2: [Forces and Energy](https://youtu.be/Ou4c74mrgdQ)
 1. Diploma, Physics II, Lecture 3: [Pressure, Density & Elasticity](https://youtu.be/8wKZmru0v7E)
 1. Diploma, Physics II, Lecture 4: [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
-1. Diploma, Physics II, Lecture 4 (2nd edition): [Heat and Conduction]
+1. Diploma, Physics II, Lecture 4 (2nd edition): [Heat and Conduction](https://youtu.be/I8rTbutIqoY)
 1. Diploma, Physics II, Lecture 5: [Magnetism](https://youtu.be/AGPo_pfO7kk)
 
 ## Video Series: Laboratory Briefings
