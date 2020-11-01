@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[88] Chew, SSM, Murthy, MV, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Rapid Genetic Diversity with Variability between Replicated Digital Organism Simulations and its Implications on Cambrian Explosion.]]
+[88] Chew, SSM, Murthy, MV, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Rapid Genetic Diversity with Variability between Replicated Digital Organism Simulations and its Implications on Cambrian Explosion.]] EC Clinical and Medical Case Reports 3(11): 64-68.
 
 [87] Liu, TT, Ling, MHT. 2020. [[BactClass: Simplifying the Use of Machine Learning in Biology and Medicine.]] Acta Scientific Medical Sciences 4(11): 43-47.
 
