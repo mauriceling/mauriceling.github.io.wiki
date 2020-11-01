@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[89] Wang, VCC, Ling, MHT. 2020. [[Science/Education Portraits VI: Anecdotes of Life in Singapore During COVID-19 (February 2020 to September 2020).]]
+
 [88] Chew, SSM, Murthy, MV, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Rapid Genetic Diversity with Variability between Replicated Digital Organism Simulations and its Implications on Cambrian Explosion.]] EC Clinical and Medical Case Reports 3(11): 64-68.
 
 [87] Liu, TT, Ling, MHT. 2020. [[BactClass: Simplifying the Use of Machine Learning in Biology and Medicine.]] Acta Scientific Medical Sciences 4(11): 43-47.
