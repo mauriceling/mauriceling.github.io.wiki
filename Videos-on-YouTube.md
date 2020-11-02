@@ -90,6 +90,7 @@ Nevertheless, please subscribe...
 1. Diploma, Physics II, Lecture 4: [Heat and Conduction](https://youtu.be/yVWbr8p6gbQ)
 1. Diploma, Physics II, Lecture 4 (2nd edition): [Heat and Conduction](https://youtu.be/I8rTbutIqoY)
 1. Diploma, Physics II, Lecture 5: [Magnetism](https://youtu.be/AGPo_pfO7kk)
+1. Diploma, Physics II, Lecture 5 (2nd edition): [Magnetism](https://youtu.be/wub59yWat8o)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
