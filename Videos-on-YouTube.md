@@ -63,10 +63,11 @@ Nevertheless, please subscribe...
 1. Concept: [Use Only Frequencies in Chi-Square Test](https://youtu.be/nXrWbIN9vHs)
 1. Excel: [Using Excel to Test for Conformity to Distribution](https://youtu.be/eVI6VYa-I-E)
 1. Diploma, Biological Data Analysis, Lecture 2: [Basic Research Strategies and Contingency Table](https://youtu.be/tsa9VgGn1IA)
-1. Diploma, Biological Data Analysis,Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
-1. Diploma, Biological Data Analysis,Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
-1. Diploma, Biological Data Analysis,Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
+1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
+1. Diploma, Biological Data Analysis, Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
+1. Diploma, Biological Data Analysis, Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
+1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
