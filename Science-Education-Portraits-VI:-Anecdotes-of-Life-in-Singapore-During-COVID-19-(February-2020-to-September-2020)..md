@@ -1,0 +1,7 @@
+Citation: Wang, VCC, Ling, MHT. 2020. Science/Education Portraits VI: Anecdotes of Life in Singapore During COVID-19 (February 2020 to September 2020). EC Clinical and Medical Case Reports 3(11): 98-111.
+
+Link to [[abstract](https://www.ecronicon.com/eccmc/ECCMC-03-00318.php)] and [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-03-00318.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B89%5D%20SEP6%20COVID-19%20Singapore.pdf)] link to my archive.
+
+> No doubt that the world in 2020 looks very different from that of 2019, due to COVID-19 pandemic, which is the single most impactful event since World War II. This triggered a call to document this event for future ethnographical studies. Many authors from various countries had responded to this call. In this article, we respond with collection of 25 ad-hoc anecdotal portraits of life in Singapore between February to September 2020, to add to the collective documentation for this momentous time in this century. Several of our experiences echo that of other reports from other countries. We iterate the need to document this period. However, we also see anecdotal evidence of benefits from this crisis.
