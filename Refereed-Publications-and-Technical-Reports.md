@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[90] Teo, YH, Ling, MHT. 2020. [[A Systematic Review on the Sufficiency of PubMed and Google Scholar for Biosciences.]]
+[90] Teo, YH, Ling, MHT. 2020. [[A Systematic Review on the Sufficiency of PubMed and Google Scholar for Biosciences.]] Acta Scientific Medical Sciences 4(12): 03-08.
 
 [89] Wang, VCC, Ling, MHT. 2020. [[Science/Education Portraits VI: Anecdotes of Life in Singapore During COVID-19 (February 2020 to September 2020).]] EC Clinical and Medical Case Reports 3(11): 98-111.
 
