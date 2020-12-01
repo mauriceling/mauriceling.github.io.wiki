@@ -16,3 +16,17 @@ Hence, this rubric can be used as a professional development tool to see where e
 * **Apprentice:** Reads & understands; reliably identifies methods (software & programming) for given problems. Chooses & executes correct analysis, not necessarily able to identify several methods that could be equally viable, depending on given research objectives. Qualified as a fluent, but not as an independent, scientist who uses bioinformatics as a tool, but does not yet synthesize technology with biology to generate new research problems.
 * **J1 Journeyman:** Qualified as an independent scientist who uses bioinformatics methodologies as part of routine practice. Poses novel scientific questions, & identifies data & technology to align appropriate statistical/analytical methods to desired scientific objectives. Experienced reviewer of relevant technical features of available bioinformatics methods. Newly independent expert in integrating bioinformatics technology/techniques into novel research problems in their area of expertise.
 * **J2 Journeyman:** Independent scientist who expertly integrates bioinformatics & more traditional methodologies, as needed, to achieve desired objectives & contribute to the body of knowledge. Expert reviewer of relevant technical features of available bioinformatics options.
+
+**Criteria 2: Considerations for evidence of performance at this level**
+* **Novice:** Bloom’s 1, early 2: remember, understand. Problems the Novice can engage with are well-defined, with solutions already known. Work does not generally reflect self-assessment.
+* **Beginner:** Bloom’s 2–3: understand & apply, but only what they are told to apply. Problems the Beginner can engage with are well-defined. Work reflects some self-assessment, when directed to do so.
+* **Apprentice:** Bloom’s 3–4, early 5: choose & apply techniques to problems that have been defined (either jointly or by others). Can analyze & interpret appropriate data, identify basic limitations & conceptualize a need for next steps/contextualization of results with extant literature. Seeks guidance to improve self-assessment of own work.
+* **J1 Journeyman:** Bloom’s 5, early 6: evaluate (review) & synthesize novel life science knowledge while developing abilities to integrate bioinformatics into research practice. Shows independent expertise in a specific life-science area, & confidently integrates current bioinformatics technology into that area. Beginning to critically evaluate experimental paradigms & their results, without knowing/ requiring that there be “one right answer”. Consistently self-assesses own work.
+* **J2 Journeyman:** Bloom’s 6: prepared for independent scientific work. Expert in design & critical evaluation of experimental paradigms & their results. Self-assesses in own work, & encourages others to develop this skill.
+
+
+## My Self-Evaluation
+| Criteria    	                                                       | Evaluation    |
+|----------------------------------------------------------------------|---------------|
+| Criteria 1: General description of bioinformatics practitioner       | J2 Journeyman |
+| Criteria 2: Considerations for evidence of performance at this level | J2 Journeyman |
