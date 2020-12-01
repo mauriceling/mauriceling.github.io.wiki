@@ -1,6 +1,6 @@
 ## My Self-Evaluation
 
-Last updated = December 1, 2020.
+Last updated = December 1, 2020, see [here](https://github.com/mauriceling/mauriceling.github.io/blob/master/Mastery%20Rubric%20for%20Bioinformatics%20(MR-Bi).pdf) for my full self-evaluation while the following table is the summary:
 
 | Criteria    	                                                       | Evaluation    |
 |----------------------------------------------------------------------|---------------|
