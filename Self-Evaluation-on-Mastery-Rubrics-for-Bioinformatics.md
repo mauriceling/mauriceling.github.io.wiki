@@ -126,10 +126,10 @@ Last updated = December 1, 2020.
 | Criteria 5: Prerequisite knowledge – computational methods (includes statistical inference & experimental design considerations) | J2 Journeyman |
 | Criteria 6: Integrate interdisciplinarity                            | J2 Journeyman |
 | Criteria 7: Define a problem based on a critical review of existing knowledge | J2 Journeyman |
-| Criteria 8: Hypothesis generation                                    |  |
+| Criteria 8: Hypothesis generation                                    | J2 Journeyman |
 | Criteria 9: Experimental Design                                      |  |
 | Criteria 10: Identify data that are relevant to the problem          |  |
-| Criteria 11: Identify & use appropriate analytical methods           |  |
-| Criteria 12: Interpretation of results/output                        |  |
-| Criteria 13: Draw & contextualize conclusions                        |  |
-| Criteria 14: Communication                                           |  |
+| Criteria 11: Identify & use appropriate analytical methods           | J2 Journeyman |
+| Criteria 12: Interpretation of results/output                        | J2 Journeyman |
+| Criteria 13: Draw & contextualize conclusions                        | J2 Journeyman |
+| Criteria 14: Communication                                           | J1 Journeyman |
