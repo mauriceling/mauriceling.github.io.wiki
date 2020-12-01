@@ -1,3 +1,7 @@
+[42] [ClassifyHadamard.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ClassifyHadamard.zip) (2020)
+
+> Data set for Ling, MHT. 2020. [[Low Classification Accuracy by Logistic Regression, Support Vector Classifier, and Multi-Layer Perceptron, but Not Decision Tree, on Random Attributes from Hadamard Matrix.]] EC Clinical and Medical Case Reports 3(12): 07-10.
+
 [41] [PMGS.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/PMGS.zip) (2020)
 
 > Data set for Teo, YH, Ling, MHT. 2020. [[A Systematic Review on the Sufficiency of PubMed and Google Scholar for Biosciences.]] Acta Scientific Medical Sciences 4(12): 03-08.
