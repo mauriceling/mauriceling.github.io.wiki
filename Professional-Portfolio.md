@@ -4,6 +4,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
 * [Curriculum Vitae](https://github.com/mauriceling/mauriceling_portfolio/blob/master/maurice_resume.pdf)
 * [[Refereed Publications and Technical Reports]]
 * [[Abstracts and Other Un-Refereed Works]]
+* [[Self-Evaluation on Mastery Rubrics for Bioinformatics]]
 
 ## Research Portfolio
 * [[Statement of Research Interests]]
