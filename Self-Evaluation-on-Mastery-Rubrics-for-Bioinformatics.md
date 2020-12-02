@@ -2,22 +2,22 @@
 
 Last updated = December 1, 2020, see [here](https://github.com/mauriceling/mauriceling.github.io/blob/master/Mastery%20Rubric%20for%20Bioinformatics%20(MR-Bi).pdf) for my full self-evaluation while the following table is the summary:
 
-| Criteria    	                                                       | Evaluation    |
-|----------------------------------------------------------------------|---------------|
-| Criteria 1: General description of bioinformatics practitioner       | J2 Journeyman |
-| Criteria 2: Considerations for evidence of performance at this level | J2 Journeyman |
-| Criteria 3: Ethical practice                                         | J1 Journeyman |
-| Criteria 4: Prerequisite knowledge – biology (includes statistical inference & experimental design considerations) | J1 Journeyman |
-| Criteria 5: Prerequisite knowledge – computational methods (includes statistical inference & experimental design considerations) | J2 Journeyman |
-| Criteria 6: Integrate interdisciplinarity                            | J2 Journeyman |
-| Criteria 7: Define a problem based on a critical review of existing knowledge | J2 Journeyman |
-| Criteria 8: Hypothesis generation                                    | J2 Journeyman |
-| Criteria 9: Experimental Design                                      | J1 Journeyman |
-| Criteria 10: Identify data that are relevant to the problem          | J2 Journeyman |
-| Criteria 11: Identify & use appropriate analytical methods           | J2 Journeyman |
-| Criteria 12: Interpretation of results/output                        | J2 Journeyman |
-| Criteria 13: Draw & contextualize conclusions                        | J2 Journeyman |
-| Criteria 14: Communication                                           | J1 Journeyman |
+| Criteria    	                                                       | Evaluation    | Development Plan |
+|----------------------------------------------------------------------|---------------|---|
+| Criteria 1: General description of bioinformatics practitioner       | J2 Journeyman | Continue my practice |
+| Criteria 2: Considerations for evidence of performance at this level | J2 Journeyman | Continue my practice |
+| Criteria 3: Ethical practice                                         | J1 Journeyman | Professional training to handle unethical practices by others, especially of colleagues. |
+| Criteria 4: Prerequisite knowledge – biology (includes statistical inference & experimental design considerations) | J1 Journeyman | Keep up to date with latest biological experimental techniques |
+| Criteria 5: Prerequisite knowledge – computational methods (includes statistical inference & experimental design considerations) | J2 Journeyman | Continue in the efforts to enhance computational tool offerings |
+| Criteria 6: Integrate interdisciplinarity                            | J2 Journeyman | Continue my practice |
+| Criteria 7: Define a problem based on a critical review of existing knowledge | J2 Journeyman | Continue my practice and improve my skills and knowledge in the field |
+| Criteria 8: Hypothesis generation                                    | J2 Journeyman | Continue my practice |
+| Criteria 9: Experimental Design                                      | J1 Journeyman | Establishment of more collaborations. Update knowledge on latest instruments and experimental techniques. Stronger emphasis on covariates. |
+| Criteria 10: Identify data that are relevant to the problem          | J2 Journeyman | Continue my practice |
+| Criteria 11: Identify & use appropriate analytical methods           | J2 Journeyman | Continue my practice |
+| Criteria 12: Interpretation of results/output                        | J2 Journeyman | Continue my practice with more emphasis on applying the philosophy of research methods |
+| Criteria 13: Draw & contextualize conclusions                        | J2 Journeyman | Continue my practice |
+| Criteria 14: Communication                                           | J1 Journeyman | Enhance communication skills to a wider audience |
 
 ## Mastery Rubrics for Bioinformatics
 **Reference:** Tractenberg RE, Lindvall JM, Attwood TK, Via A (2019) [The Mastery Rubric for Bioinformatics: A tool to support design and evaluation of career-spanning education and training.](https://doi.org/10.1371/journal.pone.0225256) PLOS ONE 14(11): e0225256. 
