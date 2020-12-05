@@ -8,8 +8,6 @@
 
 [[Videos on YouTube]]
 
-[[Research Associates]]
-
 [[Refereed Publications and Technical Reports]]
 
 [[Abstracts and Other Un-Refereed Works]]
