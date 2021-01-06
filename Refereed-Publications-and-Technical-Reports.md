@@ -212,15 +212,15 @@ Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computati
 
 ## My Monographs and Collections
 
-[M6] Ling, MHT. 2019. Autobiographic Verses, Volume 1. ISBN 978-1-79476-063-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/AutobiographicVerses1_100_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/autobiographic-verses-volume-1/ebook/product-24329153.html)]
+[M6] Ling, MHT. 2019. Autobiographic Verses, Volume 1. ISBN 978-1-79476-063-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/AutobiographicVerses1_100_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/autobiographic-verses-volume-1/ebook/product-24329153.html)]
 
 [M5] Ling, MHT. 2018. 100 Pieces of Gobi Jade (金丝玉). ISBN 978-1-387-58931-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/100PiecesOfGobiJade_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/content/e-book/100-pieces-of-gobi-jade-%28%e9%87%91%e4%b8%9d%e7%8e%89%29/22546238)]
 
-[M4] Ling, MHT. 2018. Stones and Seeds. ISBN 978-1-387-57971-6. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/StonesAndSeeds_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/stones-and-seeds/ebook/product-23519828.html)]
+[M4] Ling, MHT. 2018. Stones and Seeds. ISBN 978-1-387-57971-6. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/StonesAndSeeds_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/stones-and-seeds/ebook/product-23519828.html)]
 
 [M3] Ling, MHT. 2014. Hormonal Regulation of Mouse Lactogenesis: Using Transcriptomics and Literature Analysis. Scholars’ Press. ISBN 978-3-639-66810-0. [[Amazon Link](https://www.amazon.com/Hormonal-Regulation-Mouse-Lactogenesis-Transcriptomics/dp/3639668103)]
 
-[M2] Ling, MHT. 2013. Six Years of Melbourne: July 2002 to April 2008. ISBN 978-1-304-41694-0. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.epub)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/six-years-of-melbourne-july-2002-to-april-2008/ebook/product-21199002.html)]
+[M2] Ling, MHT. 2013. Six Years of Melbourne: July 2002 to April 2008. ISBN 978-1-304-41694-0. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.epub)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/six-years-of-melbourne-july-2002-to-april-2008/ebook/product-21199002.html)]
 
 [M1] Ling, MHT and Li, MQA (ed). 2010. Proceedings of PyCon Asia-Pacific 2010. The Python Papers Monograph 2.
 
