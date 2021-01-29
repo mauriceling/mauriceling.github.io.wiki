@@ -12,7 +12,8 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * **Introduction to Coding using Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 * **Investigative Microbiology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 * **Masters Project** supervision for [Perdana University](https://www.perdanauniversity.edu.my/) School of Data Sciences since 2018
-* **Physics** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2018
+* **Physics I** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2018
+* **Physics II** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2018
 * **Practical Skills** for Northumbria University Bachelor of Science (Hons) in Biomedical Science and Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2018
 * _[Moldule retired in 2018]_ **Practical Skills in Biosciences** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
 * _[Module retired in 2018]_ **Professional Skills** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
@@ -21,4 +22,4 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * _[Module retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
 * **Statistics for Applied Science** for various diplomas under School of Applied Sciences in [Temasek Polytechnic](http://www.tp.edu.sg/) from 2018
 
-Total cumulative contact hours, including project supervision and meetings, is **2600 hours**. You may book an appointment to view my records but non-refundable (including acts of God or any beings that you may or may believe in) administrative charges apply and payable 
+Total cumulative contact hours, including project supervision and meetings, is **2600 hours**. You may book an appointment to view my records but non-refundable (including acts of God or any beings that you may or may believe in) administrative charges apply and payable within 2 hours upon confirmation.
