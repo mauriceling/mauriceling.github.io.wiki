@@ -31,4 +31,5 @@ Here are my students' / trainees' feedback in chronological order:
 1. July 13, 2020 | MDIS | Physics II: [200713_MDIS_PhysicsII.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/200713_MDIS_PhysicsII.pdf)
 1. August 25, 2020 | Temasek Polytechnic | Biological Data Analysis: [200825_TP_BiologicalDataAnalysis.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/200825_TP_BiologicalDataAnalysis.pdf)
 1. August 26, 2020 | Temasek Polytechnic | Scripting in Bioinformatics: [200826_TP_ScriptingBioinformatics.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/200826_TP_ScriptingBioinformatics.pdf)
+1. October 17, 2020 | MDIS | Bioinformatics: [201027_MDIS_Bioinformatics.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/201027_MDIS_Bioinformatics.pdf)
 1. October 17, 2020 | MDIS | Physics I: [201027_MDIS_PhysicsI.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/201027_MDIS_PhysicsI.pdf)
