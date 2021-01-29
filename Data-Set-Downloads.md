@@ -1,3 +1,13 @@
+[47] [Chromosomes_Features_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/Chromosomes_Features_Supplementary_Materials.pdf), [ChromosomesFeatures.zip.001](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.001), [ChromosomesFeatures.zip.002](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.002), and [ChromosomesFeatures.zip.003](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.003)
+
+[46] [Statistics_in_Publications.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Statistics_in_Publications.xlsx) (2021)
+
+[45] [UniKin1_to_ecoJC20.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin1_to_ecoJC20.zip) (2021)
+
+[44] [CorePoales.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/CorePoales.zip) (2021)
+
+[43] [Stop codons Escherichia coli.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Stop%20codons%20Escherichia%20coli.zip) (2021)
+
 [42] [ClassifyHadamard.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ClassifyHadamard.zip) (2020)
 
 > Data set for Ling, MHT. 2020. [[Low Classification Accuracy by Logistic Regression, Support Vector Classifier, and Multi-Layer Perceptron, but Not Decision Tree, on Random Attributes from Hadamard Matrix.]] EC Clinical and Medical Case Reports 3(12): 07-10.
