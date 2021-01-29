@@ -21,4 +21,4 @@ Since February 1st, 2017; I was involved in the teaching / delivery of the follo
 * _[Module retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
 * **Statistics for Applied Science** for various diplomas under School of Applied Sciences in [Temasek Polytechnic](http://www.tp.edu.sg/) from 2018
 
-Total cumulative contact hours is **1100 hours**.
+Total cumulative contact hours, including project supervision and meetings, is **2600 hours**. You may book an appointment to view my records but non-refundable (including acts of God or any beings that you may or may believe in) administrative charges apply and payable 
