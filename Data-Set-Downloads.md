@@ -8,6 +8,8 @@
 
 [43] [Stop codons Escherichia coli.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Stop%20codons%20Escherichia%20coli.zip) (2021)
 
+> Data set for Chua, SCH, Ling, MHT. 2021. Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains. EC Clinical and Medical Case Reports 4(2): 39-46.
+
 [42] [ClassifyHadamard.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ClassifyHadamard.zip) (2020)
 
 > Data set for Ling, MHT. 2020. [[Low Classification Accuracy by Logistic Regression, Support Vector Classifier, and Multi-Layer Perceptron, but Not Decision Tree, on Random Attributes from Hadamard Matrix.]] EC Clinical and Medical Case Reports 3(12): 07-10.
