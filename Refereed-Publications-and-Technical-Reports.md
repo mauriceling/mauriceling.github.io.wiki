@@ -1,5 +1,9 @@
 ## My Refereed Publications
 
+[93] Chua, SCH, Ling, MHT. 2021. [[Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains.]] EC Clinical and Medical Case Reports 4(2): 39-46.
+
+[92] Kuan, ZJ, Ling, MHT, 2021. [[Core Genome of Poales, An Economically Important Order of Monocotyledons.]] 
+
 [91] Ling, MHT. 2020. [[Low Classification Accuracy by Logistic Regression, Support Vector Classifier, and Multi-Layer Perceptron, but Not Decision Tree, on Random Attributes from Hadamard Matrix.]] EC Clinical and Medical Case Reports 3(12): 07-10.
 
 [90] Teo, YH, Ling, MHT. 2020. [[A Systematic Review on the Sufficiency of PubMed and Google Scholar for Biosciences.]] Acta Scientific Medical Sciences 4(12): 03-08.
