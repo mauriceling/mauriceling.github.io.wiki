@@ -2,7 +2,7 @@
 
 [95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]]
 
-[94] Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]]
+[94] Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]] EC Microbiology 17(2): 254-260.
 
 [93] Chua, SCH, Ling, MHT. 2021. [[Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains.]] EC Clinical and Medical Case Reports 4(2): 39-46.
 
