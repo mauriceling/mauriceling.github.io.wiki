@@ -1,0 +1,7 @@
+Citation: Cho, JL, Ling, MHT. 2021. Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20. EC Microbiology 17(2): 254-260.
+
+Link to [[abstract](https://www.ecronicon.com/ecmi/ECMI-17-01084.php)] and [[PDF](https://www.ecronicon.com/ecmi/pdf/ECMI-17-01084.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B94%5D%20UniKin1%20to%20ecoJC20.pdf)] and [[data set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin1_to_ecoJC20.zip)] links to my archive.
+
+> Mathematical modelling can be used to study metabolism involving thousands of biochemical reactions and kinetic models (KMs) of metabolism enable the time-course analysis of metabolic changes. Recently, a universal whole cell KM of central metabolism, UniKin1, has been presented. Here, we adapt UniKin1, into an Escherichia coli specific model by modifying the initial concentrations for 48.7% (n = 149) of the metabolites and 25.2% (n = 78) of the enzymes into E. coli specific concentrations, and term our model as ecoJC20. Our simulation results suggest that ecoJC20 is substantially different from UniKin1. We also demonstrate the potential of ecoJC20 to evaluate the effects of transgenic nitrogen fixation pathways on the central metabolism; thus, underpinning the potential applications of kinetic models as an experimental design tool.
