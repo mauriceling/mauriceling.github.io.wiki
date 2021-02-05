@@ -151,7 +151,7 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $165010
 |}
 
-Number of manuscripts equivalents = <b>10.7</b> comprising of 
+Number of manuscripts equivalents = <b>101.7</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
