@@ -4,11 +4,13 @@
 
 [45] [UniKin1_to_ecoJC20.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin1_to_ecoJC20.zip) (2021)
 
+> Data set for Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]] EC Microbiology 17(2): 254-260.
+
 [44] [CorePoales.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/CorePoales.zip) (2021)
 
 [43] [Stop codons Escherichia coli.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Stop%20codons%20Escherichia%20coli.zip) (2021)
 
-> Data set for Chua, SCH, Ling, MHT. 2021. Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains. EC Clinical and Medical Case Reports 4(2): 39-46.
+> Data set for Chua, SCH, Ling, MHT. 2021. [[Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains.]] EC Clinical and Medical Case Reports 4(2): 39-46.
 
 [42] [ClassifyHadamard.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ClassifyHadamard.zip) (2020)
 
