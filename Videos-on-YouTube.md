@@ -68,6 +68,7 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
+1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
