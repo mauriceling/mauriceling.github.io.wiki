@@ -8,6 +8,8 @@
 
 [44] [CorePoales.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/CorePoales.zip) (2021)
 
+> Data set for Kuan, ZJ, Ling, MHT, 2021. [[Core Genome of Poales, An Economically Important Order of Monocotyledons.]] EC Agriculture 7(2): 24-29.
+
 [43] [Stop codons Escherichia coli.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Stop%20codons%20Escherichia%20coli.zip) (2021)
 
 > Data set for Chua, SCH, Ling, MHT. 2021. [[Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains.]] EC Clinical and Medical Case Reports 4(2): 39-46.
