@@ -2,7 +2,7 @@
 
 [96] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. [[Coffee as a Potential Nutraceutical.]]
 
-[95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]]
+[95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]] Acta Scientific Nutritional Health 5(3): 06-12.
 
 [94] Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]] EC Microbiology 17(2): 254-260.
 
