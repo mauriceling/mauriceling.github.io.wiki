@@ -2,6 +2,8 @@
 
 [46] [Statistics_in_Publications.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Statistics_in_Publications.xlsx) (2021)
 
+> Data set for Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]] Acta Scientific Nutritional Health 5(3): 06-12.
+
 [45] [UniKin1_to_ecoJC20.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin1_to_ecoJC20.zip) (2021)
 
 > Data set for Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]] EC Microbiology 17(2): 254-260.
