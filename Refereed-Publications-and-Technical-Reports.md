@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[96] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. [[Coffee as a Potential Nutraceutical.]]
+[96] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. [[Coffee as a Potential Nutraceutical.]] EC Nutrition 16(3): 57-65.
 
 [95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]] Acta Scientific Nutritional Health 5(3): 06-12.
 
