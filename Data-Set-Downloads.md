@@ -1,6 +1,6 @@
 [47] [Chromosomes_Features_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/Chromosomes_Features_Supplementary_Materials.pdf), [ChromosomesFeatures.zip.001](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.001), [ChromosomesFeatures.zip.002](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.002), and [ChromosomesFeatures.zip.003](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.003)
 
-> Data set for Lim, GZK, Azmi, HH, Dolmatova, M, Ling, MHT. 2021. Significant Differences in Nucleotide and Peptide Features Between Chromosomes Suggesting Sequence Non-Randomness Across Chromosomes. Acta Scientific Microbiology 4(4): 23-28.
+> Data set for Lim, GZK, Azmi, HH, Dolmatova, M, Ling, MHT. 2021. [[Significant Differences in Nucleotide and Peptide Features Between Chromosomes Suggesting Sequence Non-Randomness Across Chromosomes.]] Acta Scientific Microbiology 4(4): 23-28.
 
 [46] [Statistics_in_Publications.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Statistics_in_Publications.xlsx) (2021)
 
