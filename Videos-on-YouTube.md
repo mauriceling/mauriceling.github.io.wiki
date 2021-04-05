@@ -45,6 +45,8 @@ Nevertheless, please subscribe...
 1. Diploma, Bioinformatics, Lecture 5: [Protein Families and Domains](https://youtu.be/ZABwMQuoxXU)
 1. Diploma, Bioinformatics, Lecture 6: [Phylogenetics](https://youtu.be/zqN7uQqMns8)
 1. Diploma, Bioinformatics, Lecture 7: [Genome Annotation & Comparative Genomics](https://youtu.be/YgyGtnPpN9Q)
+1. Bachelor, Genomics, Lecture 1: [Genome Structure](https://youtu.be/VkaOT7MRxug)
+1. Bachelor, Genomics, Lecture 2: [Genome Assembly](https://youtu.be/K5TPUQPulyI)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
@@ -113,6 +115,11 @@ Nevertheless, please subscribe...
 1. Diploma, Physics II, Lecture 4 (2nd edition): [Heat and Conduction](https://youtu.be/I8rTbutIqoY)
 1. Diploma, Physics II, Lecture 5: [Magnetism](https://youtu.be/AGPo_pfO7kk)
 1. Diploma, Physics II, Lecture 5 (2nd edition): [Magnetism](https://youtu.be/wub59yWat8o)
+1. Bachelors, Introductory Pathological Science, Lecture 1: [Legal Framework for Biomedical Scientist](https://youtu.be/o72e3r5wC3A)
+1. Bachelors, Introductory Pathological Science, Lecture 2: [Clinical Biochemistry Samples and Sample Processing](https://youtu.be/jaQOeYUJIWY)
+1. Bachelors, Introductory Pathological Science, Lecture 3: [Automation in Pathology](https://youtu.be/HjdSu5y86ao)
+1. Bachelors, Introductory Pathological Science, Lecture 4: [Introduction to Clinical Chemistry](https://youtu.be/Y2Kj6383G7U)
+1. Bachelors, Introductory Pathological Science, Lecture 5: [Integrated Clinical Chemistry](https://youtu.be/GipEX-VnoBY)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
