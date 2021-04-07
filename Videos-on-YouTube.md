@@ -91,6 +91,7 @@ Nevertheless, please subscribe...
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
+1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
