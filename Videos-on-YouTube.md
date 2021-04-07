@@ -120,6 +120,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 3: [Automation in Pathology](https://youtu.be/HjdSu5y86ao)
 1. Bachelors, Introductory Pathological Science, Lecture 4: [Introduction to Clinical Chemistry](https://youtu.be/Y2Kj6383G7U)
 1. Bachelors, Introductory Pathological Science, Lecture 5: [Integrated Clinical Chemistry](https://youtu.be/GipEX-VnoBY)
+1. Bachelors, Introductory Pathological Science, Lecture 6: [Lipids and Cardiovascular Disorders](https://youtu.be/UAzw6lmhMEU)
+1. Bachelors, Introductory Pathological Science, Lecture 7: [Renal Function](https://youtu.be/esdU0YUgg8I)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -134,6 +136,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Practical Skills, Laboratory 9: [Quantitative Microbiology 1](https://youtu.be/8G-F7SVLJkc)
 1. Bachelors, Practical Skills, Laboratory 10: [Quantitative Microbiology 2](https://youtu.be/T_D0KM9e2SE)
 1. Bachelors, Practical Skills, Laboratory 11: [Laboratory Investigation 1](https://youtu.be/DqVX-euOC3Y)
+1. Bachelors, Introductory Pathological Science, Laboratory 1: [Glucose Determination by Enzymatic Method](https://youtu.be/uahkSE4x3U8)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
