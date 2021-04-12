@@ -47,6 +47,7 @@ Nevertheless, please subscribe...
 1. Diploma, Bioinformatics, Lecture 7: [Genome Annotation & Comparative Genomics](https://youtu.be/YgyGtnPpN9Q)
 1. Bachelor, Genomics, Lecture 1: [Genome Structure](https://youtu.be/VkaOT7MRxug)
 1. Bachelor, Genomics, Lecture 2: [Genome Assembly](https://youtu.be/K5TPUQPulyI)
+1. Bachelor, Genomics, Lecture 3: [Microarrays and Molecular Subgrouping](https://youtu.be/PPNA1IRoJf0)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
