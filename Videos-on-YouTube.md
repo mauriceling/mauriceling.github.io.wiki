@@ -123,6 +123,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 5: [Integrated Clinical Chemistry](https://youtu.be/GipEX-VnoBY)
 1. Bachelors, Introductory Pathological Science, Lecture 6: [Lipids and Cardiovascular Disorders](https://youtu.be/UAzw6lmhMEU)
 1. Bachelors, Introductory Pathological Science, Lecture 7: [Renal Function](https://youtu.be/esdU0YUgg8I)
+1. Bachelors, Introductory Pathological Science, Lecture 8: [Urine Analysis](https://youtu.be/sZJGXY-kwjw)
+1. Bachelors, Introductory Pathological Science, Lecture 9: [Renal Clearance](https://youtu.be/GB9X53mpyQ8)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
