@@ -126,6 +126,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 7: [Renal Function](https://youtu.be/esdU0YUgg8I)
 1. Bachelors, Introductory Pathological Science, Lecture 8: [Urine Analysis](https://youtu.be/sZJGXY-kwjw)
 1. Bachelors, Introductory Pathological Science, Lecture 9: [Renal Clearance](https://youtu.be/GB9X53mpyQ8)
+1. Bachelors, Introductory Pathological Science, Lecture 10: [Glucose Control and Clinical Derangements](https://youtu.be/d5vebQKRnY4)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
