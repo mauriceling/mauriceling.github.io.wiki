@@ -142,6 +142,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Practical Skills, Laboratory 11: [Laboratory Investigation 1](https://youtu.be/DqVX-euOC3Y)
 1. Bachelors, Introductory Pathological Science, Laboratory 1: [Glucose Determination by Enzymatic Method](https://youtu.be/uahkSE4x3U8)
 1. Bachelors, Introductory Pathological Science, Laboratory 2: [Glucose Determination / Oral Glucose Tolerance Test](https://youtu.be/HbP1NpL14Dc)
+1. Bachelors, Introductory Pathological Science, Laboratory 3: [Plasma Creatinine and e-GFR](https://youtu.be/wc9GLjJRikk)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
