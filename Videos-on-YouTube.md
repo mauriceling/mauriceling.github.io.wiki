@@ -129,6 +129,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 10: [Glucose Control and Clinical Derangements](https://youtu.be/d5vebQKRnY4)
 1. Bachelors, Introductory Pathological Science, Lecture 11: [Medical Microbiology (Principles of Diagnostics)](https://youtu.be/yxTghqQBXwU)
 1. Bachelors, Introductory Pathological Science, Lecture 12: [Art of Culture](https://youtu.be/3tI1a1c5yiM)
+1. Bachelors, Introductory Pathological Science, Lecture 13: [Practice of Clinical Microbiology](https://youtu.be/mgcQi3kATZE)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
