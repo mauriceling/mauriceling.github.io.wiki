@@ -48,6 +48,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 1: [Genome Structure](https://youtu.be/VkaOT7MRxug)
 1. Bachelor, Genomics, Lecture 2: [Genome Assembly](https://youtu.be/K5TPUQPulyI)
 1. Bachelor, Genomics, Lecture 3: [Microarrays and Molecular Subgrouping](https://youtu.be/PPNA1IRoJf0)
+1. Bachelor, Genomics, Lecture 4: [Differentially Expressed Genes](https://youtu.be/kLW4UOUw1XA)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
@@ -130,6 +131,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 11: [Medical Microbiology (Principles of Diagnostics)](https://youtu.be/yxTghqQBXwU)
 1. Bachelors, Introductory Pathological Science, Lecture 12: [Art of Culture](https://youtu.be/3tI1a1c5yiM)
 1. Bachelors, Introductory Pathological Science, Lecture 13: [Practice of Clinical Microbiology](https://youtu.be/mgcQi3kATZE)
+1. Bachelors, Introductory Pathological Science, Lecture 14: [Introductory and Innate Immunology](https://youtu.be/d0cPSf4vUXc)
+1. Bachelors, Introductory Pathological Science, Lecture 15: [Complement System](https://youtu.be/chqhzVUbzuY)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
