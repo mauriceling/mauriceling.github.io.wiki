@@ -150,6 +150,10 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 1: [Glucose Determination by Enzymatic Method](https://youtu.be/uahkSE4x3U8)
 1. Bachelors, Introductory Pathological Science, Laboratory 2: [Glucose Determination / Oral Glucose Tolerance Test](https://youtu.be/HbP1NpL14Dc)
 1. Bachelors, Introductory Pathological Science, Laboratory 3: [Plasma Creatinine and e-GFR](https://youtu.be/wc9GLjJRikk)
+1. Bachelors, Introductory Pathological Science, Laboratory 4: [Medical Microbiology 1 of 4: Inoculation into Selective Media](https://youtu.be/5Uuncx_3cWQ)
+1. Bachelors, Introductory Pathological Science, Laboratory 5: [Medical Microbiology 2 of 4: Steak Dilution]
+1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests]
+1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification]
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
