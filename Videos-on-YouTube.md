@@ -49,6 +49,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 2: [Genome Assembly](https://youtu.be/K5TPUQPulyI)
 1. Bachelor, Genomics, Lecture 3: [Microarrays and Molecular Subgrouping](https://youtu.be/PPNA1IRoJf0)
 1. Bachelor, Genomics, Lecture 4: [Differentially Expressed Genes](https://youtu.be/kLW4UOUw1XA)
+1. Bachelor, Genomics, Lecture 5: [Classifiers and Machine Learning](https://youtu.be/crwl-282Bzs)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
