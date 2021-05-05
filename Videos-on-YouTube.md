@@ -135,6 +135,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 14: [Introductory and Innate Immunology](https://youtu.be/d0cPSf4vUXc)
 1. Bachelors, Introductory Pathological Science, Lecture 15: [Complement System](https://youtu.be/chqhzVUbzuY)
 1. Bachelors, Introductory Pathological Science, Lecture 16: [B Lymphocytes & Antibodies](https://youtu.be/4aNx065Ov5M)
+1. Bachelors, Introductory Pathological Science, Lecture 17: [Major Histocompatibility Complex and Antigen Presentation](https://youtu.be/rp_D9Mq86Oo)
+1. Bachelors, Introductory Pathological Science, Lecture 18: [T Lymphocytes & Molecular Mediators of Immunity](https://youtu.be/BuJhJXJYFgw)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -154,7 +156,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 3: [Plasma Creatinine and e-GFR](https://youtu.be/wc9GLjJRikk)
 1. Bachelors, Introductory Pathological Science, Laboratory 4: [Medical Microbiology 1 of 4: Inoculation into Selective Media](https://youtu.be/5Uuncx_3cWQ)
 1. Bachelors, Introductory Pathological Science, Laboratory 5: [Medical Microbiology 2 of 4: Steak Dilution](https://youtu.be/SokPuXcDubA)
-1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests]
+1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests](https://youtu.be/_aiub6xeK38)
 1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification]
 
 ## Miscellaneous Videos
