@@ -50,6 +50,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 3: [Microarrays and Molecular Subgrouping](https://youtu.be/PPNA1IRoJf0)
 1. Bachelor, Genomics, Lecture 4: [Differentially Expressed Genes](https://youtu.be/kLW4UOUw1XA)
 1. Bachelor, Genomics, Lecture 5: [Classifiers and Machine Learning](https://youtu.be/crwl-282Bzs)
+1. Bachelor, Genomics, Lecture 6: [microRNAs](https://youtu.be/YTM1fmV-Xpc) 
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
@@ -138,6 +139,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 17: [B Lymphocytes & Antibodies](https://youtu.be/4aNx065Ov5M)
 1. Bachelors, Introductory Pathological Science, Lecture 18: [Major Histocompatibility Complex and Antigen Presentation](https://youtu.be/rp_D9Mq86Oo)
 1. Bachelors, Introductory Pathological Science, Lecture 19: [T Lymphocytes & Molecular Mediators of Immunity](https://youtu.be/BuJhJXJYFgw)
+1. Bachelors, Introductory Pathological Science, Lecture 20: [Organs of the Immune System](https://youtu.be/xz_qozHi3zQ)
+1. Bachelors, Introductory Pathological Science, Lecture 21: [Transplantation](https://youtu.be/ppEnZxQFgmc)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
