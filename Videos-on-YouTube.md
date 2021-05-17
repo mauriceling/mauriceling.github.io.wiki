@@ -143,6 +143,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 21: [Transplantation](https://youtu.be/ppEnZxQFgmc)
 1. Bachelors, Introductory Pathological Science, Lecture 22: [Introduction to Cellular Pathology](https://youtu.be/7atB0QNJRC0)
 1. Bachelors, Introductory Pathological Science, Lecture 23: [Tissue Preparation - Fixation and Processing](https://youtu.be/pOxPz8chO1w)
+1. Bachelors, Introductory Pathological Science, Lecture 24: [Staining](https://youtu.be/p5yfGSCF77s)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
