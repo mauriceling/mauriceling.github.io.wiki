@@ -144,6 +144,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 22: [Introduction to Cellular Pathology](https://youtu.be/7atB0QNJRC0)
 1. Bachelors, Introductory Pathological Science, Lecture 23: [Tissue Preparation - Fixation and Processing](https://youtu.be/pOxPz8chO1w)
 1. Bachelors, Introductory Pathological Science, Lecture 24: [Staining](https://youtu.be/p5yfGSCF77s)
+1. Bachelors, Introductory Pathological Science, Lecture 25: [Epithelial Tissue](https://youtu.be/qwwp3d_wj60)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -164,7 +165,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 4: [Medical Microbiology 1 of 4: Inoculation into Selective Media](https://youtu.be/5Uuncx_3cWQ)
 1. Bachelors, Introductory Pathological Science, Laboratory 5: [Medical Microbiology 2 of 4: Steak Dilution](https://youtu.be/SokPuXcDubA)
 1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests](https://youtu.be/_aiub6xeK38)
-1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification]
+1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification](https://youtu.be/Sc_iin4de98)
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
