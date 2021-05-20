@@ -51,6 +51,10 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 4: [Differentially Expressed Genes](https://youtu.be/kLW4UOUw1XA)
 1. Bachelor, Genomics, Lecture 5: [Classifiers and Machine Learning](https://youtu.be/crwl-282Bzs)
 1. Bachelor, Genomics, Lecture 6: [microRNAs](https://youtu.be/YTM1fmV-Xpc) 
+1. Bachelor, Genomics, Lecture 7: [Epigenetics]
+1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications]
+1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities]
+1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence]
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
@@ -163,6 +167,16 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 23: [Tissue Preparation - Fixation and Processing](https://youtu.be/pOxPz8chO1w)
 1. Bachelors, Introductory Pathological Science, Lecture 24: [Staining](https://youtu.be/p5yfGSCF77s)
 1. Bachelors, Introductory Pathological Science, Lecture 25: [Epithelial Tissue](https://youtu.be/qwwp3d_wj60)
+1. Bachelors, Introductory Pathological Science, Lecture 26: [Connective Tissue]
+1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue]
+1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue]
+1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence]
+1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology]
+1. Bachelors, Introductory Pathological Science, Lecture 31: [Introduction to Blood Transfusion]
+1. Bachelors, Introductory Pathological Science, Lecture 32: [Rhesus Blood Group]
+1. Bachelors, Introductory Pathological Science, Lecture 30: [Clotting]
+1. Bachelors, Introductory Pathological Science, Lecture 34: [Introduction to Blood Transfusion Services]
+1. Bachelors, Introductory Pathological Science, Lecture 35: [White Blood Cells and WBC Disorders]
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -184,6 +198,14 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 5: [Medical Microbiology 2 of 4: Steak Dilution](https://youtu.be/SokPuXcDubA)
 1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests](https://youtu.be/_aiub6xeK38)
 1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification](https://youtu.be/Sc_iin4de98)
+1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination]
+1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing] 
+1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - H&E, PAS]
+1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase]
+1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue]
+1. Bachelors, Introductory Pathological Science, Laboratory 13: [Making & Staining of Blood Films]
+1. Bachelors, Introductory Pathological Science, Laboratory 14: [ABO and Rh Grouping & Antibody Identification]
+
 
 ## Miscellaneous Videos
 1. [My PhD convocation](https://www.youtube.com/watch?v=q23en7Ia9Pg)
