@@ -74,8 +74,8 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Tutorial 2: [Research Strategies & Contingency Table](https://youtu.be/Ax5vrH6GiP8)
 1. Diploma, Biological Data Analysis, Laboratory 2: [Research Strategies & Contingency Table](https://youtu.be/o2H0cSF5Ijg)
 1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/MR7_AXZugsQ)
-1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio], 2nd Edition
-1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio], 3rd Edition
+1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/LGsKthAghf0), 2nd Edition
+1. Diploma, Biological Data Analysis, Lecture 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/DN3a811TP-I), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/emhGfhyJpAs)
 1. Diploma, Biological Data Analysis, Laboratory 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/9PbcfnS1PYE)
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/YsLxMqfCt9I)
