@@ -51,7 +51,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 4: [Differentially Expressed Genes](https://youtu.be/kLW4UOUw1XA)
 1. Bachelor, Genomics, Lecture 5: [Classifiers and Machine Learning](https://youtu.be/crwl-282Bzs)
 1. Bachelor, Genomics, Lecture 6: [microRNAs](https://youtu.be/YTM1fmV-Xpc) 
-1. Bachelor, Genomics, Lecture 7: [Epigenetics]
+1. Bachelor, Genomics, Lecture 7: [Epigenetics](https://youtu.be/KeTRdZ4-xjI)
 1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications]
 1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities]
 1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence]
@@ -167,8 +167,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 23: [Tissue Preparation - Fixation and Processing](https://youtu.be/pOxPz8chO1w)
 1. Bachelors, Introductory Pathological Science, Lecture 24: [Staining](https://youtu.be/p5yfGSCF77s)
 1. Bachelors, Introductory Pathological Science, Lecture 25: [Epithelial Tissue](https://youtu.be/qwwp3d_wj60)
-1. Bachelors, Introductory Pathological Science, Lecture 26: [Connective Tissue]
-1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue]
+1. Bachelors, Introductory Pathological Science, Lecture 26: [Connective Tissue](https://youtu.be/npw2KCHDLm8)
+1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue](https://youtu.be/QkaAx45pTJg)
 1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue]
 1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence]
 1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology]
