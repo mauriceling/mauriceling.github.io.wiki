@@ -81,7 +81,9 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/emhGfhyJpAs)
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/LGsKthAghf0), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/DN3a811TP-I), 3rd Edition
-1. Diploma, Biological Data Analysis, Laboratory 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/9PbcfnS1PYE)
+1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/9PbcfnS1PYE)
+1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/Yrj9PEB7n6w), 2nd Edition
+1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/GLz2zocvsgA), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/YsLxMqfCt9I)
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution], 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution], 3rd Edition
