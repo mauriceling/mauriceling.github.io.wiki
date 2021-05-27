@@ -85,8 +85,8 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/Yrj9PEB7n6w), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/GLz2zocvsgA), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/YsLxMqfCt9I)
-1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution], 2nd Edition
-1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution], 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/c3xwT0WWauQ), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/V-RNBfv8llY), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/HpoSZGCJg9I)
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/rPiHCKUIJBs)
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing], 2nd Edition
