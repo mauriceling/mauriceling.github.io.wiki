@@ -171,7 +171,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 25: [Epithelial Tissue](https://youtu.be/qwwp3d_wj60)
 1. Bachelors, Introductory Pathological Science, Lecture 26: [Connective Tissue](https://youtu.be/npw2KCHDLm8)
 1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue](https://youtu.be/QkaAx45pTJg)
-1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue]
+1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue](https://youtu.be/TRypMXBJp1c)
 1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence]
 1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology]
 1. Bachelors, Introductory Pathological Science, Lecture 31: [Introduction to Blood Transfusion]
