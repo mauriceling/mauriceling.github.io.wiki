@@ -88,8 +88,8 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/c3xwT0WWauQ), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/V-RNBfv8llY), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/HpoSZGCJg9I)
-1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing], 2nd Edition
-1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing], 3rd Edition
+1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/KaeyK7i8Ifs), 2nd Edition
+1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/MS6YiUXur-o), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/rPiHCKUIJBs)
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing], 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing], 3rd Edition
@@ -184,7 +184,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 26: [Connective Tissue](https://youtu.be/npw2KCHDLm8)
 1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue](https://youtu.be/QkaAx45pTJg)
 1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue](https://youtu.be/TRypMXBJp1c)
-1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence](https://www.youtube.com/watch?v=tPD1dS77We4)
+1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence](https://youtu.be/tPD1dS77We4)
 1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology]
 1. Bachelors, Introductory Pathological Science, Lecture 31: [Introduction to Blood Transfusion]
 1. Bachelors, Introductory Pathological Science, Lecture 32: [Rhesus Blood Group]
@@ -212,7 +212,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 5: [Medical Microbiology 2 of 4: Steak Dilution](https://youtu.be/SokPuXcDubA)
 1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests](https://youtu.be/_aiub6xeK38)
 1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification](https://youtu.be/Sc_iin4de98)
-1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination]
+1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination](https://youtu.be/z_E6Z5ryC9I)
 1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing] 
 1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - H&E, PAS]
 1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase]
