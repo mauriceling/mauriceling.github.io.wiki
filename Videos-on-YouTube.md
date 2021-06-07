@@ -52,7 +52,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 5: [Classifiers and Machine Learning](https://youtu.be/crwl-282Bzs)
 1. Bachelor, Genomics, Lecture 6: [microRNAs](https://youtu.be/YTM1fmV-Xpc) 
 1. Bachelor, Genomics, Lecture 7: [Epigenetics](https://youtu.be/KeTRdZ4-xjI)
-1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications]
+1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications](https://youtu.be/K9YRvOOWJTs)
 1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities]
 1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence]
 
