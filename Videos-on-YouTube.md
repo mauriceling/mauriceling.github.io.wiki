@@ -185,7 +185,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 27: [Muscle Tissue](https://youtu.be/QkaAx45pTJg)
 1. Bachelors, Introductory Pathological Science, Lecture 28: [Nerve Tissue](https://youtu.be/TRypMXBJp1c)
 1. Bachelors, Introductory Pathological Science, Lecture 29: [Immunocytochemistry and Immunofluorescence](https://youtu.be/tPD1dS77We4)
-1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology]
+1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology](https://youtu.be/6aJGvJO0_no)
 1. Bachelors, Introductory Pathological Science, Lecture 31: [Introduction to Blood Transfusion]
 1. Bachelors, Introductory Pathological Science, Lecture 32: [Rhesus Blood Group]
 1. Bachelors, Introductory Pathological Science, Lecture 30: [Clotting]
