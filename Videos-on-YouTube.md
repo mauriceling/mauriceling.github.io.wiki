@@ -53,7 +53,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 6: [microRNAs](https://youtu.be/YTM1fmV-Xpc) 
 1. Bachelor, Genomics, Lecture 7: [Epigenetics](https://youtu.be/KeTRdZ4-xjI)
 1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications](https://youtu.be/K9YRvOOWJTs)
-1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities]
+1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities](https://youtu.be/VIAtb37PNXM)
 1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence]
 
 ## Video Series: Statistics
@@ -188,8 +188,8 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 30: [Introduction to Haematology](https://youtu.be/6aJGvJO0_no)
 1. Bachelors, Introductory Pathological Science, Lecture 31: [Introduction to Blood Transfusion](https://youtu.be/z9D-GQ782nI)
 1. Bachelors, Introductory Pathological Science, Lecture 32: [Rhesus Blood Group](https://youtu.be/FhT0ZiBKepc)
-1. Bachelors, Introductory Pathological Science, Lecture 30: [Clotting]
-1. Bachelors, Introductory Pathological Science, Lecture 34: [Introduction to Blood Transfusion Services]
+1. Bachelors, Introductory Pathological Science, Lecture 33: [Clotting](https://youtu.be/fMeBdqFO9mY)
+1. Bachelors, Introductory Pathological Science, Lecture 34: [Introduction to Blood Transfusion Services](https://youtu.be/Z-3_zqUmG98)
 1. Bachelors, Introductory Pathological Science, Lecture 35: [White Blood Cells and WBC Disorders]
 
 ## Video Series: Laboratory Briefings
@@ -213,7 +213,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 6: [Medical Microbiology 3 of 4: Basic Biochemical Tests](https://youtu.be/_aiub6xeK38)
 1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification](https://youtu.be/Sc_iin4de98)
 1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination](https://youtu.be/z_E6Z5ryC9I)
-1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing] 
+1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing](https://youtu.be/jpIhMHD8DQs)
 1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - H&E, PAS]
 1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase]
 1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue]
