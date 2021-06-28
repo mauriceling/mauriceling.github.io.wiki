@@ -54,7 +54,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 7: [Epigenetics](https://youtu.be/KeTRdZ4-xjI)
 1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications](https://youtu.be/K9YRvOOWJTs)
 1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities](https://youtu.be/VIAtb37PNXM)
-1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence]
+1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence](https://youtu.be/9eTwSHKomQg)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
@@ -190,7 +190,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 32: [Rhesus Blood Group](https://youtu.be/FhT0ZiBKepc)
 1. Bachelors, Introductory Pathological Science, Lecture 33: [Clotting](https://youtu.be/fMeBdqFO9mY)
 1. Bachelors, Introductory Pathological Science, Lecture 34: [Introduction to Blood Transfusion Services](https://youtu.be/Z-3_zqUmG98)
-1. Bachelors, Introductory Pathological Science, Lecture 35: [White Blood Cells and WBC Disorders]
+1. Bachelors, Introductory Pathological Science, Lecture 35: [White Blood Cells and WBC Disorders](https://youtu.be/5cm9RaVYvms)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
@@ -214,7 +214,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 7: [Medical Microbiology 4 of 4: Staphylococcus Identification](https://youtu.be/Sc_iin4de98)
 1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination](https://youtu.be/z_E6Z5ryC9I)
 1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing](https://youtu.be/jpIhMHD8DQs)
-1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - H&E, PAS]
+1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - Haematoxylin and Eosin](https://youtu.be/qSleBiCrN9I)
 1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase]
 1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue]
 1. Bachelors, Introductory Pathological Science, Laboratory 13: [Making & Staining of Blood Films]
