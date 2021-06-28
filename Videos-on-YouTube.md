@@ -91,8 +91,8 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/KaeyK7i8Ifs), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/MS6YiUXur-o), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/rPiHCKUIJBs)
-1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing], 2nd Edition
-1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing], 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/IDGxU2px22o), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/NC7qZgBGHp0), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 5: [Two Sample Hypothesis Testing](https://youtu.be/DMJeIrRaHt4)
 1. Diploma, Biological Data Analysis, Laboratory 5: [Two Sample Hypothesis Testing], 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 5: [Two Sample Hypothesis Testing], 3rd Edition
