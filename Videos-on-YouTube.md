@@ -54,7 +54,7 @@ Nevertheless, please subscribe...
 1. Bachelor, Genomics, Lecture 7: [Epigenetics](https://youtu.be/KeTRdZ4-xjI)
 1. Bachelor, Genomics, Lecture 8: [CRISPR-Cas Based Genome Editing and Applications](https://youtu.be/K9YRvOOWJTs)
 1. Bachelor, Genomics, Lecture 9: [Microbial / Fungal / Viral Communities](https://youtu.be/VIAtb37PNXM)
-1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence](https://youtu.be/9eTwSHKomQg)
+1. Bachelor, Genomics, Lecture 10: [Prediction of Protein Structure & Function from Sequence](https://youtu.be/f2QsBWApqGs)
 
 ## Video Series: Statistics
 1. Concept: [Statistics and Analysis (Part 1 of 2)](https://youtu.be/Qbn_t5IJqI4)
