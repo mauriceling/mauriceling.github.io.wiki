@@ -6,8 +6,6 @@
 
 [My R&D Projects](https://github.com/mauriceling/mauriceling_portfolio/wiki/Professional-Portfolio#research-portfolio)
 
-[[Videos on YouTube]]
-
 [[Refereed Publications and Technical Reports]]
 
 [[Abstracts and Other Un-Refereed Works]]
