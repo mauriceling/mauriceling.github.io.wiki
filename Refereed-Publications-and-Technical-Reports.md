@@ -2,8 +2,7 @@
 
 [99] Ang, DGY, Ling, MHT. 2021. [[Sudden and Steep Harsh Environment Results in Over-Compensation in Digital Organisms.]] EC Microbiology 17(7): 104-113.
 
-[98] Johny, A, Sumedha, PR, Ling, MHT. 2021. [[Simulation Suggests that One-Off Simple Supplementation from the Wild into Captive Population May
-Not Increase Captive Genetic Diversity.]] EC Veterinary Science 6(7): 107-111.
+[98] Johny, A, Sumedha, PR, Ling, MHT. 2021. [[Simulation Suggests that One-Off Simple Supplementation from the Wild into Captive Population May Not Increase Captive Genetic Diversity.]] EC Veterinary Science 6(7): 107-111.
 
 [97] Lim, GZK, Azmi, HH, Dolmatova, M, Ling, MHT. 2021. [[Significant Differences in Nucleotide and Peptide Features Between Chromosomes Suggesting Sequence Non-Randomness Across Chromosomes.]] Acta Scientific Microbiology 4(4): 23-28.
 
