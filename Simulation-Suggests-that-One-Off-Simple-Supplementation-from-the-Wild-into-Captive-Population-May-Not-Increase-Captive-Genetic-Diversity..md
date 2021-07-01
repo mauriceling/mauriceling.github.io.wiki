@@ -1,0 +1,7 @@
+Citation: Johny, A, Sumedha, PR, Ling, MHT. 2021. Simulation Suggests that One-Off Simple Supplementation from the Wild into Captive Population May Not Increase Captive Genetic Diversity. EC Veterinary Science 6(7): 107-111.
+
+Link to [[PDF](https://www.ecronicon.com/ecve/pdf/ECVE-06-00416.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/refereed_works/%5B98%5D%20Simple%20Supplementation%20from%20Wild.pdf)], and [[Data set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Simple_Supplementation_from_Wild.zip)].
+
+> Loss of genetic diversity in captive population due to inbreeding is a concern to commercial farming. Supplementation from the wild, which is deemed to be more genetically diverse, into captivity has been proposed as a method to increase genetic diversity in inbred captive populations. Here, we examine the possibility of a one-off supplementation by maintaining the increased captive population size for the period of one generation after supplementation using computer simulations on 50 markers of 10 equally proportioned alleles each. Our results suggest that one-off supplementation is not likely to increase the genetic diversity of captive population and we also observed that the genetic diversity of captive population may reduce proportional to supplementation ratio.
