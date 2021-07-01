@@ -8,6 +8,8 @@
 
 [48] [Simple_Supplementation_from_Wild.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Simple_Supplementation_from_Wild.zip)
 
+> Data set for Johny, A, Sumedha, PR, Ling, MHT. 2021. [[Simulation Suggests that One-Off Simple Supplementation from the Wild into Captive Population May Not Increase Captive Genetic Diversity.]] EC Veterinary Science 6(7): 107-111.
+
 [47] [Chromosomes_Features_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/Chromosomes_Features_Supplementary_Materials.pdf), [ChromosomesFeatures.zip.001](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.001), [ChromosomesFeatures.zip.002](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.002), and [ChromosomesFeatures.zip.003](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChromosomesFeatures.zip.003)
 
 > Data set for Lim, GZK, Azmi, HH, Dolmatova, M, Ling, MHT. 2021. [[Significant Differences in Nucleotide and Peptide Features Between Chromosomes Suggesting Sequence Non-Randomness Across Chromosomes.]] Acta Scientific Microbiology 4(4): 23-28.
