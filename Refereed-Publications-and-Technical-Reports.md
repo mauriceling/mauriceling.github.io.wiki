@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[99] Ang, DGY, Ling, MHT. 2021. [[Sudden and Steep Harsh Environment Results in Over-Compensation in Digital Organisms.]] EC Microbiology 17(7): 104-113.
+
 [97] Lim, GZK, Azmi, HH, Dolmatova, M, Ling, MHT. 2021. [[Significant Differences in Nucleotide and Peptide Features Between Chromosomes Suggesting Sequence Non-Randomness Across Chromosomes.]] Acta Scientific Microbiology 4(4): 23-28.
 
 [96] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. [[Coffee as a Potential Nutraceutical.]] EC Nutrition 16(3): 57-65.
