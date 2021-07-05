@@ -132,6 +132,7 @@ Nevertheless, please subscribe...
 1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
+1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
@@ -215,7 +216,7 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 8: [Haemagglutination](https://youtu.be/z_E6Z5ryC9I)
 1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing](https://youtu.be/jpIhMHD8DQs)
 1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - Haematoxylin and Eosin](https://youtu.be/qSleBiCrN9I)
-1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase]
+1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase](https://youtu.be/498DX16df9M)
 1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue]
 1. Bachelors, Introductory Pathological Science, Laboratory 13: [Making & Staining of Blood Films]
 1. Bachelors, Introductory Pathological Science, Laboratory 14: [ABO and Rh Grouping & Antibody Identification]
