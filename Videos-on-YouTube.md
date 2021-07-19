@@ -217,9 +217,9 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Laboratory 9: [Histological Drawing](https://youtu.be/jpIhMHD8DQs)
 1. Bachelors, Introductory Pathological Science, Laboratory 10: [Staining - Haematoxylin and Eosin](https://youtu.be/qSleBiCrN9I)
 1. Bachelors, Introductory Pathological Science, Laboratory 11: [Staining - PAS, Amylase](https://youtu.be/498DX16df9M)
-1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue]
-1. Bachelors, Introductory Pathological Science, Laboratory 13: [Making & Staining of Blood Films]
-1. Bachelors, Introductory Pathological Science, Laboratory 14: [ABO and Rh Grouping & Antibody Identification]
+1. Bachelors, Introductory Pathological Science, Laboratory 12: [Staining - Martius Scarlet Blue](https://youtu.be/beToyIrheRs)
+1. Bachelors, Introductory Pathological Science, Laboratory 13: [Making & Staining of Blood Films](https://youtu.be/621lw3U68xI)
+1. Bachelors, Introductory Pathological Science, Laboratory 14: [ABO and Rh Grouping & Antibody Identification](https://youtu.be/jW4HcPqkMf4)
 
 
 ## Miscellaneous Videos
