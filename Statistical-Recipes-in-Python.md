@@ -40,9 +40,9 @@ Examine the trend of 2 sets of values.
 1. [[t-test - paired (dependent samples)]]
 
 ## Nonparametric Tests
-1. [[Brunner-Munzel test]]
+1. [[Brunner-Munzel test]]: non-parametric version of 2-samples (independent samples) t-test without assuming equal variances
 1. [[Chi-Square test]]
 1. [[Kruskal-Wallis H-test]]: non-parametric version of [[ANOVA - One-way]]
-1. [[Mann-Whitney U test]]: non-parametric version of 2-samples (independent samples) t-test
-1. [[Wilcoxon rank-sum test]]: non-parametric version of 2-samples (independent samples) t-test
+1. [[Mann-Whitney U test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
+1. [[Wilcoxon rank-sum test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
 1. [[Wilcoxon signed-rank test]]: non-parametric version of [[t-test - paired (dependent samples)]]
