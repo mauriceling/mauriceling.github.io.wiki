@@ -7,6 +7,7 @@
 1. [[Moment]]
 1. [[Kurtosis]]
 1. [[Sample standard deviation]]
+1. [[Sample standard error]]
 1. [[Sample variance]]
 1. [[Skew]]
 
