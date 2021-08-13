@@ -1,4 +1,4 @@
-**Purpose:** To test whether the means of populations which 2 or more samples were drawn from are equal.
+**Purpose:** To test whether the means of populations where 2 or more samples were drawn from are equal.
 
 **Null hypothesis:** All population means are equal.
 
