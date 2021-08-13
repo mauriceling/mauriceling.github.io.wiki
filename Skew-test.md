@@ -8,3 +8,6 @@ Z-score = 1.024
 >>> print("p-value = %.3f" % result[1])
 p-value = 0.306
 ```
+
+**Reference**
+1. D’Agostino RB, A. J. Belanger AJ, D’Agostino Jr. RB. 1990. A suggestion for using powerful and informative tests of normality. American Statistician 44, 316-321.
