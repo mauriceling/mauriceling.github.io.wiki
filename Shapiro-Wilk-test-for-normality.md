@@ -2,7 +2,7 @@
 
 **Null hypothesis:** Sample is drawn from a normally distributed population.
 
-**Alternate hypothesis:** Sample is not drawn from a normally distributed populationn.
+**Alternate hypothesis:** Sample is not drawn from a normally distributed population.
 
 **Code:**
 ```
