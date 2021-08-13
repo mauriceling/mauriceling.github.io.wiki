@@ -1,4 +1,12 @@
+**Purpose:** To test whether the means of more than 2 samples are equal.
 
+**Null hypothesis:** All sample means are equal.
+
+**Alternate hypothesis:** At least one sample mean is not equal to the rest.
+
+**Note:** One-way ANOVA assumes variances of all samples to be equal. If variances cannot be assumed to be equal, [[Alexander Govern test]] can be used.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
