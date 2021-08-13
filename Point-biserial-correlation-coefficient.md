@@ -9,3 +9,6 @@ Point biserial correlation coefficient = -0.320
 >>> print("p-value = %.3f" % result.pvalue)
 p-value = 0.599
 ```
+
+**Reference**
+1. Lev J. 1949. The Point Biserial Coefficient of Correlation. Annals of Mathematical Statistics 20(1), 125-126.
