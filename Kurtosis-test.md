@@ -1,6 +1,7 @@
 **Purpose:** To test whether the sample data has normal kurtosis.
 
 **Null hypothesis:** Sample is drawn from a population with kurtosis of normal distribution.
+
 **Alternate hypothesis:** Sample is not drawn from a population with kurtosis of normal distribution.
 
 **Code:**
