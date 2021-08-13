@@ -31,6 +31,9 @@ Examine the trend of 2 sets of values.
 ## Parametric Tests
 1. [[Alexander Govern test]]
 1. [[ANOVA - One-way]]
+1. [[t-test - 2-samples (independent samples) assuming equal variance]]
+1. [[t-test - 2-samples (independent samples) assuming unequal variance]]
+1. [[t-test - paired (dependent samples)]]
 
 ## Nonparametric Tests
 1. [[Brunner-Munzel test]]
