@@ -12,9 +12,15 @@ Examine whether two or more sets of values have the same variance (or standard d
 1. [[Fligner-Killeen test]]
 1. [[Levene's test]]
 
-## Correlations
+## Parametric and Nonparametric Correlations
 Examine the trend of 2 sets of values.
 1. [[Kendall's tau]]
 1. [[Pearson's correlation coefficient]]
 1. [[Point biserial correlation coefficient]]
 1. [[Spearman's rank correlation coefficient]]
+
+## Parametric Tests
+1. [[Alexander Govern test]]
+1. [[ANOVA - One-way]]
+
+## Nonparametric Tests
