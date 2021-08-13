@@ -1,4 +1,4 @@
-**Purpose:** To test whether the means of 2 samples are equal, without assuming that their variances are equal.
+**Purpose:** To test whether the means of populations where 2 samples were drawn from are equal, without assuming that their variances are equal.
 
 **Null hypothesis:** Mean of Population A = Mean of Population B
 
