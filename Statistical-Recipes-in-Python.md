@@ -1,11 +1,19 @@
 ## Descriptive Statistics
 
 ## Normality Tests
+Examine whether a set of values are normally distributed.
 1. [[Kurtosis test]]
 1. [[Shapiro-Wilk test for normality]]
 1. [[Skew test]]
 
+## Equal Variance Tests
+Examine whether two or more sets of values have the same variance (or standard deviation).
+1. [[Bartlett's test]]
+1. [[Fligner-Killeen test]]
+1. [[Levene's test]]
+
 ## Correlations
+Examine the trend of 2 sets of values.
 1. [[Kendall's tau]]
 1. [[Pearson's correlation coefficient]]
 1. [[Point biserial correlation coefficient]]
