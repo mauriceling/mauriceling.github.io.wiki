@@ -1,4 +1,4 @@
-**Purpose:** To test whether the means of 2 related samples are equal.
+**Purpose:** To test whether 2 samples were drawn from the same population.
 
 **Null hypothesis:** Mean of difference between Population A and Population B = 0
 
