@@ -4,7 +4,7 @@
 
 **Alternate hypothesis:** At least one sample variance is not equal to the rest.
 
-**Note:** Bartlett's test assumes that the samples are normally distributed. For non-normal samples, [[Levene's test]] is more robust.
+**Note:** Bartlett's test assumes that the samples are normally distributed. For non-normal samples, [[Fligner-Killeen test]] or [[Levene's test]] are more robust.
 
 **Code:**
 ```
