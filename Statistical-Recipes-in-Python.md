@@ -13,10 +13,10 @@
 
 ## Normality Tests
 Examine whether a set of values are normally distributed.
-1. [[Kurtosis test]]
-1. [[Jarque-Bera test]]: normality test for large sample size
-1. [[Shapiro-Wilk test for normality]]
-1. [[Skew test]]
+1. [[Kurtosis test]]: test whether kurtosis of data is normal
+1. [[Jarque-Bera test]]: normality test for large sample size (n > 2000)
+1. [[Shapiro-Wilk test for normality]]: normality test for small sample size
+1. [[Skew test]]: test whether the skew of data is normal
 
 ## Equal Variance Tests
 Examine whether two or more sets of values have the same variance (or standard deviation).
