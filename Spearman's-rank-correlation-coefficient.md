@@ -1,4 +1,12 @@
+**Purpose:** To measure the strength of linear relationship between 2 variables.
 
+**Null hypothesis:** Correlation coefficient = 0
+
+**Alternate hypothesis:** Correlation coefficient ≠ 0.
+
+**Note:** Spearman's correlation coefficient is defined as the [[Pearson's correlation coefficient]] between the rank variables; hence, a non-parametric measure.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X = [1, 2, 3, 4, 5]
