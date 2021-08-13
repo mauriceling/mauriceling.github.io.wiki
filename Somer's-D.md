@@ -1,4 +1,10 @@
+**Purpose:** To measure the strength of the correspondence between two rankings.
 
+**Null hypothesis:** Correlation coefficient = 0
+
+**Alternate hypothesis:** Correlation coefficient ≠ 0.
+
+**Code 1 (correlation between 2 sets of data):**
 ```
 >>> from scipy import stats
 >>> X = [1, 2, 3, 4, 5]
@@ -10,6 +16,7 @@ D = 0.700
 p-value = 0.007
 ```
 
+**Code 2 (correlation between the rows and columns of a table):**
 ```
 >>> from scipy import stats
 >>> table = [[3, 6, 10], 
