@@ -1,8 +1,8 @@
 **Purpose:** To test whether the means of 2 samples are equal, without assuming that their variances are equal.
 
-**Null hypothesis:** Mean of Sample A = Mean of Sample B
+**Null hypothesis:** Mean of Population A = Mean of Population B
 
-**Alternate hypothesis:** Mean of Sample A ≠ Mean of Sample B
+**Alternate hypothesis:** Mean of Population A ≠ Mean of Population B
 
 **Note:** This is also known as Welch’s t-test.
 
