@@ -28,7 +28,7 @@ Examine whether two or more sets of values have the same variance (or standard d
 Examine the trend of 2 sets of values.
 1. [[Kendall's tau]]: correlation measure for ordinal data
 1. [[Pearson's correlation coefficient]]: correlation measure for normally distributed data
-1. [[Point biserial correlation coefficient]]
+1. [[Point biserial correlation coefficient]]: correlation measure between a binary variable and a continuous variable
 1. [[Somer's D]]
 1. [[Spearman's rank correlation coefficient]]: correlation measure for ranked data
 
