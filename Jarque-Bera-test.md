@@ -4,7 +4,7 @@
 
 **Alternate hypothesis:** Sample is not drawn from a normally distributed population.
 
-Jarque-Bera test is more suited for large sample size of more than 2000 (n > 2000).
+**Note:** Jarque-Bera test is more suited for large sample size of more than 2000 (n > 2000).
 
 **Code:**
 ```
