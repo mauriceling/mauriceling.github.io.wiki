@@ -1,4 +1,12 @@
+**Purpose:** To test whether 2 samples are drawn from the same population by calculating rank-sum.
 
+**Null hypothesis:** Sample A and Sample B were drawn from the same population
+
+**Alternate hypothesis:** Sample A and Sample B were not drawn from the same population
+
+**Note:** Mann-Whitney U test is effectively the same as [[Mann-Whitney U test]]
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
