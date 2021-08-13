@@ -1,3 +1,7 @@
+**Purpose:** To test whether the sample data has normal kurtosis.
+
+**Null hypothesis:** Sample is drawn from a population with kurtosis of normal distribution.
+**Alternate hypothesis:** Sample is not drawn from a population with kurtosis of normal distribution.
 
 ```
 >>> from scipy import stats
@@ -9,5 +13,5 @@ Z-score = -1.706
 p-value = 0.088
 ```
 
-**Reference**
+**Reference:**
 1. Anscombe FJ, Glynn WJ. 1983. Distribution of the kurtosis statistic b2 for normal samples. Biometrika 70, 227-234.
