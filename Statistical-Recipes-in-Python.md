@@ -5,8 +5,8 @@
 1. [[Maximum]]
 1. [[Minimum]]
 1. [[Kurtosis]]
+1. [[Sample variance]]
 1. [[Skew]]
-1. [[Variance]]
 
 ## Normality Tests
 Examine whether a set of values are normally distributed.
