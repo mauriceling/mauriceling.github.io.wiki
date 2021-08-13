@@ -9,5 +9,5 @@ Statistic = 0.960
 p-value = 0.551
 ```
 
-Reference
+**Reference**
 1. Shapiro SS, Wilk MB. 1965. An analysis of variance test for normality (complete samples). Biometrika 52, 591-611.
