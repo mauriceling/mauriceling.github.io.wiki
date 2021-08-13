@@ -1,0 +1,13 @@
+
+```
+>>> from scipy import stats
+>>> X = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+>>> result = stats.jarque_bera(X)
+>>> print("Statistic = %.3f" % result[0])
+Statistic = 1.212
+>>> print("p-value = %.3f" % result[1])
+p-value = 0.546
+```
+
+**Reference:**
+1. Jarque CM, Bera, AK. 1980. Efficient tests for normality, homoscedasticity and serial independence of regression residuals. Econometric Letters 6(3), 255-259.
