@@ -1,4 +1,12 @@
 ## Descriptive Statistics
+1. [[Arithmetic mean]]
+1. [[Geometric mean]]
+1. [[Harmonic mean]]
+1. [[Maximum]]
+1. [[Minimum]]
+1. [[Kurtosis]
+1. [[Skew]]
+1. [[Variance]]
 
 ## Normality Tests
 Examine whether a set of values are normally distributed.
