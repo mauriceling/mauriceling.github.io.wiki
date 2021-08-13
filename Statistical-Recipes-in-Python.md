@@ -33,8 +33,8 @@ Examine the trend of 2 sets of values.
 1. [[Spearman's rank correlation coefficient]]: correlation measure for ranked data
 
 ## Parametric Tests
-1. [[Alexander Govern test]]
-1. [[ANOVA - One-way]]
+1. [[Alexander Govern test]]: test for equal means in 2 or more samples without assuming equal variances
+1. [[ANOVA - One-way]]: test for equal means in 2 or more samples assuming equal variances
 1. [[t-test - 2-samples (independent samples) assuming equal variance]]
 1. [[t-test - 2-samples (independent samples) assuming unequal variance]]
 1. [[t-test - paired (dependent samples)]]
