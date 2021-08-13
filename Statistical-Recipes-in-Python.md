@@ -4,7 +4,7 @@
 1. [[Harmonic mean]]
 1. [[Maximum]]
 1. [[Minimum]]
-1. [[Kurtosis]
+1. [[Kurtosis]]
 1. [[Skew]]
 1. [[Variance]]
 
