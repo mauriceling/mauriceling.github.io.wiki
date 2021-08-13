@@ -1,4 +1,4 @@
-**Purpose:** To measure the strength of linear relationship between 2 variables.
+**Purpose:** To measure the strength of relationship between 2 variables.
 
 **Null hypothesis:** Correlation coefficient = 0
 
