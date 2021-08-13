@@ -1,8 +1,8 @@
-**Purpose:** To test whether the means of more than 2 samples are equal.
+**Purpose:** To test whether the means of populations which 2 or more samples were drawn from are equal.
 
-**Null hypothesis:** All means are equal.
+**Null hypothesis:** All population means are equal.
 
-**Alternate hypothesis:** At least one mean is not equal to the rest.
+**Alternate hypothesis:** At least one population mean is not equal to the rest.
 
 **Note:** Alexander Govern test does not assumes variances of all samples to be equal. If variances can be assumed to be equal, [[ANOVA - One-way]] can be used.
 
