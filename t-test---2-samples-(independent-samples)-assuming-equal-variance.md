@@ -1,4 +1,10 @@
+**Purpose:** To test whether the means of 2 samples are equal, assuming that their variances are equal.
 
+**Null hypothesis:** Mean of Sample A = Mean of Sample B
+
+**Alternate hypothesis:** Mean of Sample A ≠ Mean of Sample B
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
