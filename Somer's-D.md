@@ -22,5 +22,5 @@ D = -0.277
 p-value = 0.022
 ```
 
-Reference:
+**Reference:**
 1. Somers RH. 1962. A New Asymmetric Measure of Association for Ordinal Variables. American Sociological Review 27(6), 799–811.
