@@ -42,7 +42,7 @@ Examine the trend of 2 sets of values.
 ## Nonparametric Tests
 1. [[Brunner-Munzel test]]
 1. [[Chi-Square test]]
-1. [[Kruskal-Wallis H-test]]
+1. [[Kruskal-Wallis H-test]]: non-parametric version of [[ANOVA - One-way]]
 1. [[Mann-Whitney U test]]
 1. [[Wilcoxon rank-sum test]]
-1. [[Wilcoxon signed-rank test]]
+1. [[Wilcoxon signed-rank test]]: non-parametric version of [[t-test - paired (dependent samples)]]
