@@ -4,7 +4,7 @@
 
 **Alternate hypothesis:** Sample A and Sample B were not drawn from the same population
 
-**Note:** Mann-Whitney U test is effectively the same as [[Mann-Whitney U test]]
+**Note:** Mann-Whitney U test is effectively the same as [[Mann-Whitney U test]], and is a non-parametric version of 2-samples (independent samples) t-test.
 
 **Code:**
 ```
