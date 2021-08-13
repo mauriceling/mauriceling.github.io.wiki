@@ -1,4 +1,12 @@
+**Purpose:** To test whether the variances of 2 or more samples are equal.
 
+**Null hypothesis:** Variances of all samples are equal.
+
+**Alternate hypothesis:** At least one sample variance is not equal to the rest.
+
+**Note:** Fligner-Killeen's test caters to non-normal samples.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
