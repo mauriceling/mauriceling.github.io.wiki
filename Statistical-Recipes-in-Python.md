@@ -32,6 +32,7 @@ Examine the trend of 2 sets of values.
 1. [[ANOVA - One-way]]
 
 ## Nonparametric Tests
+1. [[Brunner-Munzel test]]
 1. [[Kruskal-Wallis H-test]]
 1. [[Mann-Whitney U test]]
 1. [[Wilcoxon rank-sum test]]
