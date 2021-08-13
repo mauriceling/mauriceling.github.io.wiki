@@ -1,4 +1,10 @@
+**Purpose:** To measure the strength of linear relationship between a binary variable (X) and continuous variable (Y).
 
+**Null hypothesis:** Correlation coefficient = 0
+
+**Alternate hypothesis:** Correlation coefficient ≠ 0.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X = [1, 0, 1, 0, 1]
