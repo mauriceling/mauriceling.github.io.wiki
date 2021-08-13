@@ -9,3 +9,7 @@ Kendall's tau = 0.738
 >>> print("p-value = %.3f" % result.pvalue)
 p-value = 0.077
 ```
+
+**Reference**
+1. Kendall MG. 1938. A New Measure of Rank Correlation. Biometrika 30(1/2), 81-93.
+1. Kendall MG. 1945. The treatment of ties in ranking problems. Biometrika 33(3), 239-251.
