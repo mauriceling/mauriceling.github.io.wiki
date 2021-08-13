@@ -1,8 +1,8 @@
 **Purpose:** To test whether the means of 2 samples are equal, assuming that their variances are equal.
 
-**Null hypothesis:** Mean of Sample A = Mean of Sample B
+**Null hypothesis:** Mean of Population A = Mean of Population B
 
-**Alternate hypothesis:** Mean of Sample A ≠ Mean of Sample B
+**Alternate hypothesis:** Mean of Population A ≠ Mean of Population B
 
 **Code:**
 ```
