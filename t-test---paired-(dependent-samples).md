@@ -1,4 +1,10 @@
+**Purpose:** To test whether the means of 2 related samples are equal.
 
+**Null hypothesis:** Mean of difference between Sample A and Sample B = 0
+
+**Alternate hypothesis:** Mean of difference between Sample A and Sample B ≠ 0
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
