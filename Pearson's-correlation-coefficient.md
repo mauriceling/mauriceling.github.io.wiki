@@ -10,5 +10,5 @@ Pearson's correlation coefficient = 0.832
 p-value = 0.081
 ```
 
-Reference
+**Reference**
 1. Student. 1908. Probable error of a correlation coefficient. Biometrika 6(2-3), 302-310.
