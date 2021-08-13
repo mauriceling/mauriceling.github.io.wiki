@@ -1,4 +1,12 @@
+**Purpose:** To measure the strength of linear relationship between 2 variables.
 
+**Null hypothesis:** Correlation coefficient = 0
+
+**Alternate hypothesis:** Correlation coefficient ≠ 0.
+
+**Note:** Kendall's tau is a correlation measure for ordinal data; hence, a non-parametric measure. Values close to 1 indicate strong agreement, and values close to -1 indicate strong disagreement.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X = [1, 2, 3, 4, 5]
