@@ -9,3 +9,6 @@ Pearson's correlation coefficient = 0.832
 >>> print("p-value = %.3f" % result[1])
 p-value = 0.081
 ```
+
+Reference
+1. Student. 1908. Probable error of a correlation coefficient. Biometrika 6(2-3), 302-310.
