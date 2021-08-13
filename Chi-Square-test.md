@@ -1,4 +1,10 @@
+**Purpose:** To test whether 2 distributions are equal.
 
+**Null hypothesis:** Observed distribution = Expected distribution
+
+**Alternate hypothesis:** Observed distribution ≠ Expected distribution
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> observed = [16, 18, 16, 14, 12, 12]
