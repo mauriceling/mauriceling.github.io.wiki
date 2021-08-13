@@ -1,8 +1,8 @@
 **Purpose:** To test whether the means of 2 related samples are equal.
 
-**Null hypothesis:** Mean of difference between Sample A and Sample B = 0
+**Null hypothesis:** Mean of difference between Population A and Population B = 0
 
-**Alternate hypothesis:** Mean of difference between Sample A and Sample B ≠ 0
+**Alternate hypothesis:** Mean of difference between Population A and Population B ≠ 0
 
 **Code:**
 ```
