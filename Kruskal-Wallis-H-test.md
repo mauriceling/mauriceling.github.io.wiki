@@ -1,4 +1,10 @@
+**Purpose:** To test whether the medians of more than 2 samples are equal.
 
+**Null hypothesis:** All medians are equal.
+
+**Alternate hypothesis:** At least one median is not equal to the rest.
+
+**Code:**
 ```
 >>> from scipy import stats
 >>> X1 = [9.07, 8.97, 6.41, 3.03, 1.19, 2.67, 2.81, 9.2]
