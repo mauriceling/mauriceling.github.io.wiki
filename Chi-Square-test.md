@@ -16,5 +16,5 @@ statistic = 3.50
 p-value = 0.62
 ```
 
-Reference:
+**Reference:**
 1. Pearson K. 1900. On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling. Philosophical Magazine 5(50), 157-175.
