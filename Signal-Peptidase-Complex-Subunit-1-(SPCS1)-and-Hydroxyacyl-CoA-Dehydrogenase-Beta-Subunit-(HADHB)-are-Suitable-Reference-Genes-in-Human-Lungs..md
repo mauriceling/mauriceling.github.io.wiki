@@ -1,6 +1,6 @@
 **Citation:** Too, IHK, Ling, MHT. 2012. Signal Peptidase Complex Subunit 1 (SPCS1) and Hydroxyacyl-CoA Dehydrogenase Beta Subunit (HADHB) are Suitable Reference Genes in Human Lungs. ISRN Bioinformatics 2012, Article ID 790452.
 
-Link to [[Full Text](http://www.isrn.com/journals/bioinformatics/2012/790452/)] and [[PDF](http://downloads.isrn.com/journals/bioinformatics/2012/790452.pdf)].
+Link to [[Full Text](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407196/)] and [[PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407196/pdf/ISRN.BIOINFORMATICS2012-790452.pdf)].
 
 Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B24%5D%20SPCS1%20and%20HADHB%20are%20Suitable%20Reference%20Genes.pdf)] in my own archive.
 
