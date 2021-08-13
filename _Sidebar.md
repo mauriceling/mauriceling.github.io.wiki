@@ -14,6 +14,8 @@
 
 [[Data Set Downloads]]
 
+[[Statistical Recipes in Python]]
+
 [[Autobiographic Verses]] (Poems that I wrote) and [[My Sayings]]
 
 [Email](mailto:mauriceling@acm.org)
