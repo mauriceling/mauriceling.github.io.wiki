@@ -12,6 +12,7 @@
 ## Normality Tests
 Examine whether a set of values are normally distributed.
 1. [[Kurtosis test]]
+1. [[Jarque-Bera test]]
 1. [[Shapiro-Wilk test for normality]]
 1. [[Skew test]]
 
