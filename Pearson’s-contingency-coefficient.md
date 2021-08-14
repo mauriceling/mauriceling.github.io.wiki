@@ -8,6 +8,5 @@
              [20, 43, 150, 320]]
 >>> result = stats.contingency.association(table, method="pearson")
 >>> print("Pearson’s contingency coefficient = %.3f" % result)
->>> print("Pearson’s contingency coefficient = %.3f" % result)
 Pearson’s contingency coefficient = 0.311
 ```
