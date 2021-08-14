@@ -11,7 +11,7 @@
 >>> from scipy import stats
 >>> observed = [16, 18, 16, 14, 12, 12]
 >>> expected = [16, 16, 16, 16, 16, 8]
->>> result = stats.ks_2samp(observed, expected)
+>>> result = stats.chisquare(observed, expected)
 >>> print("statistic = %.2f" % result[0])
 statistic = 3.50
 >>> print("p-value = %.2f" % result[1])
