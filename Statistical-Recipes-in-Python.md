@@ -45,6 +45,7 @@ Examine the trend of 2 sets of values.
 1. [[Cramér-von Mises test]]: test whether 2 distributions are equal
 1. [[Cressie-Read power divergence test]]: test whether 2 distributions are equal
 1. [[Epps-Singleton test]]: test whether 2 distributions are equal
+1. [[Fisher's combined probability test]]: combine p-values from independent tests on the same hypothesis
 1. [[Freeman-Tukey test]]: test whether 2 distributions are equal
 1. [[G-test]]: : test whether 2 distributions are equal
 1. [[Kolmogorov-Smirnov test]]: test whether 2 distributions are equal
