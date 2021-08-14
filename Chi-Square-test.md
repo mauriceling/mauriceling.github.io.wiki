@@ -4,6 +4,8 @@
 
 **Alternate hypothesis:** Observed distribution ≠ Expected distribution
 
+**Note:** This test is also known as Pearson's Chi-Square test.
+
 **Code:**
 ```
 >>> from scipy import stats
