@@ -33,6 +33,7 @@ Examine the trend of 2 sets of values.
 1. [[Spearman's rank correlation coefficient]]: correlation measure for ranked data
 
 ## Parametric Tests
+Statistical tests assuming normality in data set(s).
 1. [[Alexander Govern test]]: test for equal means in 2 or more samples without assuming equal variances
 1. [[ANOVA - One-way]]: test for equal means in 2 or more samples assuming equal variances
 1. [[t-test - 2-samples (independent samples) assuming equal variance]]
@@ -40,6 +41,7 @@ Examine the trend of 2 sets of values.
 1. [[t-test - paired (dependent samples)]]
 
 ## Nonparametric Tests
+Statistical tests without assuming normality in data set(s), also known as distribution-free tests.
 1. [[Brunner-Munzel test]]: non-parametric version of 2-samples (independent samples) t-test without assuming equal variances
 1. [[Chi-Square test]]: test whether 2 distributions are equal
 1. [[Cramér-von Mises test]]: test whether 2 distributions are equal
