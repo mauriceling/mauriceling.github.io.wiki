@@ -60,15 +60,15 @@ Statistical tests without assuming normality in data set(s), also known as distr
 
 ## Contingency Tables
 Methods to analyze 2x2 and MxN contingency tables.
-1. [[Barnard exact test]]: test whether variable for columns is independent to the variable for rows
-1. [[Boschloo’s exact test]]: test whether variable for columns is independent to the variable for rows
+1. [[Barnard exact test]]: test whether variable for columns is independent to the variable for rows on 2x2 contingency table
+1. [[Boschloo’s exact test]]: test whether variable for columns is independent to the variable for rows on 2x2 contingency table
 1. [[Chi-square test of independence]]: test whether variable for columns is independent to the variable for rows
 1. [[Cramer’s V]]: measure the degree of association between two nominal variables
-1. [[Fisher exact test]]: test whether variable for columns is independent to the variable for rows
+1. [[Fisher exact test]]: test whether variable for columns is independent to the variable for rows on 2x2 contingency table
 1. [[G-test of independence]]: test whether variable for columns is independent to the variable for rows
 1. [[Pearson’s contingency coefficient]]: measure the degree of association between two nominal variables
-1. [[Relative risk]]: test whether exposure increases the risk of an outcome
-1. [[Odds ratio]]: test whether exposure increases the odds of an outcome
+1. [[Relative risk]]: test whether exposure increases the risk of an outcome using 2x2 contingency table
+1. [[Odds ratio]]: test whether exposure increases the odds of an outcome using 2x2 contingency table
 1. [[Tschuprow’s T]]: measure the degree of association between two nominal variables
 
 ## Combining Multiple Tests
