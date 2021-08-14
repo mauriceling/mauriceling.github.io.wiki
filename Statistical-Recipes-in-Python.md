@@ -1,4 +1,5 @@
 ## Descriptive Statistics
+Methods to summarize a given set of data.
 1. [[Arithmetic mean]]
 1. [[Geometric mean]]
 1. [[Harmonic mean]]
@@ -12,20 +13,20 @@
 1. [[Skew]]
 
 ## Normality Tests
-Examine whether a set of values are normally distributed.
+Methods to examine whether a set of values are normally distributed.
 1. [[Kurtosis test]]: test whether kurtosis of data is normal
 1. [[Jarque-Bera test]]: normality test for large sample size (n > 2000)
 1. [[Shapiro-Wilk test for normality]]: normality test for small sample size
 1. [[Skew test]]: test whether the skew of data is normal
 
 ## Equal Variance Tests
-Examine whether two or more sets of values have the same variance (or standard deviation).
+Methods to examine whether two or more sets of values have the same variance (or standard deviation).
 1. [[Bartlett's test]]
 1. [[Fligner-Killeen test]]
 1. [[Levene's test]]
 
 ## Parametric and Nonparametric Correlations
-Examine the trend of 2 sets of values.
+Methods to examine the trend of 2 sets of values.
 1. [[Kendall's tau]]: correlation measure for ordinal data
 1. [[Pearson's correlation coefficient]]: correlation measure for normally distributed data
 1. [[Point biserial correlation coefficient]]: correlation measure between a binary variable and a continuous variable
@@ -57,7 +58,7 @@ Statistical tests without assuming normality in data set(s), also known as distr
 1. [[Wilcoxon rank-sum test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
 1. [[Wilcoxon signed-rank test]]: non-parametric version of [[t-test - paired (dependent samples)]]
 
-## Methods to Combine p-values
+## Combining Multiple Tests
 Methods to combine p-values from independent tests on the same hypothesis.
 1. [[Fisher's combined probability test]]
 1. [[Mudholkar-George method]]
