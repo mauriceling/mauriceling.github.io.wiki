@@ -5,8 +5,8 @@
 >>> from scipy import stats
 >>> exposed_positive = 27
 >>> exposed_total = 122
-unexposed_positive = 44
-control_total = 487
+>>> unexposed_positive = 44
+>>> control_total = 487
 >>> result = stats.contingency.relative_risk(exposed_positive, exposed_total,
                                              unexposed_positive, unexposed_total)
 >>> print("relative risk = %.3f" % result.relative_risk)
