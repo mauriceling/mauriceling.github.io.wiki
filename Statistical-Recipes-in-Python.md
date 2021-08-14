@@ -45,7 +45,6 @@ Examine the trend of 2 sets of values.
 1. [[Cramér-von Mises test]]: test whether 2 distributions are equal
 1. [[Cressie-Read power divergence test]]: test whether 2 distributions are equal
 1. [[Epps-Singleton test]]: test whether 2 distributions are equal
-1. [[Fisher's combined probability test]]: combine p-values from independent tests on the same hypothesis
 1. [[Freeman-Tukey test]]: test whether 2 distributions are equal
 1. [[G-test]]: test whether 2 distributions are equal
 1. [[Kolmogorov-Smirnov test]]: test whether 2 distributions are equal
@@ -55,3 +54,11 @@ Examine the trend of 2 sets of values.
 1. [[Page's L test]]: measure of trend in observations between treatments
 1. [[Wilcoxon rank-sum test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
 1. [[Wilcoxon signed-rank test]]: non-parametric version of [[t-test - paired (dependent samples)]]
+
+## Methods to Combine p-values
+Methods to combine p-values from independent tests on the same hypothesis.
+1. [[Fisher's combined probability test]]
+1. [[Mudholkar-George method]]
+1. [[Pearson's method]]
+1. [[Stouffer's Z-score method]]
+1. [[Tippett’s method]]
