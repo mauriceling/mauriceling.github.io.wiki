@@ -45,10 +45,12 @@ Examine the trend of 2 sets of values.
 1. [[Cramér-von Mises test]]: test whether 2 distributions are equal
 1. [[Cressie-Read power divergence test]]: test whether 2 distributions are equal
 1. [[Epps-Singleton test]]: test whether 2 distributions are equal
+1. [[Freeman-Tukey test]]: test whether 2 distributions are equal
 1. [[G-test]]: : test whether 2 distributions are equal
 1. [[Kolmogorov-Smirnov test]]: test whether 2 distributions are equal
 1. [[Kruskal-Wallis H-test]]: non-parametric version of [[ANOVA - One-way]]
 1. [[Mann-Whitney U test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
+1. [[Neyman's test of goodness of fit]]: test whether 2 distributions are equal
 1. [[Page's L test]]: measure of trend in observations between treatments
 1. [[Wilcoxon rank-sum test]]: non-parametric version of 2-samples (independent samples) t-test assuming equal variances
 1. [[Wilcoxon signed-rank test]]: non-parametric version of [[t-test - paired (dependent samples)]]
