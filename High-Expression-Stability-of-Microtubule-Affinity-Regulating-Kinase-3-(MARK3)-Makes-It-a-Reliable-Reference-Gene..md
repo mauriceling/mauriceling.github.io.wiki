@@ -1,6 +1,6 @@
 **Citation:** Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. High Expression Stability of Microtubule Affinity Regulating Kinase 3 (MARK3) Makes It a Reliable Reference Gene. IUBMB Life 62(3):200-203.
 
-Link to [[Abstract](http://www3.interscience.wiley.com/journal/123244591/abstract)] and [[PDF](http://onlinelibrary.wiley.com/doi/10.1002/iub.295/epdf)].
+Link to [[Abstract](https://pubmed.ncbi.nlm.nih.gov/20087965/)] and [[PDF](http://onlinelibrary.wiley.com/doi/10.1002/iub.295/epdf)].
 
 Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B11%5D%20High%20Expression%20Stability%20of%20Microtubule%20Affinity%20Regulating%20Kinase%203%20(MARK3)%20Makes%20It%20a%20Reliable%20Reference%20Gene.pdf)] in my own archive.
 
