@@ -42,4 +42,5 @@ Here are my students' / trainees' feedback in chronological order:
 1. August 10, 2021 | Northumbria University (UK) via MDIS | Introductory Pathological Sciences: [210810_MDIS_IntroductoryPathologicalSciences.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/210810_MDIS_IntroductoryPathologicalSciences.pdf)
 1. August 19, 2021 | Temasek Polytechnic | Biological Data Analysis: [210819_TP_BiologicalDataAnalysis.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/210819_TP_BiologicalDataAnalysis.pdf)
 1. October 07, 2021 | Teesside University (UK) via MDIS | Informatics and Technology in Healthcare Management: [211007_MDIS_InfoTechHealthcareManagement.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/211007_MDIS_InfoTechHealthcareManagement.pdf)
+1. November 08, 2021 | MDIS | Chemistry: [211108_MDIS_Chemistry.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/student_trainee_feedback/211108_MDIS_Chemistry.pdf)
 
