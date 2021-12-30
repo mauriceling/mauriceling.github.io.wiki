@@ -31,6 +31,6 @@ And the following retired courses/modules (including courses/modules that I no l
 1. _[Retired in 2019]_ **Research Skills in Applied Sciences** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 2 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 1. _[Retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
 
-Total cumulative contact hours, including project supervision and meetings, is **2800 hours**. 
+Total cumulative contact hours, including project supervision and meetings, is **3289 hours**. 
 
 You may book an appointment to view my records but non-refundable (including acts of God or any beings that you may or may believe in) administrative charges apply and payable within 2 hours upon confirmation.
