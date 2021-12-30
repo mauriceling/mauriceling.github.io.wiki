@@ -13,8 +13,10 @@ And the following retired courses/modules (including courses/modules that I no l
 1. _[Retired in 2020]_ **Applied Bioinformatics** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 1. _[Retired in 2019]_ **Basic Python Programming for Analytics**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 1. _[Retired in 2017]_ **Basic Sequence Analysis using Web-Based Tools**, 1-day staff development workshop for Temasek Polytechnic in 2017
+1. _[Retired in 2021]_ **Biochemistry** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2021
 1. _[Retired in 2020]_ **Bioinformatics** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2017
 1. _[Retired in 2019]_ **Business Analytics with Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
+1. _[Retired in 2021]_ **Chemistry** for [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) International Foundation Diploma in Biomedical Sciences since 2011
 1. _[Retired in 2019]_ **Data Analytics with Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
 1. _[Retired in 2019]_ **iGEM (International Genetically Engineered Machine)** team mentoring for National University of Singapore since 2017
 1. _[Retired in 2019]_ **Introduction to Coding using Python**, 1-day workshop for corporate clients via [NTUC Learning Hub](https://www.ntuclearninghub.com/) since 2018
