@@ -1,0 +1,1 @@
+Citation: Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63.
