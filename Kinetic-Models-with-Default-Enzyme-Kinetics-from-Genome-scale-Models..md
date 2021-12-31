@@ -1,4 +1,4 @@
-**Citation:** Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63.
+**Citation:** Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63.
 
 Link to [[Abstract](https://actascientific.com/ASCS/ASCS-04-0217.php)] and [[PDF](https://actascientific.com/ASCS/pdf/ASCS-04-0217.pdf)].
 
