@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[102] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. [[Kinetic Models with Default Enzyme Kinetics from Genome-scale Models.]] Acta Scientific Computer Sciences 4(1): 59-63.
+[102] Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. [[Kinetic Models with Default Enzyme Kinetics from Genome-scale Models.]] Acta Scientific Computer Sciences 4(1): 59-63.
 
 [101] Ling, MHT. 2021. [[ZeroOne: Building and Enhancing Executing Simulation by Incremental Patches.]] Acta Scientific Computer Sciences 3(10): 50-52.
 
