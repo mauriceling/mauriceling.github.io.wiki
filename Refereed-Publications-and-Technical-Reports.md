@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[102] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. [[Kinetic Models with Default Enzyme Kinetics from Genome-scale Models.]] Acta Scientific Computer Sciences 4(1): 59-63.
+
 [101] Ling, MHT. 2021. [[ZeroOne: Building and Enhancing Executing Simulation by Incremental Patches.]] Acta Scientific Computer Sciences 3(10): 50-52.
 
 [100] Sim, KS, Ling, MHT. 2021. [[Installation and Documentation Evaluation of Recent (01 January 2020 to 15 February 2021) Chatbot Engines from Python Package Index (PyPI).]] Acta Scientific Computer Sciences 3(8): 38-43.
