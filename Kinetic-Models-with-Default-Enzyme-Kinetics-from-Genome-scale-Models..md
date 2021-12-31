@@ -1,1 +1,7 @@
-Citation: Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63.
+**Citation:** Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63.
+
+Link to [[Abstract](https://actascientific.com/ASCS/ASCS-04-0217.php)] and [[PDF](https://actascientific.com/ASCS/pdf/ASCS-04-0217.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B102%5D%20GSM%20to%20KM%20Converter.pdf)], and [[Data set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GSM_to_KM.zip)] links to my archive.
+
+> Many genome-scale models of metabolism [GSMs] have been constructed to study the effects of changing native gene expression on its metabolism. Kinetic models of metabolism [KMs] can be a useful tool to study the effects of transgenes and regulations on the time-course metabolic profile of the host. However, the availability of KMs is substantially lesser with smaller scope than GSMs. A possibility is to generate KMs from GSMs but such tool is not available. Here, we present a converter to convert substrate-product pairs in GSM rate laws to enzyme kinetic equations in KM using default enzyme kinetics. Our testing results suggests that simulatable KMs can be successfully generated from GSMs to generate time-course metabolic profiles.
