@@ -63,7 +63,7 @@ Nevertheless, please subscribe...
 1. Concept: [Statistics and Analysis (Part 2 of 2)](https://youtu.be/YCPLpAnOpao)
 1. Excel: [How to get Data Analysis and Solver tabs in Excel](https://youtu.be/Uh_wUPTQVmQ)
 1. Excel: [Descriptive Statistics with Excel](https://youtu.be/xxu9a5_yR2A)
-1. Excel: [1-sample Z-test / t-test with Excel]
+1. Excel: [1-sample Z-test / t-test with Excel](https://youtu.be/nd3VgZM1BGk)
 1. Excel: [3 Types of t-tests (paired, and 2-samples with equal or unequal variances) with Excel](https://youtu.be/fw2aqO8pDqo)
 1. Excel: [One-way ANOVA with Excel](https://youtu.be/Hi_Y3Lpjp_U)
 1. Excel: [Summarize data using Pivot Tables in Excel](https://youtu.be/PySZT0HEOWs)
