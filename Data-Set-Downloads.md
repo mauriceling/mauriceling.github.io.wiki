@@ -1,4 +1,8 @@
-[52] [GCN_vs_PPI.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GCN_vs_PPI.zip)
+[53] [GCN_vs_PPI.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GCN_vs_PPI.zip)
+
+[52] [ComparativeReviewECO_GSMs.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ComparativeReviewECO_GSMs.zip)
+
+> Data set for Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. [[Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models.]] Acta Scientific Microbiology 5(2): 56-68.
 
 [51] [GSM_to_KM.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GSM_to_KM.zip)
 
