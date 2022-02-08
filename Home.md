@@ -14,3 +14,4 @@
 * [ORCID](https://orcid.org/0000-0001-7868-1238)
 * [Academic Tree: Computational Biology Tree](https://academictree.org/compbio/tree.php?pid=37786#): [[My Academic Genealogy]]
 * [DataCamp](https://www.datacamp.com/profile/mauriceling)
+* [Loop: The Open Science Research Network by Frontiers](https://loop.frontiersin.org/people/619688/overview)
