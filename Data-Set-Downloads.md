@@ -2,6 +2,8 @@
 
 [53] [GCN_vs_PPI.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GCN_vs_PPI.zip)
 
+> Data set for Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. [[Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli.]] EC Microbiology 18(3): 102-109.
+
 [52] [ComparativeReviewECO_GSMs.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ComparativeReviewECO_GSMs.zip)
 
 > Data set for Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. [[Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models.]] Acta Scientific Microbiology 5(2): 56-68.
