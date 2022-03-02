@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[104] Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. [[Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli.]] EC Microbiology 18(3): 102-109.
+
 [103] Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. [[Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models.]] Acta Scientific Microbiology 5(2): 56-68.
 
 [102] Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. [[Kinetic Models with Default Enzyme Kinetics from Genome-scale Models.]] Acta Scientific Computer Sciences 4(1): 59-63.
