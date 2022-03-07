@@ -1,6 +1,6 @@
 1. Setting up Git
     1. You will need to have a GitHub account, which can register for an account [here](https://github.com). You can learn more about Git and Git processes [here](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics).
-    1. You will need to download and install a Git client - there are many choices in this area. I recommend [SmartGit](https://www.syntevo.com/smartgit/download/) as a graphical-based Git client.
+    1. You will need to download and install a Git client - there are many choices in this area. I recommend [SmartGit](https://www.syntevo.com/smartgit/download/) as a graphical-based Git client if you are a power-user, or [GitHub Desktop](https://desktop.github.com/) if you are starting out.
 
 1. Setting up Python programming platform
     1. Next, you will need to install Python programming platform on your computer / laptop. I will recommend Anaconda for Python 3.x installation, which you can get it from [here](https://www.anaconda.com/distribution/). If you are using **Windows**, please remember to [set the path](https://www.tutorialspoint.com/python/python_environment.htm).
