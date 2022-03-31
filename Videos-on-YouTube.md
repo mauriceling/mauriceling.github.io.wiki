@@ -21,6 +21,7 @@ Nevertheless, please subscribe...
 1. [How to run a DOSE simulation](https://youtu.be/gTvLNRS6cQo)
 1. [ZeroOne 1 - Starting "Matrix" Simulator Project](https://youtu.be/4tf9dWxqXiQ)
 1. [ZeroOne 2 - Running the "Matrix"](https://youtu.be/MyRfPj_rlxw)
+1. [Generating Simulatable Kinetic Models from Genome-Scale Models](https://youtu.be/y6AkXDkCpok)
 
 ## Video Series: Bioinformatics
 1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
