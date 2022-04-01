@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[105] Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. [[A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA).]] EC Clinical and Medical Case Reports 5(4): 46-64.
+
 [104] Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. [[Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli.]] EC Microbiology 18(3): 102-109.
 
 [103] Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. [[Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models.]] Acta Scientific Microbiology 5(2): 56-68.
