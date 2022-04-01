@@ -1,5 +1,7 @@
 [54] [eDNA_systematic_scoping_review.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/eDNA_systematic_scoping_review.xlsx)
 
+> Data set for Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. [[A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA).]] EC Clinical and Medical Case Reports 5(4): 46-64.
+
 [53] [GCN_vs_PPI.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GCN_vs_PPI.zip)
 
 > Data set for Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. [[Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli.]] EC Microbiology 18(3): 102-109.
