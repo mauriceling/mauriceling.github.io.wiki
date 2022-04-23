@@ -1,5 +1,7 @@
 [55] [Reactome-Phenome iJN678.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Reactome-Phenome%20iJN678.zipp)
 
+> Data set for Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. [[Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer.]] Medicon Microbiology 1 (4): 02-08.
+
 [54] [eDNA_systematic_scoping_review.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/eDNA_systematic_scoping_review.xlsx)
 
 > Data set for Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. [[A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA).]] EC Clinical and Medical Case Reports 5(4): 46-64.
