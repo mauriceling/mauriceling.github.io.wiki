@@ -1,3 +1,5 @@
+[56] [Environment to Intracellular Metabolites.zip](https://www.dropbox.com/t/duisDosMsaow1Wxc)
+
 [55] [Reactome-Phenome iJN678.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Reactome-Phenome%20iJN678.zipp)
 
 > Data set for Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. [[Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer.]] Medicon Microbiology 1 (4): 02-08.
