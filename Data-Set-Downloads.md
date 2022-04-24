@@ -1,3 +1,5 @@
+[57] [Relapse in Drug Epidemic Model.zip](https://bit.ly/RelapseDrug)
+
 [56] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites.zip](https://www.dropbox.com/t/duisDosMsaow1Wxc)
 
 [55] [Reactome-Phenome iJN678.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Reactome-Phenome%20iJN678.zipp) (2022)
