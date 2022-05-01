@@ -23,6 +23,9 @@ Nevertheless, please subscribe...
 1. [ZeroOne 2 - Running the "Matrix"](https://youtu.be/MyRfPj_rlxw)
 1. [Generating Simulatable Kinetic Models from Genome-Scale Models](https://youtu.be/y6AkXDkCpok)
 
+## Video Series: Simulations
+1. [Setup Zotero](https://youtu.be/O3oSeqz8XDk)
+
 ## Video Series: Bioinformatics
 1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
 1. Bachelor, Applied Bioinformatics, Laboratory 1: [Identifying Tumour Subtypes](https://youtu.be/m9WrQ5Ktot0)
