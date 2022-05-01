@@ -27,6 +27,8 @@ Nevertheless, please subscribe...
 1. [Setup Zotero and Connect to Microsoft Word](https://youtu.be/O3oSeqz8XDk)
 1. [Insert Citations into Zotero Using PubMed ID and DOI](https://youtu.be/h1sjsKnFi3M)
 1. [Insert Citations into Zotero Using RIS File](https://youtu.be/qoEKdepSkQY)
+1. [Insert Citations into Zotero Using PDF](https://youtu.be/1mInmzNIxus)
+1. [Manually Insert Citations into Zotero](https://youtu.be/t8eh9vc7twA)
 
 ## Video Series: Bioinformatics
 1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
