@@ -30,7 +30,7 @@ Nevertheless, please subscribe...
 1. [Insert Citations into Zotero Using PDF](https://youtu.be/1mInmzNIxus)
 1. [Manually Insert Citations into Zotero](https://youtu.be/t8eh9vc7twA)
 1. [Using Zotero in Microsoft Word](https://youtu.be/psB-oCLMxW0) including (a) How to add in-line citations, (b) How to change in-line citation styles, (c) How to generate reference list, and (d) How to get new citation styles.
-1. [Extract Zotero References from Microsoft Word for Import into Another Zotero Library](https://youtu.be/AuESyMFDUt0) using Reference Extractor (https://rintze.zelle.me/ref-extractor/) by Rintze Zelle. [Here](https://github.com/rmzelle/ref-extractor/) is the corresponding GitHub repository.
+1. [Extract Zotero References from Microsoft Word for Import into Another Zotero Library](https://youtu.be/AuESyMFDUt0) using [Reference Extractor](https://rintze.zelle.me/ref-extractor/) by Rintze Zelle. [Here](https://github.com/rmzelle/ref-extractor/) is the corresponding GitHub repository.
 
 ## Video Series: Bioinformatics
 1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
