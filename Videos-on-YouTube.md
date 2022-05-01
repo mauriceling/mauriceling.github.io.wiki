@@ -24,7 +24,9 @@ Nevertheless, please subscribe...
 1. [Generating Simulatable Kinetic Models from Genome-Scale Models](https://youtu.be/y6AkXDkCpok)
 
 ## Video Series: Simulations
-1. [Setup Zotero](https://youtu.be/O3oSeqz8XDk)
+1. [Setup Zotero and Connect to Microsoft Word](https://youtu.be/O3oSeqz8XDk)
+1. [Insert Citations into Zotero Using PubMed ID and DOI](https://youtu.be/h1sjsKnFi3M)
+1. [Insert Citations into Zotero Using RIS File](https://youtu.be/qoEKdepSkQY)
 
 ## Video Series: Bioinformatics
 1. Bachelor, Applied Bioinformatics, Lecture 1: [Genome-Scale Analysis 1](https://youtu.be/x7KdTVvxMp0)
