@@ -183,6 +183,18 @@ Nevertheless, please subscribe...
 1. Bachelors, Introductory Pathological Science, Lecture 33: [Clotting](https://youtu.be/fMeBdqFO9mY)
 1. Bachelors, Introductory Pathological Science, Lecture 34: [Introduction to Blood Transfusion Services](https://youtu.be/Z-3_zqUmG98)
 1. Bachelors, Introductory Pathological Science, Lecture 35: [White Blood Cells and WBC Disorders](https://youtu.be/5cm9RaVYvms)
+1. Masters, Research Approaches, Methods and Skills, Session 1: [Identifying a Research Problem and Formulating a Research Question](https://youtu.be/yhO0DzUO-zs)
+1. Masters, Research Approaches, Methods and Skills, Session 2: [Doing Research Part 1: Qualitative Data Collection Methods](https://youtu.be/KgwYW35KKwI)
+1. Masters, Research Approaches, Methods and Skills, Session 3: [Doing Research Part 2: Quantitative Data Collection Methods](https://youtu.be/62v7fVCK2HE)
+1. Masters, Research Approaches, Methods and Skills, Session 4: [Focus Groups](https://youtu.be/FCSICPnrH_E)
+1. Masters, Research Approaches, Methods and Skills, Session 5: [Analyzing Qualitative Data](https://youtu.be/LA64T8wzPYM)
+1. Masters, Research Approaches, Methods and Skills, Session 6: [Quantitative Research: Designs, Terminology, Processes, Methods, and Applications](https://youtu.be/Q9c5cEnf5LA)
+1. Masters, Research Approaches, Methods and Skills, Session 7: [Interpretivism](https://youtu.be/2WBARQP1Ytc)
+1. Masters, Research Approaches, Methods and Skills, Session 8: [Critical Approaches to Research](https://youtu.be/v58d0B4Lf4A)
+1. Masters, Research Approaches, Methods and Skills, Session 9: [Ethics in Research](https://youtu.be/Me-Dg68o0LM)
+1. Masters, Research Approaches, Methods and Skills, Session 10: [Analyzing an Interview Transcript](https://youtu.be/HO749f9LLbM)
+1. Masters, Research Approaches, Methods and Skills, Session 11: [Mixed Methods Approaches](https://youtu.be/p8h7lELWj6M)
+1. Masters, Research Approaches, Methods and Skills, Session 12: [Exploring Wellbeing Using Interpretivism](https://youtu.be/qn-TCPu0Pv0)
 
 ## Video Series: Laboratory Briefings
 1. Bachelors, Practical Skills, Laboratory 1: [Pipetting](https://youtu.be/2A6psDllt3w)
