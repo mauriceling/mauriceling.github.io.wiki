@@ -1,8 +1,10 @@
-[57] [Relapse in Drug Epidemic Model.zip](https://bit.ly/RelapseDrug)
+[57] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites.zip](https://www.dropbox.com/t/duisDosMsaow1Wxc)
 
-[56] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites.zip](https://www.dropbox.com/t/duisDosMsaow1Wxc)
+[56] [Relapse in Drug Epidemic Model.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Relapse%20in%20Drug%20Epidemic%20Model.zip)
 
-[55] [Reactome-Phenome iJN678.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Reactome-Phenome%20iJN678.zipp) (2022)
+> Data set for  Tang, AY, Ling, MHT. 2022. [[Relapse Processes are Important in Modelling Drug Epidemic.]] Acta Scientific Medical Sciences 6(6): 177-182.
+
+[55] [Reactome-Phenome iJN678.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Reactome-Phenome%20iJN678.zip) (2022)
 
 > Data set for Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. [[Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer.]] Medicon Microbiology 1 (4): 02-08.
 
