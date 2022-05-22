@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[107] Tang, AY, Ling, MHT. 2022. [[Relapse Processes are Important in Modelling Drug Epidemic.]] Acta Scientific Medical Sciences 6(6): 177-182.
+
 [106] Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. [[Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer.]] Medicon Microbiology 1 (4): 02-08.
 
 [105] Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. [[A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA).]] EC Clinical and Medical Case Reports 5(4): 46-64.
