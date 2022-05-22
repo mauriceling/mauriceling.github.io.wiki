@@ -1,5 +1,7 @@
 [57] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites.zip](https://www.dropbox.com/t/duisDosMsaow1Wxc)
 
+> Data set for Kannan, KSS, Patil, T, Vij, R, Loh, BJK, Ling, MHT. 2022. [[Nutrient Availability Impacts Intracellular Metabolic Profiles in Digital Organisms.]] Acta Scientific Microbiology 5(6): 18-25.
+
 [56] [Relapse in Drug Epidemic Model.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Relapse%20in%20Drug%20Epidemic%20Model.zip)
 
 > Data set for  Tang, AY, Ling, MHT. 2022. [[Relapse Processes are Important in Modelling Drug Epidemic.]] Acta Scientific Medical Sciences 6(6): 177-182.
