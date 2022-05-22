@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[108] Kannan, KSS, Patil, T, Vij, R, Loh, BJK, Ling, MHT. 2022. [[Nutrient Availability Impacts Intracellular Metabolic Profiles in Digital Organisms.]] Acta Scientific Microbiology 5(6): 18-25.
+
 [107] Tang, AY, Ling, MHT. 2022. [[Relapse Processes are Important in Modelling Drug Epidemic.]] Acta Scientific Medical Sciences 6(6): 177-182.
 
 [106] Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. [[Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer.]] Medicon Microbiology 1 (4): 02-08.
