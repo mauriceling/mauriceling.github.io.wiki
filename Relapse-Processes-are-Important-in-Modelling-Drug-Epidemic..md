@@ -1,0 +1,7 @@
+**Citation:** Tang, AY, Ling, MHT. 2022. Relapse Processes are Important in Modelling Drug Epidemic. Acta Scientific Medical Sciences 6(6): 177-182.
+
+Link to [[PDF](https://www.actascientific.com/ASMS/ASMS-06-1287.php)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B107%5D%20Relapse%20in%20Drug%20Epidemic%20Model.zip)], and [[Data set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Relapse%20in%20Drug%20Epidemic%20Model.zip)] links to my archive.
+
+Global drug epidemic is an important public health issue. Mathematical modelling is vital for gaining insights, which may inform policy making. Several modelling studies fail to adequately address relapse, which includes rapid relapse into heavy or light drug use, and relapse after extended sobriety. Here, we study the impact of relapses by incorporating relapse processes into an existing 6-compartment model. Our results show that the proportions of drug users are higher with relapse processes than that without relapse processes; yet, the proportion of rehabilitation is lower with relapse than without relapse. This highlights the importance of relapse processes in modelling drug epidemic.
