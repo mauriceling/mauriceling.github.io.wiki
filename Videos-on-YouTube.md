@@ -108,7 +108,10 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/NC7qZgBGHp0), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 5: [Two Sample Hypothesis Testing](https://youtu.be/DMJeIrRaHt4)
 1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/CZs7_hK5nCM)
+1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/fpeZpmkLTEY), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/EO5B0FjWQzs), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 7: [Confidence Interval](https://youtu.be/EDKBLCZ628Y)
+1. Diploma, Biological Data Analysis, Tutorial 7: [Confidence Interval](https://youtu.be/SJDL-AKMWt0), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
 1. Diploma, Biological Data Analysis, Tutorial 8: [ANOVA](https://youtu.be/0Doy99HfX5w)
 1. Diploma, Biological Data Analysis, Laboratory 8: [ANOVA](https://youtu.be/X9gRdTc83e0)
@@ -116,8 +119,11 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Laboratory 9: [Regression](https://youtu.be/tJfRJ-E9HfM)
 1. Diploma, Biological Data Analysis, Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
 1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/GNMASp_3SHc)
+1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/EsgfxrMrZiw), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/2YwkVVb0i4M), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/q4s8SllK2S8)
 1. Diploma, Biological Data Analysis, Tutorial 11: [Chi-Square Test](https://youtu.be/Hyw4YhvDDRQ)
+1. Diploma, Biological Data Analysis, Tutorial 11: [Chi-Square Test](https://youtu.be/uRUN8OygK8U), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 11: [Chi-Square Test](https://youtu.be/oSoG7f2MD68)
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
