@@ -115,16 +115,23 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
 1. Diploma, Biological Data Analysis, Tutorial 8: [ANOVA](https://youtu.be/0Doy99HfX5w)
 1. Diploma, Biological Data Analysis, Laboratory 8: [ANOVA](https://youtu.be/X9gRdTc83e0)
+1. Diploma, Biological Data Analysis, Laboratory 8: [ANOVA](https://youtu.be/CcDdZncKqcE), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 9: [Regression](https://youtu.be/mLkrlDzAVuk)
+1. Diploma, Biological Data Analysis, Tutorial 9: [Regression](https://youtu.be/tFmNF_frUIs), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 9: [Regression](https://youtu.be/HSMiGUTCClA), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 9: [Regression](https://youtu.be/tJfRJ-E9HfM)
+1. Diploma, Biological Data Analysis, Laboratory 9: [Regression](https://youtu.be/Y9SD5-Gw1K0), 2nd Edition
+1. Diploma, Biological Data Analysis, Laboratory 9: [Regression](https://youtu.be/ec8TpqkcGdk), 3rd Edition
 1. Diploma, Biological Data Analysis, Lecture 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Sum Test](https://youtu.be/JS75uENkvkA)
-1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/GNMASp_3SHc)
-1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/EsgfxrMrZiw), 2nd Edition
-1. Diploma, Biological Data Analysis, Tutorial 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/2YwkVVb0i4M), 3rd Edition
-1. Diploma, Biological Data Analysis, Laboratory 10: [Wilconox Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/q4s8SllK2S8)
+1. Diploma, Biological Data Analysis, Tutorial 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/GNMASp_3SHc)
+1. Diploma, Biological Data Analysis, Tutorial 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/EsgfxrMrZiw), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/2YwkVVb0i4M), 3rd Edition
+1. Diploma, Biological Data Analysis, Laboratory 10: [Wilcoxon Rank-Sum Test and Wilcoxon Signed-Rank Test](https://youtu.be/q4s8SllK2S8)
 1. Diploma, Biological Data Analysis, Tutorial 11: [Chi-Square Test](https://youtu.be/Hyw4YhvDDRQ)
 1. Diploma, Biological Data Analysis, Tutorial 11: [Chi-Square Test](https://youtu.be/uRUN8OygK8U), 2nd Edition
-1. Diploma, Biological Data Analysis, Laboratory 11: [Chi-Square Test](https://youtu.be/oSoG7f2MD68)
+1. Diploma, Biological Data Analysis, Laboratory 11: [Chi-Square Test and Fisher's Exact Test](https://youtu.be/oSoG7f2MD68)
+1. Diploma, Biological Data Analysis, Laboratory 11: [Chi-Square Test and Fisher's Exact Test](https://youtu.be/OfZM0snhe3A), 2nd Edition
+1. Diploma, Biological Data Analysis, Laboratory 11: [Chi-Square Test and Fisher's Exact Test](https://youtu.be/kGtACkwhe_I), 3rd Edition
 1. Excel: [Are 2 Regression Coefficients Significantly Different?](https://youtu.be/5wyeMOG6eZ0)
 1. Diploma, Statistics for Applied Sciences, Lecture 3: [Probabilities and Distributions](https://youtu.be/lSOI0-HbFzo)
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
