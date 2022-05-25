@@ -137,6 +137,14 @@ Nevertheless, please subscribe...
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
+1. Statistics with R: [Reading Excel Spreadsheet into R]
+1. Statistics with R: [Descriptive Statistics]
+1. Statistics with R: [Shapiro-Wilk Test for Normality]
+1. Statistics with R: [Bartlett’s Test for Equality of Variances]
+1. Statistics with R: [t-test]
+1. Statistics with R: [ANOVA]
+1. Statistics with R: [Simple Linear Regression]
+1. Statistics with R: [Multiple Linear Regression]
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
