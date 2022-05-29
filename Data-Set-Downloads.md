@@ -1,3 +1,5 @@
+[58] [iMM904_Overproduction.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/iMM904%20Overproduction.zip)
+
 [57] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites Simulation Scripts.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Simulation%20Scripts.zip) (2022)
 
 > Data set for Kannan, KSS, Patil, T, Vij, R, Loh, BJK, Ling, MHT. 2022. [[Nutrient Availability Impacts Intracellular Metabolic Profiles in Digital Organisms.]] Acta Scientific Microbiology 5(6): 18-25.
