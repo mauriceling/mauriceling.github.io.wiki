@@ -26,7 +26,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
     * Tools: [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
 * Theme 4: [[Portraits of Science and Education]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Portrait-of-Science-and-Education---Annotated-Publications)
-* [Returns on Grants Benchmark of Personal R&D Output](https://github.com/mauriceling/mauriceling.github.io/wiki/Returns-on-Grants-Benchmark-of-Personal-R&amp;D-Output)
+* [Returns on Grants: Benchmark of Personal R&D Output](https://github.com/mauriceling/mauriceling.github.io/wiki/Returns-on-Grants-Benchmark-of-Personal-R&amp;D-Output)
    
 ## Teaching Portfolio
 * [[Statement of Teaching Philosophy]]
