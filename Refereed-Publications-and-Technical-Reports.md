@@ -233,9 +233,9 @@ Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computati
 
 [B8] Lim, JX, Li, BT, Ling, MHT. 2019. [[Sequence Composition.]] In Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 323-326. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20439-1)]
 
-[B7] Ling, MHT. 2018. [[COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
+[B7] Ling, MHT. 2018. [COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-VI-Fixed-Time-Step-ODE-Solvers-with-Mixed-ODE-and-non-ODE-Function,-and-Script-Generator.) In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
 
-[B6] Ling, MHT. 2018. [[COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
+[B6] Ling, MHT. 2018. [COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-V-Lindenmayer-System-with-Stochastic-and-Function-Based-Rules.) In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
 [B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
 
@@ -245,7 +245,7 @@ Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computati
 
 [B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/). iConcept Press Pty Ltd. ISBN 978-1-453753-859.
 
-[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [[Biomedical Literature Analysis: Current State and Challenges.]] In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8.
+[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [Biomedical Literature Analysis: Current State and Challenges.](https://github.com/mauriceling/mauriceling.github.io/wiki/Biomedical-Literature-Analysis-Current-State-and-Challenges.) In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8.
 
 ## My Monographs and Collections
 
