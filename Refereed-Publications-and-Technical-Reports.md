@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[109] Maitra, A, Ling, MHT. 2022. [[DOSSIER: A Toolkit to Extract Data from Digital Life Simulations Using Dose.]] Acta Scientific Computer
+[109] Maitra, A, Ling, MHT. 2022. [DOSSIER A Toolkit to Extract Data from Digital Life Simulations Using Dose.](https://github.com/mauriceling/mauriceling.github.io/wiki/DOSSIER-A-Toolkit-to-Extract-Data-from-Digital-Life-Simulations-Using-Dose.) Acta Scientific Computer
 Sciences 4(7): 37-40.
 
 [108] Kannan, KSS, Patil, T, Vij, R, Loh, BJK, Ling, MHT. 2022. [[Nutrient Availability Impacts Intracellular Metabolic Profiles in Digital Organisms.]] Acta Scientific Microbiology 5(6): 18-25.
@@ -17,7 +17,7 @@ Sciences 4(7): 37-40.
 
 [102] Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. [[Kinetic Models with Default Enzyme Kinetics from Genome-scale Models.]] Acta Scientific Computer Sciences 4(1): 59-63.
 
-[101] Ling, MHT. 2021. [[ZeroOne: Building and Enhancing Executing Simulation by Incremental Patches.]] Acta Scientific Computer Sciences 3(10): 50-52.
+[101] Ling, MHT. 2021. [ZeroOne: Building and Enhancing Executing Simulation by Incremental Patches.](https://github.com/mauriceling/mauriceling.github.io/wiki/ZeroOne-Building-and-Enhancing-Executing-Simulation-by-Incremental-Patches.) Acta Scientific Computer Sciences 3(10): 50-52.
 
 [100] Sim, KS, Ling, MHT. 2021. [[Installation and Documentation Evaluation of Recent (01 January 2020 to 15 February 2021) Chatbot Engines from Python Package Index (PyPI).]] Acta Scientific Computer Sciences 3(8): 38-43.
 
@@ -29,7 +29,7 @@ Sciences 4(7): 37-40.
 
 [96] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. [[Coffee as a Potential Nutraceutical.]] EC Nutrition 16(3): 57-65.
 
-[95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]] Acta Scientific Nutritional Health 5(3): 06-12.
+[95] Kim, KD, Chua, SCH, Ling, MHT. 2021. [Science/Education Portraits VII Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-VII-Statistical-Methods-Used-in-1081-Papers-Published-in-Year-2020-Across-12-Life-Science-Journals-Under-BioMed-Central.) Acta Scientific Nutritional Health 5(3): 06-12.
 
 [94] Cho, JL, Ling, MHT. 2021. [[Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.]] EC Microbiology 17(2): 254-260.
 
@@ -41,15 +41,15 @@ Sciences 4(7): 37-40.
 
 [90] Teo, YH, Ling, MHT. 2020. [[A Systematic Review on the Sufficiency of PubMed and Google Scholar for Biosciences.]] Acta Scientific Medical Sciences 4(12): 03-08.
 
-[89] Wang, VCC, Ling, MHT. 2020. [[Science/Education Portraits VI: Anecdotes of Life in Singapore During COVID-19 (February 2020 to September 2020).]] EC Clinical and Medical Case Reports 3(11): 98-111.
+[89] Wang, VCC, Ling, MHT. 2020. [Science/Education Portraits VI: Anecdotes of Life in Singapore During COVID-19 (February 2020 to September 2020).](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-VI-Anecdotes-of-Life-in-Singapore-During-COVID-19-(February-2020-to-September-2020).) EC Clinical and Medical Case Reports 3(11): 98-111.
 
 [88] Chew, SSM, Murthy, MV, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Rapid Genetic Diversity with Variability between Replicated Digital Organism Simulations and its Implications on Cambrian Explosion.]] EC Clinical and Medical Case Reports 3(11): 64-68.
 
-[87] Liu, TT, Ling, MHT. 2020. [[BactClass: Simplifying the Use of Machine Learning in Biology and Medicine.]] Acta Scientific Medical Sciences 4(11): 43-47.
+[87] Liu, TT, Ling, MHT. 2020. [BactClass: Simplifying the Use of Machine Learning in Biology and Medicine.](https://github.com/mauriceling/mauriceling.github.io/wiki/BactClass-Simplifying-the-Use-of-Machine-Learning-in-Biology-and-Medicine.) Acta Scientific Medical Sciences 4(11): 43-47.
 
-[86] Ling, MHT. 2020. [[AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.]] MOJ Proteomics & Bioinformatics 9(4):83‒86.
+[86] Ling, MHT. 2020. [AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.](https://github.com/mauriceling/mauriceling.github.io/wiki/AdvanceSyn-Toolkit-An-Open-Source-Suite-for-Model-Development-and-Analysis-in-Biological-Engineering.) MOJ Proteomics & Bioinformatics 9(4):83‒86.
 
-[85] Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.]] Acta Scientific Microbiology 3(10): 04-08.
+[85] Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.](https://github.com/mauriceling/mauriceling.github.io/wiki/UniKin1-A-Universal,-Non-Species-Specific-Whole-Cell-Kinetic-Model.) Acta Scientific Microbiology 3(10): 04-08.
 
 [84] Wang, VCC, Kamarudin, NJ, Tan, XT, Ramesh, A, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[A Case Study using Mitochondrial Genomes of the Order Diprotodontia (Australasian Marsupials) Suggests that Single Ortholog is Not Sufficient for Phylogeny.]] EC Clinical and Medical Case Reports 3(9): 93-114.
 
@@ -57,7 +57,7 @@ Sciences 4(7): 37-40.
 
 [82] Tan, XT, Ramesh, A, Wang, VCC, Kamarudin, NJ, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[Core Pseudomonas Genome From 10 Pseudomonas Species.]] MOJ Proteomics & Bioinformatics 9(3): 68‒71.
 
-[81] Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] EC Microbiology 16(8): 73-79.
+[81] Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.](https://github.com/mauriceling/mauriceling.github.io/wiki/One-Percent-of-Escherichia-coli-O157-H7-Peptides-May-Contain-Putative-Beta-Lactamase-Activity.) EC Microbiology 16(8): 73-79.
 
 [80] Cheong, KC, Hon, RYH, Sander, CJ, Ang, IZL, Foong, JH, Ling, MHT. 2020. [[A Simulation Study on the Effects of Media Composition on the Growth Rate of Escherichia coli MG1655 using iAF1260 Model.]] Acta Scientific Microbiology 3(8): 40-44.
 
@@ -67,11 +67,11 @@ Sciences 4(7): 37-40.
 
 [77] Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. [[Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples.]] EC Clinical and Medical Case Reports 3(6): 143-146.
 
-[76] Ling, MHT. 2020. [[SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis.]] Acta Scientific Microbiology 3(6): 103-106.
+[76] Ling, MHT. 2020. [SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis.](https://github.com/mauriceling/mauriceling.github.io/wiki/SeqProperties-A-Python-Command-Line-Tool-for-Basic-Sequence-Analysis.) Acta Scientific Microbiology 3(6): 103-106.
 
 [75] Usman, S, Chua, JW, Ardhanari-Shanmugam, KD, Thong-Ek C, B, V, Shahrukh, K, Woo, JH, Kwek, BZN, Ling, MHT. 2019. [[Pseudomonas balearica DSM 6083T promoters can potentially originate from random sequences.]] MOJ Proteomics & Bioinformatics 8(2): 66‒70.
 
-[74] Ling, MHT. 2019. [[Island: A Simple Forward Simulation Tool for Population Genetics.]] Acta Scientific Computer Sciences 1(2): 20-22.
+[74] Ling, MHT. 2019. [Island: A Simple Forward Simulation Tool for Population Genetics.](https://github.com/mauriceling/mauriceling.github.io/wiki/Island-A-Simple-Forward-Simulation-Tool-for-Population-Genetics.) Acta Scientific Computer Sciences 1(2): 20-22.
 
 [73] Ling, MHT. 2019. [[Draft Implementation of a Method to Secure Data by File Fragmentation.]] Acta Scientific Computer Sciences 1(2): 10-13.
 
@@ -79,7 +79,7 @@ Sciences 4(7): 37-40.
 
 [71] Chang, ED, Ling, MHT. 2019. [[Explaining Monod in Terms of Escherichia coli Metabolism.]] Acta Scientific Microbiology 2(9): 66-71.
 
-[70] Ling, MHT. 2019. [[Science/Education Portraits V: The Scientific Tertiary Education that I had Envisioned.]] Acta Scientific Medical Sciences 2(8): 75-79.
+[70] Ling, MHT. 2019. [Science/Education Portraits V: The Scientific Tertiary Education that I had Envisioned.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-V-The-Scientific-Tertiary-Education-that-I-had-Envisioned.) Acta Scientific Medical Sciences 2(8): 75-79.
 
 [69] Kwek, BZN, Ardhanari-Shanmugam, KD, Woo, JH, Usman, S, Chua, JW, B, V, Shahrukh, K, Thong-Ek, C, Ling, MHT. 2019. [[Random Sequences May Have Putative Beta-Lactamase Properties.]] Acta Scientific Medical Sciences 3(7): 113-117.
 
@@ -91,21 +91,21 @@ Sciences 4(7): 37-40.
 
 [65] Ling, MHT. 2019. [[De Novo Putative Protein Domains from Random Peptides.]] Acta Scientific Microbiology 2(4): 109-112.
 
-[64] Ling, MHT. 2019. [[Science/Education Portraits IV: Experiences from a Decade as Informal Career Counsellor can be Summarized as Personopreneurship.]] Acta Scientific Medical Sciences 3(3): 151-156.
+[64] Ling, MHT. 2019. [Science/Education Portraits IV: Experiences from a Decade as Informal Career Counsellor can be Summarized as Personopreneurship.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-IV-Experiences-from-a-Decade-as-Informal-Career-Counsellor-can-be-Summarized-as-Personopreneurship.) Acta Scientific Medical Sciences 3(3): 151-156.
 
 [63] Suwinski, P, Ong, CK, Ling, MH, Poh, YM, Khan, AM, Ong, HS. 2019. [[Advancing Personalized Medicine through the Application of Whole Exome Sequencing and Big Data Analytics.]] Frontiers in Genetics 10: 49. 
 
 [62] Ling, MHT. 2018. [[SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization.]] MOJ Proteomics & Bioinformatics 7(6):169‒174.
 
-[61] Ling, MHT. 2018. [[Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.]] Advances in Biotechnology and Microbiology 11(5):555824.
+[61] Ling, MHT. 2018. [Science/Education Portraits III: Perceived Prevalence of Data Fabrication and/or Falsification in Research.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-III-Perceived-Prevalence-of-Data-Fabrication-and-or-Falsification-in-Research.) Advances in Biotechnology and Microbiology 11(5):555824.
 
 [60] Lim, JX, Ling, MHT. 2019. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] EC Proteomics and Bioinformatics 3(1): 12-18.
 
-[59] Ling MHT. 2018. [[RANDOMSEQ: Python Command‒line Random Sequence Generator.]] MOJ Proteomics & Bioinformatics 7(4):206‒208. 
+[59] Ling MHT. 2018. [RANDOMSEQ: Python Command‒line Random Sequence Generator.](https://github.com/mauriceling/mauriceling.github.io/wiki/RANDOMSEQ-Python-Command%E2%80%92line-Random-Sequence-Generator.) MOJ Proteomics & Bioinformatics 7(4):206‒208. 
 
-[58] Ling, MHT. 2018. [[Science/Education Portraits II: Pre-Tertiary and Undergraduate Research Mentors Should Consider Publication as Project Endpoint.]] MOJ Proteomics & Bioinformatics 7(2):127‒129.
+[58] Ling, MHT. 2018. [Science/Education Portraits II: Pre-Tertiary and Undergraduate Research Mentors Should Consider Publication as Project Endpoint.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-II-Pre-Tertiary-and-Undergraduate-Research-Mentors-Should-Consider-Publication-as-Project-Endpoint.) MOJ Proteomics & Bioinformatics 7(2):127‒129.
 
-[57] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [[Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.]] Advances in Biotechnology and Microbiology 8(2): 555734.
+[57] Chan, OYW, Keng, BMH, Ling, MHT. 2018. [Science/Education Portraits I: Identifying Success Factors of Pre-Tertiary Bioinformatics Research Experience from Students’ Perspective.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-I-Identifying-Success-Factors-of-Pre-Tertiary-Bioinformatics-Research-Experience-from-Students%E2%80%99-Perspective.) Advances in Biotechnology and Microbiology 8(2): 555734.
 
 [56] Ling, MHT. 2018. [[Back-of-the-Envelope Guide (A Tutorial) to 10 Intracellular Landscapes.]] MOJ Proteomics & Bioinformatics 7(1): 00209.
 
@@ -115,13 +115,13 @@ Sciences 4(7): 37-40.
 
 [53] Wang, HJ, Ling, MHT, Chua, TK, Poh, CL. 2017. [[Two Cellular Resource Based Models Linking Growth and Parts Characteristics Aids the Study and Optimization of Synthetic Gene Circuits.]] Engineering Biology 1(1): 30 –39.
 
-[52] Chay, ZE, Goh, BF, Ling, MHT. 2016. [[PNet: A Python Library for Petri Net Modeling and Simulation.]] Advances in Computer Science: an international journal 5(4): 24-30. 
+[52] Chay, ZE, Goh, BF, Ling, MHT. 2016. [PNet: A Python Library for Petri Net Modeling and Simulation.](https://github.com/mauriceling/mauriceling.github.io/wiki/PNet-A-Python-Library-for-Petri-Net-Modeling-and-Simulation.) Advances in Computer Science: an international journal 5(4): 24-30. 
 
 [51] Ling, MHT. 2016. [[Of (Biological) Models and Simulations.]] MOJ Proteomics & Bioinformatics 3(4): 00093.
 
-[50] Ling, MHT. 2016. [[COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.]] Advances in Computer Science: an international journal 5(3): 5-11.
+[50] Ling, MHT. 2016. [COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-IV-Fixed-Time-Step-ODE-Solvers-for-a-System-of-Equations-Implemented-as-a-Set-of-Python-Functions.) Advances in Computer Science: an international journal 5(3): 5-11.
 
-[49] Chew, JS, Ling, MHT. 2016. [[TAPPS Release 1: Plugin-Extensible Platform for Technical Analysis and Applied Statistics.]] Advances in Computer Science: an international journal 5(1): 132-141.
+[49] Chew, JS, Ling, MHT. 2016. [TAPPS Release 1 Plugin-Extensible Platform for Technical Analysis and Applied Statistics.](https://github.com/mauriceling/mauriceling.github.io/wiki/TAPPS-Release-1-Plugin-Extensible-Platform-for-Technical-Analysis-and-Applied-Statistics.) Advances in Computer Science: an international journal 5(1): 132-141.
 
 [48] Castillo, CFG, Chay ZE, Ling, MHT. 2015. [[Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] MOJ Proteomics & Bioinformatics 2(2): 00039.
 
@@ -139,13 +139,13 @@ Sciences 4(7): 37-40.
 
 [41] Loo, BZL, Low, SXZ, Aw, ZQ, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2014. [[Escherichia coli ATCC 8739 Adapts Specifically to Sodium Chloride, Monosodium Glutamate, and Benzoic Acid after Prolonged Stress.]] Asia Pacific Journal of Life Sciences 7(3): 243-258.
 
-[40] Castillo, CFG, Ling, MHT. 2014. [[Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.]] Advances in Computer Science: an International Journal 3(1): 44-50.
+[40] Castillo, CFG, Ling, MHT. 2014. [Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.](https://github.com/mauriceling/mauriceling.github.io/wiki/Digital-Organism-Simulation-Environment-(DOSE)-A-Library-for-Ecologically-Based-In-Silico-Experimental-Evolution.) Advances in Computer Science: an International Journal 3(1): 44-50.
 
 [39] Chan, OYW, Keng, BMH, Ling, MHT. 2014. [[Correlation and Variation Based Method for Reference Genes Identification from Large Datasets.]] Electronic Physician 6(1): 719-727.
 
-[38] Ling, MHT. 2014. [[NotaLogger: Notarization Code Generator and Logging Service.]] The Python Papers 9: 2. 
+[38] Ling, MHT. 2014. [NotaLogger: Notarization Code Generator and Logging Service.](https://github.com/mauriceling/mauriceling.github.io/wiki/NotaLogger-Notarization-Code-Generator-and-Logging-Service.) The Python Papers 9: 2. 
 
-[37] Chen, KFQ, Ling, MHT. 2013. [[COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.]] The Python Papers Source Codes 5: 2.
+[37] Chen, KFQ, Ling, MHT. 2013. [COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-III-(Compendium-of-Distributions-II)-Cauchy,-Cosine,-Exponential,-Hypergeometric,-Logarithmic,-Semicircular,-Triangular,-and-Weibull.) The Python Papers Source Codes 5: 2.
 
 [36] Koh, YZ, Ling, MHT. 2013. [[On the Liveliness of Artificial Life.]] iConcept Journal of Human-Level Intelligence 3: 1.
 
@@ -155,9 +155,9 @@ Sciences 4(7): 37-40.
 
 [33] Low, SXZ, Aw, ZQ, Loo, BZL, Lee, KC, Oon, JSH, Lee, CH, Ling, MHT. 2013. [[Viability of Escherichia coli ATCC 8739 in Nutrient Broth, Luria-Bertani Broth and Brain Heart Infusion over 11 Weeks.]] Electronic Physician 5:576-581.
 
-[32] Ling, MHT. 2012. [[Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence.]] iConcept Journal of Human-Level Intelligence 2: 1.
+[32] Ling, MHT. 2012. [Re-creating the Philosopher’s Mind: Artificial Life from Artificial Intelligence.](https://github.com/mauriceling/mauriceling.github.io/wiki/Re-creating-the-Philosopher%E2%80%99s-Mind-Artificial-Life-from-Artificial-Intelligence.) iConcept Journal of Human-Level Intelligence 2: 1.
 
-[31] Ling, MHT. 2012. [[Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).]] The Python Papers Source Codes 4: 2.
+[31] Ling, MHT. 2012. [Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).](https://github.com/mauriceling/mauriceling.github.io/wiki/Ragaraja-1.0-The-Genome-Interpreter-of-Digital-Organism-Simulation-Environment-(DOSE).) The Python Papers Source Codes 4: 2.
 
 [30] Ling, MHT. 2012. [[An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy.]] The Python Papers 7: 5.
 
@@ -175,7 +175,7 @@ Sciences 4(7): 37-40.
 
 [23] Heng, SSJ, Chan, OYW, Keng, BMH, Ling, MHT. 2011. [[Glucan biosynthesis protein G (mdoG) is a Suitable Reference Gene in Escherichia coli K-12.]] ISRN Microbiology 2011, Article ID 469053.
 
-[22] Ling, MHT. 2011. [[Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.]] The Python Papers Source Codes 3: 3.
+[22] Ling, MHT. 2011. [Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.](https://github.com/mauriceling/mauriceling.github.io/wiki/Bactome-II-Analyzing-Gene-List-for-Gene-Ontology-Over-Representation.) The Python Papers Source Codes 3: 3.
 
 [21] Ling, MHT, Jean, A, Liao, D, Tew, BBY, Ho, S, Clancy, K. 2011. [[Integration of Standardized Cloning Methodologies and Sequence Handling to Support Synthetic Biology Studies.]] Third International Workshop on Bio-Design Automation (IWBDA). San Diego, California, USA.
 
@@ -186,27 +186,27 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [18] Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. [[A Genetic Algorithm Framework Grounded in Biology.]] The Python Papers Source Codes 2: 6.
 
-[17] Ling, MHT. 2010. [[Specifying the Behaviour of Python Programs: Language and Basic Examples.]] The Python Papers 5(2): 4. 
+[17] Ling, MHT. 2010. [Specifying the Behaviour of Python Programs: Language and Basic Examples.](https://github.com/mauriceling/mauriceling.github.io/wiki/Specifying-the-Behaviour-of-Python-Programs-Language-and-Basic-Examples.) The Python Papers 5(2): 4. 
 
-[16] Chay, ZE, Ling, MHT. 2010. [[COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 2:3.
+[16] Chay, ZE, Ling, MHT. 2010. [COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS,-II-Chi-Square-test,-F-Test-and-t-Test-Routines-from-Gopal-Kanji's-100-Statistical-Tests.) The Python Papers Source Codes 2:3.
 
 [15] Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli.]] iConcept Journal of Computational and Mathematical Biology 1:1.
 
-[14] Ling, MHT. 2010. [[COPADS, I: Distances Measures between Two Lists or Sets.]] The Python Papers Source Codes 2:2.
+[14] Ling, MHT. 2010. [COPADS, I: Distances Measures between Two Lists or Sets.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS,-I-Distances-Measures-between-Two-Lists-or-Sets.) The Python Papers Source Codes 2:2.
 
 [13] Ng, YY and Ling, MHT. 2010. [[Electronic Laboratory Notebook on Web2Py Framework.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 7.
 
-[12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Bactome, I: Python in DNA Fingerprinting.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. 
+[12] Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [Bactome, I: Python in DNA Fingerprinting.](https://github.com/mauriceling/mauriceling.github.io/wiki/Bactome,-I-Python-in-DNA-Fingerprinting.) In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6. 
 
 [11] Chia, CY, Lim, CWX, Leong, WT, Ling, MHT. 2010. [[High Expression Stability of Microtubule Affinity Regulating Kinase 3 (MARK3) Makes It a Reliable Reference Gene.]] IUBMB Life 62(3):200-203.
 
 [10] Ling, MHT. 2009. [[Understanding Mouse Lactogenesis by Transcriptomics and Literature Analysis.]] Doctor of Philosophy. Department of Zoology, The University of Melbourne, Australia.
 
-[9] Kuo, CJ, Ling, MHT, Lin, KT, Hsu, CN. 2009. [[BIOADI: A Machine Learning Approach to Identify Abbreviations and Definitions in Biological Literature.]] BMC Bioinformatics 10(Suppl 15):S7.
+[9] Kuo, CJ, Ling, MHT, Lin, KT, Hsu, CN. 2009. [BIOADI: A Machine Learning Approach to Identify Abbreviations and Definitions in Biological Literature.](https://github.com/mauriceling/mauriceling.github.io/wiki/BIOADI-A-Machine-Learning-Approach-to-Identify-Abbreviations-and-Definitions-in-Biological-Literature.) BMC Bioinformatics 10(Suppl 15):S7.
 
 [8] Ling, MHT. 2009. [[Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 1:5.
 
-[7] Ling, MHT. 2009. [[Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform.]] The Python Papers Source Codes 1:4.
+[7] Ling, MHT. 2009. [Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform.](https://github.com/mauriceling/mauriceling.github.io/wiki/Compendium-of-Distributions,-I-Beta,-Binomial,-Chi-Square,-F,-Gamma,-Geometric,-Poisson,-Student's-t,-and-Uniform.) The Python Papers Source Codes 1:4.
 
 [6] Ling, MHT, Lefevre, C, Nicholas, KR. 2008. [[Filtering Microarray Correlations by Statistical Literature Analysis Yields Potential Hypotheses for Lactation Research.]] The Python Papers 3(3): 4.
 
@@ -218,7 +218,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [2] Ling, MHT. 2006. [[An Anthological Review of Research Utilizing MontyLingua, a Python-Based End-to-End Text Processor.]] The Python Papers 1 (1): 5-12.
 
-[1] Ling, MHT and So, CW. 2003. [[Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB).]] In Rubinstein, B. I. P., Chan, N. and Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
+[1] Ling, MHT and So, CW. 2003. [Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB).](https://github.com/mauriceling/mauriceling.github.io/wiki/Architecture-of-an-Open-Sourced,-Extensible-Data-Warehouse-Builder-InterBase-6-Data-Warehouse-Builder-(IB-DWB).) In Rubinstein, B. I. P., Chan, N. and Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
 ## My Refereed Book Chapters
 
