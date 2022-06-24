@@ -123,7 +123,7 @@ Sciences 4(7): 37-40.
 
 [49] Chew, JS, Ling, MHT. 2016. [TAPPS Release 1 Plugin-Extensible Platform for Technical Analysis and Applied Statistics.](https://github.com/mauriceling/mauriceling.github.io/wiki/TAPPS-Release-1-Plugin-Extensible-Platform-for-Technical-Analysis-and-Applied-Statistics.) Advances in Computer Science: an international journal 5(1): 132-141.
 
-[48] Castillo, CFG, Chay ZE, Ling, MHT. 2015. [[Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] MOJ Proteomics & Bioinformatics 2(2): 00039.
+[48] Castillo, CFG, Chay ZE, Ling, MHT. 2015. [Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.](https://github.com/mauriceling/mauriceling.github.io/wiki/Resistance-Maintained-in-Digital-Organisms-Despite-Guanine-Cytosine-Based-Fitness-Cost-and-Extended-De-Selection-Implications-to-Microbial-Antibiotics-Resistance.) MOJ Proteomics & Bioinformatics 2(2): 00039.
 
 [47] Ling, MHT. 2014. [[Applications of Artificial Life and Digital Organisms in the Study of Genetic Evolution.]] Advances in Computer Science: an international journal 3(4): 107-112.
 
