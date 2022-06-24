@@ -131,7 +131,7 @@ Sciences 4(7): 37-40.
 
 [45] Ling, MHT, Poh, CL. 2014. [[A Predictor for Predicting Escherichia coli Transcriptome and the Effects of Gene Perturbations.]] BMC Bioinformatics 15: 140.
 
-[44] Castillo, CFG, Ling, MHT. 2014. [[Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance.]] BioMed Research International 2014, Article ID 648389.
+[44] Castillo, CFG, Ling, MHT. 2014. [Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance.](https://github.com/mauriceling/mauriceling.github.io/wiki/Resistant-Traits-in-Digital-Organisms-Do-Not-Revert-Preselection-Status-despite-Extended-Deselection-Implications-to-Microbial-Antibiotics-Resistance.) BioMed Research International 2014, Article ID 648389.
 
 [43] Chan, OYW, Keng, BMH, Ling, MHT. 2014. [Bactome III: OLIgonucleotide Variable Expression Ranker (OLIVER) 1.0, Tool for Identifying Suitable Reference (Invariant) Genes from Large Microarray Datasets.](https://github.com/mauriceling/mauriceling.github.io/wiki/Bactome-III-OLIgonucleotide-Variable-Expression-Ranker-(OLIVER)-1.0,-Tool-for-Identifying-Suitable-Reference-(Invariant)-Genes-from-Large-Microarray-Datasets.) The Python Papers Source Codes 6: 2.
 
