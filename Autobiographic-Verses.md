@@ -135,7 +135,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[人生核味]]. July 11, 2019.
 1. [[因果]]. July 03, 2019.
 1. [[Anemic Decade]]. July 03, 2019.
-1. [[Ebony "Wand"]]. July 01, 2019.
+1. [[Ebony Wand]]. July 01, 2019.
 1. [[人生一时]]. June 29, 2019.
 1. [[八问悟空之初]]. June 01, 2019.
 1. [[Goodbye, Josh]]. May 01, 2019.
