@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[109] Maitra, A, Ling, MHT. 2022. [DOSSIER A Toolkit to Extract Data from Digital Life Simulations Using Dose.](https://github.com/mauriceling/mauriceling.github.io/wiki/DOSSIER-A-Toolkit-to-Extract-Data-from-Digital-Life-Simulations-Using-Dose.) Acta Scientific Computer
+[109] Maitra, A, Ling, MHT. 2022. [DOSSIER: A Toolkit to Extract Data from Digital Life Simulations Using Dose.](https://github.com/mauriceling/mauriceling.github.io/wiki/DOSSIER-A-Toolkit-to-Extract-Data-from-Digital-Life-Simulations-Using-Dose.) Acta Scientific Computer
 Sciences 4(7): 37-40.
 
 [108] Kannan, KSS, Patil, T, Vij, R, Loh, BJK, Ling, MHT. 2022. [[Nutrient Availability Impacts Intracellular Metabolic Profiles in Digital Organisms.]] Acta Scientific Microbiology 5(6): 18-25.
