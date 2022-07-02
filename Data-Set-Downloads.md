@@ -1,6 +1,10 @@
-[59] [Nucleotide and Peptide Phylogenetic Trees.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Nucleotide%20and%20Peptide%20Phylogenetic%20Trees.xlsx)
+[59] [Nucleotide and Peptide Phylogenetic Trees.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Nucleotide%20and%20Peptide%20Phylogenetic%20Trees.xlsx) (2022)
 
-[58] [iMM904_Overproduction.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/iMM904%20Overproduction.zip)
+> Data set for oh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. [[Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes.]] EC Clinical and Medical Case Reports 5(7): 03-09.
+
+[58] [iMM904_Overproduction.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/iMM904%20Overproduction.zip) (2022)
+
+> Data set for Sim, BJH, Wong, KM, Ling, MHT. 2022. [[Metabolite Overproduction Potential of Saccharomyces cerevisiae S288C Explored Using Its Genome-Scale Metabolic Model, iMM904.]] EC Microbiology 18(7): 46-51.
 
 [57] [Environment to Intracellular Metabolites Supplementary Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Supplementary%20Materials.pdf) and [Environment to Intracellular Metabolites Simulation Scripts.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Environment%20to%20Intracellular%20Metabolites%20Simulation%20Scripts.zip) (2022)
 
