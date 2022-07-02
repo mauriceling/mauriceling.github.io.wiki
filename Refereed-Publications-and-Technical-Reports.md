@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[110] Sim, BJH, Wong, KM, Ling, MHT. 2022. [[Metabolite Overproduction Potential of Saccharomyces cerevisiae S288C Explored Using Its Genome-Scale Metabolic Model, iMM904.]] C Microbiology 18(7): 46-51.
+
 [109] Maitra, A, Ling, MHT. 2022. [DOSSIER: A Toolkit to Extract Data from Digital Life Simulations Using Dose.](https://github.com/mauriceling/mauriceling.github.io/wiki/DOSSIER-A-Toolkit-to-Extract-Data-from-Digital-Life-Simulations-Using-Dose.) Acta Scientific Computer
 Sciences 4(7): 37-40.
 
