@@ -1,4 +1,4 @@
-**Citation:** Loh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. [[Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes.]] EC Clinical and Medical Case Reports 5(7): 03-09.
+**Citation:** Loh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes. EC Clinical and Medical Case Reports 5(7): 03-09.
 
 Link to [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-05-00582.pdf)].
 
