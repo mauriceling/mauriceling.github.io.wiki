@@ -94,26 +94,32 @@ Nevertheless, please subscribe...
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/emhGfhyJpAs)
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/LGsKthAghf0), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/DN3a811TP-I), 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 3: [Basic Probability Theories, Relative Risk and Odds Ratio](https://youtu.be/74FPxjsVtPs), 4th Edition
 1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/9PbcfnS1PYE)
 1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/Yrj9PEB7n6w), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 3: [Binomial and Normal Distribution using Excel](https://youtu.be/GLz2zocvsgA), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/YsLxMqfCt9I)
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/c3xwT0WWauQ), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/V-RNBfv8llY), 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 4: [Probability Distribution](https://youtu.be/LaMgLbFUjx8), 4th Edition
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/HpoSZGCJg9I)
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/KaeyK7i8Ifs), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 4: [One Sample Hypothesis Testing](https://youtu.be/MS6YiUXur-o), 3rd Edition
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/rPiHCKUIJBs)
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/IDGxU2px22o), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/NC7qZgBGHp0), 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 5: [One Sample Hypothesis Testing](https://youtu.be/MYQdEoWkkjU), 4th Edition
 1. Diploma, Biological Data Analysis, Laboratory 5: [Two Sample Hypothesis Testing](https://youtu.be/DMJeIrRaHt4)
 1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/CZs7_hK5nCM)
 1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/fpeZpmkLTEY), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/EO5B0FjWQzs), 3rd Edition
+1. Diploma, Biological Data Analysis, Tutorial 6: [Two Sample Hypothesis Testing](https://youtu.be/bsVnDtnTmqI), 4th Edition
 1. Diploma, Biological Data Analysis, Tutorial 7: [Confidence Interval](https://youtu.be/EDKBLCZ628Y)
 1. Diploma, Biological Data Analysis, Tutorial 7: [Confidence Interval](https://youtu.be/SJDL-AKMWt0), 2nd Edition
+1. Diploma, Biological Data Analysis, Tutorial 7: [Confidence Interval](https://youtu.be/kAD439rucB4), 3rd Edition
 1. Diploma, Biological Data Analysis, Laboratory 7: [Introduction to R](https://youtu.be/QqxyFvZYx3A)
 1. Diploma, Biological Data Analysis, Tutorial 8: [ANOVA](https://youtu.be/0Doy99HfX5w)
+1. Diploma, Biological Data Analysis, Tutorial 8: [ANOVA](https://youtu.be/MC2Kpe_s_Ag), 2nd Edition
 1. Diploma, Biological Data Analysis, Laboratory 8: [ANOVA](https://youtu.be/X9gRdTc83e0)
 1. Diploma, Biological Data Analysis, Laboratory 8: [ANOVA](https://youtu.be/CcDdZncKqcE), 2nd Edition
 1. Diploma, Biological Data Analysis, Tutorial 9: [Regression](https://youtu.be/mLkrlDzAVuk)
