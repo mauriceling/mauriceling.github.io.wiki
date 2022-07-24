@@ -148,10 +148,13 @@ Nevertheless, please subscribe...
 1. Statistics with R: 2. [Reading Excel Spreadsheet into R](https://youtu.be/UzJfJwmo-n0)
 1. Statistics with R: 3. [Adding Computed Columns](https://youtu.be/XcLs6ot5A4I)
 1. Statistics with R: 4. [Descriptive Statistics](https://youtu.be/R0Tx99ghBFs)
-1. Statistics with R: [Shapiro-Wilk Test for Normality]
-1. Statistics with R: [Fligner-Killeen Test for Homogeneity of Variances]
-1. Statistics with R: [t-test]
-1. Statistics with R: [ANOVA]
+1. Statistics with R: 5. [Shapiro-Wilk Test for Normality](https://youtu.be/Mv0WraYrisU)
+1. Statistics with R: 6. [Fligner-Killeen Test for Homogeneity of Variances](https://youtu.be/zkxsdDzD8bU)
+1. Statistics with R: [t-tests for 2-Sample Means]
+1. Statistics with R: [Mann Whitney U Test]
+1. Statistics with R: [Wilcoxon Signed-Rank Test]
+1. Statistics with R: [1-Way ANOVA for N-Sample Means]
+1. Statistics with R: [Kruskal-Wallis Test]
 1. Statistics with R: [Simple Linear Regression]
 1. Statistics with R: [Multiple Linear Regression]
 
