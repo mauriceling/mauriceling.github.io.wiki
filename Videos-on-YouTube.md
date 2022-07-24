@@ -145,10 +145,11 @@ Nevertheless, please subscribe...
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
 1. Statistics with R: 1. [Introducing the Dataset](https://youtu.be/KlowwV_DAqs)
-1. Statistics with R: [Reading Excel Spreadsheet into R]
-1. Statistics with R: [Descriptive Statistics]
+1. Statistics with R: 2. [Reading Excel Spreadsheet into R](https://youtu.be/UzJfJwmo-n0)
+1. Statistics with R: 3. [Adding Computed Columns](https://youtu.be/XcLs6ot5A4I)
+1. Statistics with R: 4. [Descriptive Statistics](https://youtu.be/R0Tx99ghBFs)
 1. Statistics with R: [Shapiro-Wilk Test for Normality]
-1. Statistics with R: [Bartlett’s Test for Equality of Variances]
+1. Statistics with R: [Fligner-Killeen Test for Homogeneity of Variances]
 1. Statistics with R: [t-test]
 1. Statistics with R: [ANOVA]
 1. Statistics with R: [Simple Linear Regression]
