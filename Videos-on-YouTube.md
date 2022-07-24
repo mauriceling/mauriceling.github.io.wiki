@@ -144,6 +144,7 @@ Nevertheless, please subscribe...
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
+1. Statistics with R: 1. [Introducing the Dataset](https://youtu.be/KlowwV_DAqs)
 1. Statistics with R: [Reading Excel Spreadsheet into R]
 1. Statistics with R: [Descriptive Statistics]
 1. Statistics with R: [Shapiro-Wilk Test for Normality]
