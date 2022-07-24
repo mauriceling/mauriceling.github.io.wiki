@@ -150,9 +150,10 @@ Nevertheless, please subscribe...
 1. Statistics with R: 4. [Descriptive Statistics](https://youtu.be/R0Tx99ghBFs)
 1. Statistics with R: 5. [Shapiro-Wilk Test for Normality](https://youtu.be/Mv0WraYrisU)
 1. Statistics with R: 6. [Fligner-Killeen Test for Homogeneity of Variances](https://youtu.be/zkxsdDzD8bU)
-1. Statistics with R: [t-tests for 2-Sample Means]
-1. Statistics with R: [Mann Whitney U Test]
-1. Statistics with R: [Wilcoxon Signed-Rank Test]
+1. Statistics with R: 7. [t-tests for 2-Sample Means](https://youtu.be/P7wLqTBCr0M)
+1. Statistics with R: 8. [Mann Whitney U Test](https://youtu.be/Y8m-xj1XgPQ)
+1. Statistics with R: 9. [Wilcoxon Signed-Rank Test](https://youtu.be/_y79FncpkF0)
+1. Statistics with R: 10. [Subsetting Data](https://youtu.be/tzlEbag8aSY)
 1. Statistics with R: [1-Way ANOVA for N-Sample Means]
 1. Statistics with R: [Kruskal-Wallis Test]
 1. Statistics with R: [Simple Linear Regression]
