@@ -22,7 +22,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
     * Tools: [[Hypergraph Database Management System (HygDAS)]]
     * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
     * Tools: [Secured Recorder Box (SEREBO)](https://github.com/mauriceling/serebo/wiki)
-    * Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+    * Tools: [Statistics in Python (SiPy)](https://github.com/mauriceling/sipy/wiki)
     * Tools: [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
 * Theme 4: [[Portraits of Science and Education]]
     * [Annotated Publications](https://github.com/mauriceling/life/wiki/Portrait-of-Science-and-Education---Annotated-Publications)
