@@ -6,7 +6,7 @@ List of computational and statistical tools that I am working or had worked on:
 1. [[Hypergraph Database Management System (HygDAS)]]
 1. [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
 1. [Secured Recorder Box (SEREBO)](https://github.com/mauriceling/serebo/wiki)
-1. [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+1. [Statistics in Python (SiPy)](https://github.com/mauriceling/sipy/wiki)
 1. [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
 
 ### Other pages:
@@ -18,5 +18,5 @@ List of computational and statistical tools that I am working or had worked on:
 * Tools: [[Hypergraph Database Management System (HygDAS)]]
 * Tools: [[Mining Biomedical Literature for Molecular Interactions (Muscorian)]]
 * Tools: [Secured Recorder Box (SEREBO)](https://github.com/mauriceling/serebo/wiki)
-* Tools: [Technical (Analysis) and Applied Statistics System (TAPPS)](https://github.com/mauriceling/tapps/wiki)
+* Tools: [Statistics in Python (SiPy)](https://github.com/mauriceling/sipy/wiki)
 * Tools: [A Toolbox for Studying Bacteria, Archaea, and Complex Taxons (Bactome)](https://github.com/mauriceling/bactome/wiki)
