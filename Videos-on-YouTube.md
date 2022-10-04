@@ -144,6 +144,7 @@ Nevertheless, please subscribe...
 1. Concept: [ANOVA is regression](https://youtu.be/ZgcH2GsXlOI)
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
+1. Diploma, Statistics for Applied Sciences, Topic 1: [Present the Distribution of a Given Set of Data in Various Ways](https://youtu.be/63EweH8ohxI)
 1. Statistics with R: 1. [Introducing the Dataset](https://youtu.be/KlowwV_DAqs)
 1. Statistics with R: 2. [Reading Excel Spreadsheet into R](https://youtu.be/UzJfJwmo-n0)
 1. Statistics with R: 3. [Adding Computed Columns](https://youtu.be/XcLs6ot5A4I)
