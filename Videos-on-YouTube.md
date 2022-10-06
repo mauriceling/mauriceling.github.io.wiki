@@ -145,7 +145,7 @@ Nevertheless, please subscribe...
 1. Concept: [Relationship Between Standard Deviation and Regression](https://youtu.be/Gecsrvtxn_g)
 1. Excel: [Common Statistical Methods Using Excel](https://youtu.be/Oz_OtfbveTk)
 1. Diploma, Statistics for Applied Sciences, Topic 1: [Present the Distribution of a Given Set of Data in Various Ways](https://youtu.be/63EweH8ohxI)
-1. Diploma, Statistics for Applied Sciences, Topic 2: [Determine Whether a Given Data Set is Normally Distributed]
+1. Diploma, Statistics for Applied Sciences, Topic 2: [Determine Whether a Given Data Set is Normally Distributed](https://youtu.be/qWJtSBpBSs0)
 1. Diploma, Statistics for Applied Sciences, Topic 3: [Solve Problems Using Linear Regression Method]
 1. Diploma, Statistics for Applied Sciences, Topic 4: [Apply the Appropriate Parametric Tests on Normally Distributed Data Sets]
 1. Diploma, Statistics for Applied Sciences, Topic 5: [Apply the Appropriate Nonparametric Tests on Normally Distributed Data Sets]
