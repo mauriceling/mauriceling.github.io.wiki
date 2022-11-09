@@ -161,10 +161,11 @@ Nevertheless, please subscribe...
 1. Statistics with R: 8. [Mann Whitney U Test](https://youtu.be/Y8m-xj1XgPQ)
 1. Statistics with R: 9. [Wilcoxon Signed-Rank Test](https://youtu.be/_y79FncpkF0)
 1. Statistics with R: 10. [Subsetting Data](https://youtu.be/tzlEbag8aSY)
+1. Statistics with R: 11. [Simple Linear Regression](https://youtu.be/1HmvcOd7ojw)
+1. Statistics with R: 12. [Multiple Linear Regression](https://youtu.be/YPbdMWst_eo)
 1. Statistics with R: [1-Way ANOVA for N-Sample Means]
 1. Statistics with R: [Kruskal-Wallis Test]
-1. Statistics with R: [Simple Linear Regression]
-1. Statistics with R: [Multiple Linear Regression]
+
 
 ## Video Series: Science Related
 1. Bachelors, Practical Skills, Lecture 1: [Scientific Communication (Part 1 of 2)](https://youtu.be/3VM3yMFs0FU)
