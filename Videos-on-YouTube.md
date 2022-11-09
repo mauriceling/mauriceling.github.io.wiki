@@ -147,7 +147,7 @@ Nevertheless, please subscribe...
 1. Diploma, Statistics for Applied Sciences, Topic 1: [Present the Distribution of a Given Set of Data in Various Ways](https://youtu.be/63EweH8ohxI)
 1. Diploma, Statistics for Applied Sciences, Topic 2: [Determine Whether a Given Data Set is Normally Distributed](https://youtu.be/qWJtSBpBSs0)
 1. Diploma, Statistics for Applied Sciences, Topic 3: [Solve Problems Using Linear Regression Method](https://youtu.be/TMs1IkM_2Sw)
-1. Diploma, Statistics for Applied Sciences, Topic 4: [Apply the Appropriate Parametric Tests on Normally Distributed Data Sets]
+1. Diploma, Statistics for Applied Sciences, Topic 4: [Apply the Appropriate Parametric Tests on Normally Distributed Data Sets](https://youtu.be/Vbe72FMNHa4)
 1. Diploma, Statistics for Applied Sciences, Topic 5: [Apply the Appropriate Nonparametric Tests on Normally Distributed Data Sets]
 1. Diploma, Statistics for Applied Sciences, Topic 6: [Perform the Goodness-of-Fit Test to Appropriate Scenarios]
 1. Diploma, Statistics for Applied Sciences, Topic 7: [Apply Randomization Methods to Appropriate Scenarios]
