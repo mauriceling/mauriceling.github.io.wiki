@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[112] Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. [[Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library.]] Acta Scientific Computer Sciences 4(12): 13-22.
+
 [111] Loh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. [[Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes.]] EC Clinical and Medical Case Reports 5(7): 03-09.
 
 [110] Sim, BJH, Wong, KM, Ling, MHT. 2022. [[Metabolite Overproduction Potential of Saccharomyces cerevisiae S288C Explored Using Its Genome-Scale Metabolic Model, iMM904.]] EC Microbiology 18(7): 46-51.
