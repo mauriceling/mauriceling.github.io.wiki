@@ -2,6 +2,8 @@
 
 [60] [brainopy_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip)
 
+> Data set for Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. [[Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library.]] Acta Scientific Computer Sciences 4(12): 13-22.
+
 [59] [Nucleotide and Peptide Phylogenetic Trees.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Nucleotide%20and%20Peptide%20Phylogenetic%20Trees.xlsx) (2022)
 
 > Data set for oh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. [[Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes.]] EC Clinical and Medical Case Reports 5(7): 03-09.
