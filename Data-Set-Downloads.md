@@ -1,6 +1,6 @@
 [61] [ChemBot_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChemBot_1.zip)
 
-[60] [brainopy_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip)
+[60] [brainopy_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip) (2022)
 
 > Data set for Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. [Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library.](https://github.com/mauriceling/mauriceling.github.io/wiki/Brainopy-A-Biologically-Relevant-SQLite-Based-Artificial-Neural-Network-Library.) Acta Scientific Computer Sciences 4(12): 13-22.
 
