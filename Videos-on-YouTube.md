@@ -163,7 +163,9 @@ Nevertheless, please subscribe...
 1. Statistics with R: 10. [Subsetting Data](https://youtu.be/tzlEbag8aSY)
 1. Statistics with R: 11. [Simple Linear Regression](https://youtu.be/1HmvcOd7ojw)
 1. Statistics with R: 12. [Multiple Linear Regression](https://youtu.be/YPbdMWst_eo)
-1. Statistics with R: [1-Way ANOVA for N-Sample Means]
+1. Statistics with R: 13. [1-Way ANOVA for N-Sample Means](https://youtu.be/S-3wPyb2rdM)
+1. Statistics with R: 14. [2-Way ANOVA for N-Sample Means](https://youtu.be/YTIEoBtZ8Qs)
+1. Statistics with R: 15. [N-Way ANOVA for M-Sample Means](https://youtu.be/ZOzkzeUv3Y0)
 1. Statistics with R: [Kruskal-Wallis Test]
 
 
