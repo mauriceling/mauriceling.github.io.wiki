@@ -1,7 +1,7 @@
 **Citation:** Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library. Acta Scientific Computer Sciences 4(12): 13-22.
 
-Link to [[PDF]()].
+Link to [[PDF](https://www.actascientific.com/ASCS/pdf/ASCS-04-0356.pdf)].
 
-Here is the permanent [[PDF]()], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip)] links to my archive.
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B112%5D%20Brainopy.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip)] links to my archive.
 
 Artificial neural network (ANN) is a computing system inspired by biological neural networks but recently, there is a move towards studying biological neural networks using neuronal simulations. Hence, ANN can be a tool to study biological neural networks. However, most ANN libraries only cater to one signal (equivalent to one neurotransmitter) and generally requires neurons to be organized into layers, which may not have direct biological equivalence. Here, we present Brainopy as a biologically relevant Python-based ANN library as it enables multiple neurotransmitters and allow each neuron to connect to any other neurons. The constructed neural network is persisted as an SQLite database file. Despite focusing on biological relevancy over computational efficiency, we built and simulated neural networks of up to 15000 neurons (within the neuronal complexity of _Caenorhabditis elegans_, a well-studied organism in neuroscience) using a retail laptop.
