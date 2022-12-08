@@ -9,7 +9,7 @@ The allowable deductions are:
 * <b>Publication cost.</b> Any cost related to publications can be deducted.
 * <b>Bringing forward of unused deductions.</b> 25% of unused deductions can be brought forward to the following years. This is in concordance to how company losses can be brought forward to negate profits in subsequent years for tax computation.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$1609</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$1158</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -158,18 +158,30 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 |-
 | 2021: Student project, Temasek Polytechnic (SG): GSM to KM converter
 | $8000
-| 
-| $8000
-| $167660
+| $25000  (1 manuscript in 2021 [102])
+| ($4250)
+| $155410
 |-
 | 2021: Student project, Temasek Polytechnic (SG): eDNA
 | $12000
-| 
-| $12000
-| $179660
+| $25000  (1 manuscript in 2021 [102])
+| ($3250)
+| $152160
+|-
+| 2022: 5 Honours Year Projects, Northumbria University (UK)
+| $4500
+| $25000  (1 manuscript in 2021 [111])
+| ($5125)
+| $147035
+|-
+| 2022: Student project, Temasek Polytechnic (SG): Python Statistics GUI
+| $5000
+| $25000  (1 manuscript in 2021 [112])
+| ($5000)
+| $142035
 |}
 
-Number of manuscripts equivalents = <b>111.7</b> comprising of 
+Number of manuscripts equivalents = <b>122.7</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -177,8 +189,8 @@ Number of manuscripts equivalents = <b>111.7</b> comprising of
 ! Manuscript Equivalents
 |-
 | Peer-reviewed manuscripts
-| 101
-| 101
+| 112
+| 112
 |-
 | Books (monographs and collections)
 | 5
@@ -193,8 +205,8 @@ Number of manuscripts equivalents = <b>111.7</b> comprising of
 | 4.1
 |-
 | Total:
-| 159
-| 111.7
+| 170
+| 122.7
 |}
 
-<b>My gross grant amount of <u>$579680</u> (before any of my listed deductions) divided by <u>111.7</u> manuscript equivalents still put me at <u>$5190</u> per manuscript equivalent.</b>
+<b>My gross grant amount of <u>$589180</u> (before any of my listed deductions) divided by <u>122.7</u> manuscript equivalents still put me at <u>$4802</u> per manuscript equivalent.</b>
