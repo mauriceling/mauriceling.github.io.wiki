@@ -60,7 +60,7 @@
 
 [46] [Statistics_in_Publications.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Statistics_in_Publications.xlsx) (2021)
 
-> Data set for Kim, KD, Chua, SCH, Ling, MHT. 2021. [[Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.]] Acta Scientific Nutritional Health 5(3): 06-12.
+> Data set for Kim, KD, Chua, SCH, Ling, MHT. 2021. [Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central.](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-VII-Statistical-Methods-Used-in-1081-Papers-Published-in-Year-2020-Across-12-Life-Science-Journals-Under-BioMed-Central.) Acta Scientific Nutritional Health 5(3): 06-12.
 
 [45] [UniKin1_to_ecoJC20.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin1_to_ecoJC20.zip) (2021)
 
@@ -88,11 +88,11 @@
 
 [39] [AdvanceSynToolkit.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/AdvanceSynToolkit.zip) (2020)
 
-> Data set for Ling MHT. 2020. [[AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.]] MOJ Proteomics & Bioinformatics 9(4):83‒86.
+> Data set for Ling MHT. 2020. [AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.](https://github.com/mauriceling/mauriceling.github.io/wiki/AdvanceSyn-Toolkit-An-Open-Source-Suite-for-Model-Development-and-Analysis-in-Biological-Engineering.) MOJ Proteomics & Bioinformatics 9(4):83‒86.
 
 [38] [UniKin1.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/UniKin1.zip) (2020)
 
-> Data set for Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.]] Acta Scientific Microbiology 3(10): 04-08.
+> Data set for Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.](https://github.com/mauriceling/mauriceling.github.io/wiki/UniKin1-A-Universal,-Non-Species-Specific-Whole-Cell-Kinetic-Model.) Acta Scientific Microbiology 3(10): 04-08.
 
 [37] [DiprotodontiaMitochondria.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/DiprotodontiaMitochondria.zip) (2020)
 
@@ -100,7 +100,7 @@
 
 [36] [GeneticDriftA.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/GeneticDriftA.zip) (2020)
 
-> Data set for Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [[A Simulation Study on the Effects of Founding Population Size and Number of Alleles Per Locus on the Observed Population Genetic Profile: Implications to Broodstock Management.]] EC Veterinary Science 5(8): 176-180.
+> Data set for Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Murthy, MV, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [A Simulation Study on the Effects of Founding Population Size and Number of Alleles Per Locus on the Observed Population Genetic Profile: Implications to Broodstock Management.](https://github.com/mauriceling/mauriceling.github.io/wiki/A-Simulation-Study-on-the-Effects-of-Founding-Population-Size-and-Number-of-Alleles-Per-Locus-on-the-Observed-Population-Genetic-Profile-Implications-to-Broodstock-Management.) EC Veterinary Science 5(8): 176-180.
 
 [35] [CorePseudomonas.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/CorePseudomonas.zip) (2020)
 
@@ -108,7 +108,7 @@
 
 [34] [ECO_PutativeBetaLactamases.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/ECO_PutativeBetaLactamases.zip) (2020)
 
-> Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [[One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.]] EC Microbiology 16(8): 73-79.
+> Gunalan, K, Wong, CQL, Neo, MPY, Ling, MHT. 2020. [One Percent of Escherichia coli O157:H7 Peptides May Contain Putative Beta-Lactamase Activity.](https://github.com/mauriceling/mauriceling.github.io/wiki/One-Percent-of-Escherichia-coli-O157-H7-Peptides-May-Contain-Putative-Beta-Lactamase-Activity.) EC Microbiology 16(8): 73-79.
 
 [33] [RandomORF.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/RandomORF.zip) (2020)
 > Data set for Neo, CY, Ling, MHT. 2020. [[Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.]] EC Microbiology 16(7): 72-78.
@@ -141,22 +141,22 @@
 > Data set for Lim, JX, Ling, MHT. 2019. [[Gene Ontology and KEGG Orthology Mappings for 10 Strains of Pseudomonas stutzeri.]] EC Proteomics and Bioinformatics 3(1): 12-18.
 
 [23] [COPADS-IV.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-IV.xlsx) (2015)
-> Data set for Ling, MHT. 2016. [[COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.]] Advances in Computer Science: an international journal 5(3): 5-11.
+> Data set for Ling, MHT. 2016. [COPADS IV: Fixed Time-Step ODE Solvers for a System of Equations Implemented as a Set of Python Functions.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-IV-Fixed-Time-Step-ODE-Solvers-for-a-System-of-Equations-Implemented-as-a-Set-of-Python-Functions.) Advances in Computer Science: an international journal 5(3): 5-11.
 
 [22] [resistance_gc_cost.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/resistance_gc_cost.xlsx) (2015)
-> Data set for Castillo, CFG, Chay ZE, Ling, MHT. 2015. [[Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.]] MOJ Proteomics & Bioinformatics 2(2): 00039.
+> Data set for Castillo, CFG, Chay ZE, Ling, MHT. 2015. [Resistance Maintained in Digital Organisms Despite Guanine/Cytosine-Based Fitness Cost and Extended De-Selection: Implications to Microbial Antibiotics Resistance.](https://github.com/mauriceling/mauriceling.github.io/wiki/Resistant-Traits-in-Digital-Organisms-Do-Not-Revert-Preselection-Status-despite-Extended-Deselection-Implications-to-Microbial-Antibiotics-Resistance.) MOJ Proteomics & Bioinformatics 2(2): 00039.
 
 [21] [resistance_no_cost.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/resistance_no_cost.xlsx) (2014)
 > Data set for Castillo, CFG, Ling, MHT. 2014. [[Resistant Traits in Digital Organisms Do Not Revert Preselection Status despite Extended Deselection: Implications to Microbial Antibiotics Resistance.]] BioMed Research International 2014, Article ID 648389.
 
 [20] [migration_heterozygosity.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/migration_heterozygosity.zip) (2014)
-> Data set for Castillo, CFG, Ling, MHT. 2014. [[Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.]] Advances in Computer Science: an International Journal 3(1): 44-50.
+> Data set for Castillo, CFG, Ling, MHT. 2014. [Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution.](https://github.com/mauriceling/mauriceling.github.io/wiki/Digital-Organism-Simulation-Environment-(DOSE)-A-Library-for-Ecologically-Based-In-Silico-Experimental-Evolution.) Advances in Computer Science: an International Journal 3(1): 44-50.
 
 [19] [OLIVER_1.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/OLIVER_1.zip) (2014)
 > Executable for OLIgonucleotide Variable Expression Ranker (OLIVER) version 1 - Chan, OYW, Keng, BMH, Ling, MHT. 2014. [[Correlation and Variation Based Method for Reference Genes Identification from Large Datasets.]] Electronic Physician 6(1): 719-727. The codes are incorporated into Bactome source code repository.
 
 [18] [COPADS-III.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-III.zip) (2013)
-> Source codes and test codes for Chen, KFQ, Ling, MHT. 2013. [[COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.]] The Python Papers Source Codes 5:2. These codes are also found in COPADS source code repository.
+> Source codes and test codes for Chen, KFQ, Ling, MHT. 2013. [COPADS III (Compendium of Distributions II): Cauchy, Cosine, Exponential, Hypergeometric, Logarithmic, Semicircular, Triangular, and Weibull.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-III-(Compendium-of-Distributions-II)-Cauchy,-Cosine,-Exponential,-Hypergeometric,-Logarithmic,-Semicircular,-Triangular,-and-Weibull.) The Python Papers Source Codes 5:2. These codes are also found in COPADS source code repository.
 
 [17] [Spermophilus-Liver-Datasets.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Spermophilus-Liver-Datasets.xlsx) (2013)
 > Data set for Keng, BMH, Chan, OYW, Heng, SSJ, Ling, MHT. 2013. [[Transcriptome Analysis of Spermophilus lateralis and Spermophilus tridecemlineatus Liver Does Not Suggest the Presence of Spermophilus-liver-specific Reference Genes.]] ISRN Bioinformatics 2013, Article ID 361321.
@@ -177,10 +177,10 @@
 > Tobacco gene index, release 1 to 7 (from DFCI Gene Indices) and used in Ling, MHT, Rabara, RC, Tripathi, P, Rushton, PJ, Ge, X. 2013. [[Extending MapMan Ontology to Tobacco for Visualization of Gene Expression.]] Dataset Papers in Biology 2013, Article ID 706465.
 
 [11] [ragaraja-1.0.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ragaraja-1.0.zip) (2012)
-> Source codes and test codes for Ling, MHT. 2012. [[Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).]] The Python Papers Source Codes 4: 2. Ragaraja is the core of DOSE as described in Ling, MHT. 2012. [[An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy.]] The Python Papers 7: 5. These codes are also found in COPADS source code repository.
+> Source codes and test codes for Ling, MHT. 2012. [Ragaraja 1.0: The Genome Interpreter of Digital Organism Simulation Environment (DOSE).](https://github.com/mauriceling/mauriceling.github.io/wiki/Ragaraja-1.0-The-Genome-Interpreter-of-Digital-Organism-Simulation-Environment-(DOSE).) The Python Papers Source Codes 4: 2. Ragaraja is the core of DOSE as described in Ling, MHT. 2012. [[An Artificial Life Simulation Library Based on Genetic Algorithm, 3-Character Genetic Code and Biological Hierarchy.]] The Python Papers 7: 5. These codes are also found in COPADS source code repository.
 
 [10] [Bactome-II.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Bactome-II.zip) (2011)
-> Source codes for analyzing Gene Ontology over-representation: Ling, MHT. 2011. [[Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.]] The Python Papers Source Codes 3: 3. These codes are also found in Bactome source code repository.
+> Source codes for analyzing Gene Ontology over-representation: Ling, MHT. 2011. [Bactome II: Analyzing Gene List for Gene Ontology Over-Representation.](https://github.com/mauriceling/mauriceling.github.io/wiki/Bactome-II-Analyzing-Gene-List-for-Gene-Ontology-Over-Representation.) The Python Papers Source Codes 3: 3. These codes are also found in Bactome source code repository.
 
 [9] [common_refgene_finder.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/common_refgene_finder.zip)
 > Excel templates for common reference/invariant genes finder - BestKeeper, geNorm, NormFinder.
@@ -189,23 +189,23 @@
 > Source codes and test codes for Lim, JZR, Aw, ZQ, Goh, DJW, How, JA, Low, SXZ, Loo, BZL, Ling, MHT. 2010. [[A genetic algorithm framework grounded in biology.]] The Python Papers Source Codes 2: 6. These codes are also found in COPADS source code repository.
 
 [7] [COPADS-II.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-II.zip) (2010)
-> Source codes and test codes for Chay, ZE, Ling, MHT. 2010. [[COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 2:3. These codes are also found in COPADS source code repository.
+> Source codes and test codes for Chay, ZE, Ling, MHT. 2010. [COPADS, II: Chi-Square test, F-Test and t-Test Routines from Gopal Kanji's 100 Statistical Tests.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS,-II-Chi-Square-test,-F-Test-and-t-Test-Routines-from-Gopal-Kanji's-100-Statistical-Tests.) The Python Papers Source Codes 2:3. These codes are also found in COPADS source code repository.
 
 [6] [Russel-Rao-RFLP.xlsx](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Russel-Rao-RFLP.xlsx) (2010)
 > Data set for Chay, ZE, Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Russel and Rao Coefficient is a Suitable Substitute for Dice Coefficient in Studying Restriction Mapped Genetic Distances of Escherichia coli.]] Computational and Mathematical Biology 1:1.
 
 [5] [COPADS-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/COPADS-I.zip) (2010)
-> Source codes and test codes for 35 distance measures (Jaccard, Dice, Sokal and Michener, Matching, Anderberg, Ochiai, Ochiai 2, First Kulcsynski, Second Kulcsynski, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Sokal and Sneath 2, Sokal and Sneath 3, Buser, Fossum, Yule Q, Yule Y, McConnaughey, Stiles, Pearson, Dennis, Gower and Legendre, Tulloss, Hamming, Euclidean, Minkowski, Manhattan, Canberra, Complement Bray and Curtis, Cosine, Tanimoto): Ling, MHT. 2010. [[COPADS, I: Distances Measures between Two Lists or Sets.]] The Python Papers Source Codes 2:2. These codes are also found in COPADS source code repository.
+> Source codes and test codes for 35 distance measures (Jaccard, Dice, Sokal and Michener, Matching, Anderberg, Ochiai, Ochiai 2, First Kulcsynski, Second Kulcsynski, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Sokal and Sneath 2, Sokal and Sneath 3, Buser, Fossum, Yule Q, Yule Y, McConnaughey, Stiles, Pearson, Dennis, Gower and Legendre, Tulloss, Hamming, Euclidean, Minkowski, Manhattan, Canberra, Complement Bray and Curtis, Cosine, Tanimoto): Ling, MHT. 2010. [COPADS, I: Distances Measures between Two Lists or Sets.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS,-I-Distances-Measures-between-Two-Lists-or-Sets.) The Python Papers Source Codes 2:2. These codes are also found in COPADS source code repository.
 
 [4] [Bactome-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Bactome-I.zip) (2010)
-> Source codes for analysis of DNA fingerprints (find suitable primers for PCR-based DNA fingerprinting given a known genome, determine restriction digestion profile, and analyse the resulting DNA fingerprint features as migration distance of the bands in gel electrophoresis): Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [[Bactome, I: Python in DNA Fingerprinting.]] In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 6. These codes are also found in Bactome source code repository.
+> Source codes for analysis of DNA fingerprints (find suitable primers for PCR-based DNA fingerprinting given a known genome, determine restriction digestion profile, and analyse the resulting DNA fingerprint features as migration distance of the bands in gel electrophoresis): Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. [Bactome, I: Python in DNA Fingerprinting.](https://github.com/mauriceling/mauriceling.github.io/wiki/Bactome,-I-Python-in-DNA-Fingerprinting.) In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3): 6. These codes are also found in Bactome source code repository.
 
 [3] [ZTest.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/ZTest.zip) (2009)
 > Source codes and test codes for Ling, MHT. 2009. [[Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests.]] The Python Papers Source Codes 1:5. These codes are also found in COPADS source code repository.
 
 [2] [Distributions-I.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/Distributions-I.zip) (2009)
-> Source codes and test codes for Ling, MHT. 2009. [[Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform.]] The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
+> Source codes and test codes for Ling, MHT. 2009. [Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform.](https://github.com/mauriceling/mauriceling.github.io/wiki/Compendium-of-Distributions,-I-Beta,-Binomial,-Chi-Square,-F,-Gamma,-Geometric,-Poisson,-Student's-t,-and-Uniform.) The Python Papers Source Codes 1:4. These codes are also found in COPADS source code repository.
 
 [1] [IB-DWB.zip](https://github.com/mauriceling/mauriceling_portfolio/raw/master/datasets/IB-DWB.zip) (2003)
-> Source codes and documentation for Ling, MHT and So, CW. 2003. [[Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB).]] In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
+> Source codes and documentation for Ling, MHT and So, CW. 2003. [Architecture of an Open-Sourced, Extensible Data Warehouse Builder: InterBase 6 Data Warehouse Builder (IB-DWB).](https://github.com/mauriceling/mauriceling.github.io/wiki/Architecture-of-an-Open-Sourced,-Extensible-Data-Warehouse-Builder-InterBase-6-Data-Warehouse-Builder-(IB-DWB).) In Rubinstein, B. I. P., Chan, N. & Kshetrapalapuram, K. K. (Eds.), Proceedings of the First Australian Undergraduate Students' Computing Conference. (pp. 40-45).
 
