@@ -6,7 +6,7 @@
 
 [61] [Admixture_Populations.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Admixture_Populations.zip) (2023)
 
-> Data set for Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT Ling. 2023. [[Novel Populations from Simulated Admixed Populations]]. Medicon Medical Sciences 4(1): 9-15.
+> Data set for Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT. 2023. [[Novel Populations from Simulated Admixed Populations]]. Medicon Medical Sciences 4(1): 9-15.
 
 [60] [brainopy_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/brainopy_1.zip) (2022)
 
