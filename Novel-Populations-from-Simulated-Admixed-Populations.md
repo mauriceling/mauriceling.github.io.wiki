@@ -1,0 +1,8 @@
+**Citation:** Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT Ling. 2023. Novel Populations from Simulated Admixed Populations. Medicon Medical Sciences 4(1): 9-15.
+
+Link to [[PDF](https://doi.org/10.55162/MCMS.04.090)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B113%5D%20Admixture%20Populations.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Admixture_Populations.zip)] links to my archive.
+
+Admixtures of two relatively distinct populations; as a result of clashing, mixing, and merging; can drastically affect its population genetics. Studies have suggested that admixed populations are instrumental in establishing novel populations. Computer simulations is a common method to study population admixtures. Although it is plausible to study the emergence of novel populations from simulated admixed populations, studies in this area have been sparse. Here, we attempt to demonstrate the emergence of novel populations from admixed populations using simulation. Our results show that all admixed populations
+have the potential to result in the emergence of novel populations despite large majority (up to 90%) of one of the two source populations. The null hypothesis of no significant allelic changes can be rejected with a p-value of 5.3E-05. Therefore, our simulation study supports current studies suggesting that admixed populations are instrumental in establishing novel populations.
