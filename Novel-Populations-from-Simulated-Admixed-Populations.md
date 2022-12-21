@@ -1,4 +1,4 @@
-**Citation:** Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT Ling. 2023. Novel Populations from Simulated Admixed Populations. Medicon Medical Sciences 4(1): 9-15.
+**Citation:** Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT. 2023. Novel Populations from Simulated Admixed Populations. Medicon Medical Sciences 4(1): 9-15.
 
 Link to [[PDF](https://doi.org/10.55162/MCMS.04.090)].
 
