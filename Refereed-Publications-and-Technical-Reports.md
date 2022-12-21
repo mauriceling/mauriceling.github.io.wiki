@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[113] Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT Ling. 2023. [[Novel Populations from Simulated Admixed Populations]]. Medicon Medical Sciences 4(1): 9-15.
+
 [112] Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. [Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library.](https://github.com/mauriceling/mauriceling.github.io/wiki/Brainopy-A-Biologically-Relevant-SQLite-Based-Artificial-Neural-Network-Library.) Acta Scientific Computer Sciences 4(12): 13-22.
 
 [111] Loh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. [[Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes.]] EC Clinical and Medical Case Reports 5(7): 03-09.
