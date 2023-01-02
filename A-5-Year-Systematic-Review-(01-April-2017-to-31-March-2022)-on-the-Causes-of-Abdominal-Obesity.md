@@ -1,0 +1,7 @@
+**Citation:** Ng, ASY, Azan, NK, Samsudi, F, Mazlan, MR, Loh, YK, Ling, MHT. 2023. A 5-Year Systematic Review (01 April 2017 to 31 March 2022) on the Causes of Abdominal Obesity. EC Clinical and Medical Case Reports 6(1): 90-110.
+
+Link to [[PDF](https://ecronicon.org/assets/eccmc/pdf/ECCMC-06-00697.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B113%5D%20Admixture%20Populations.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Causes_of_Abdominal_Obesity.xlsx)] links to my archive.
+
+Abdominal obesity (AO) is a global public health concern with few reviews on the underlying causes. Here, we conduct a systematic review on the causes of AO using publications indexed in PubMed from April 1, 2017, to March 31, 2022. 46 out of 199 (23%) articles were included, revealing 10 themes of causes; namely, (a) age, gender, socioeconomic, and genetic / biological determinants, (b) nutritional intake, (c) lifestyle habits, (d) mental and cognitive disorders, (e) smoking, (f) gastrointestinal microbiota, (g) alcohol consumption, (h) rural regions, (i) non-alcoholic fatty liver disease, and (j) noise pollution.
