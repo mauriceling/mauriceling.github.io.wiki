@@ -1,6 +1,6 @@
 **Citation:** Ng, ASY, Azan, NK, Samsudi, F, Mazlan, MR, Loh, YK, Ling, MHT. 2023. A 5-Year Systematic Review (01 April 2017 to 31 March 2022) on the Causes of Abdominal Obesity. EC Clinical and Medical Case Reports 6(1): 90-110.
 
-Link to [[PDF](https://ecronicon.org/assets/eccmc/pdf/ECCMC-06-00697.pdf)].
+Link to [[abstract](https://ecronicon.org/eccmc/a-5-year-systematic-review-01-april-2017-to-31-march-2022-on-the-causes-of-abdominal-obesity)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B114%5D%20Causes%20of%20Abdominal%20Obesity.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Causes_of_Abdominal_Obesity.xlsx)] links to my archive.
 
