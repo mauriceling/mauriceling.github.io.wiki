@@ -8,6 +8,7 @@ Treat this as a compilation of poems I penned if you will for I am not intereste
 
 The only aspect of my life that I will not focused on is the six years I had in Melbourne when I pursued my undergraduate and graduate studies. That stage of my life is so important and yet focused and concise to me that it is a separate autobiography on its own: Ling, MHT. 2013. [Six Years of Melbourne: July 2002 to April 2008](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd.pdf). ISBN 978-1-304-41694-0.
 
+1. [[禅莲静榭]]. January 02, 2023.
 1. [[Black Aromatic Coffee]]. January 02, 2023.
 1. [[静思]]. January 02, 2023.
 1. [[Grounding Myself]]. January 01, 2023.
