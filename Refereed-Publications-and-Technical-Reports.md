@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[114] Ng, ASY, Azan, NK, Samsudi, F, Mazlan, MR, Loh, YK, Ling, MHT. 2023. [[A 5-Year Systematic Review (01 April 2017 to 31 March 2022) on the Causes of Abdominal Obesity]]. EC Clinical and Medical Case Reports 6(1): 90-110.
+
 [113] Naing, SY, Thia, EWJ, Roh, D, Chew, C, Tun, SK, Wai, MK, Ling, MHT. 2023. [[Novel Populations from Simulated Admixed Populations]]. Medicon Medical Sciences 4(1): 9-15.
 
 [112] Tan, JZH, Tan, NTF Tan, Ling, MHT. 2022. [Brainopy: A Biologically Relevant SQLite-Based Artificial Neural Network Library.](https://github.com/mauriceling/mauriceling.github.io/wiki/Brainopy-A-Biologically-Relevant-SQLite-Based-Artificial-Neural-Network-Library.) Acta Scientific Computer Sciences 4(12): 13-22.
