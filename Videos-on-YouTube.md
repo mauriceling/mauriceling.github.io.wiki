@@ -150,7 +150,7 @@ Nevertheless, please subscribe...
 1. Diploma, Statistics for Applied Sciences, Topic 4: [Apply the Appropriate Parametric Tests on Normally Distributed Data Sets](https://youtu.be/Vbe72FMNHa4)
 1. Diploma, Statistics for Applied Sciences, Topic 5: [Apply the Appropriate Nonparametric Tests on Non-Normally Distributed Data Sets](https://youtu.be/8F28WfI31PY)
 1. Diploma, Statistics for Applied Sciences, Topic 6: [Perform the Goodness-of-Fit Test to Appropriate Scenarios](https://youtu.be/ltdbQ1XcJ6E)
-1. Diploma, Statistics for Applied Sciences, Topic 7: [Apply Randomization Methods to Appropriate Scenarios](https://youtu.be/zsbo5Ettizs)
+1. Diploma, Statistics for Applied Sciences, Topic 7: [Apply Randomization Methods to Appropriate Scenarios](https://youtu.be/flF6nIXEP_8)
 1. Statistics with R: 1. [Introducing the Dataset](https://youtu.be/KlowwV_DAqs)
 1. Statistics with R: 2. [Reading Excel Spreadsheet into R](https://youtu.be/UzJfJwmo-n0)
 1. Statistics with R: 3. [Adding Computed Columns](https://youtu.be/XcLs6ot5A4I)
