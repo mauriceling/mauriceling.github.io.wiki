@@ -1,6 +1,6 @@
 **Citation:** Ling, MHT, Musttakim, S, Lau, PN. 2023. Development of a Basic Chemistry Conversational Corpus. Acta Scientific Nutritional Health 7(2): 48-54.
 
-Link to [[abstract](https://www.actascientific.com/ASNH/ASNH-07-1187.php)].
+Link to [[abstract](https://www.actascientific.com/ASNH/ASNH-07-1187.php)], and [[video](https://youtu.be/tEJVRFphtLE)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B116%5D%20ChemBot_1.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChemBot_1.zip)] links to my archive.
 
