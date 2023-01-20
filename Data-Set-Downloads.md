@@ -2,6 +2,8 @@
 
 [64] [ChemBot_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChemBot_1.zip) (2023)
 
+> Data set for Ling, MHT, Musttakim, S, Lau, PN. 2023. [Development of a Basic Chemistry Conversational Corpus](https://github.com/mauriceling/mauriceling.github.io/wiki/Development-of-a-Basic-Chemistry-Conversational-Corpus). Acta Scientific Nutritional Health 7(2): 48-54.
+
 [63] [MD_Preventing_AD.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/MD_Preventing_AD.xlsx) (2023)
 
 [62] [Causes_of_Abdominal_Obesity.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Causes_of_Abdominal_Obesity.xlsx) (2023)
