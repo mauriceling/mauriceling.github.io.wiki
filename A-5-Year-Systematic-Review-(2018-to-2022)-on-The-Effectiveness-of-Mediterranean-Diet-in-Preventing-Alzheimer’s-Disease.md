@@ -1,6 +1,6 @@
 **Citation:** Azan, NK, Ng, ASY, Samsudi, F, Mazlan, MR, Loh, YK, Ling, MHT. 2023. A 5-Year Systematic Review (2018 to 2022) on The Effectiveness of Mediterranean Diet in Preventing Alzheimer’s Disease. Acta Scientific Nutritional Health 7(2): 79-90.
 
-Link to [[abstract]()].
+Link to [[abstract](https://www.actascientific.com/ASNH/ASNH-07-1193.php)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B115%5D%20Mediterranean%20Diet%20in%20Preventing%20Alzheimer%E2%80%99s%20disease.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/MD_Preventing_AD.xlsx)] links to my archive.
 
