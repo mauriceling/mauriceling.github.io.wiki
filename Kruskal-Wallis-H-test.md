@@ -11,8 +11,8 @@
 >>> X2 = [3.82, 8.26, 5.99, 3.81, 1.07, 5.06, 5.66, 4.47]
 >>> X3 = [8.46, 7.46, 4.48, 1.41, 3.16, 1.77, 5.33, 6.61]
 >>> result = stats.kruskal(X1, X2, X3)
->>> print("statistic = %.3f" % result.statistic)
-statistic = 0.155
+>>> print("H = %.3f" % result.statistic)
+H = 0.155
 >>> print("p-value = %.3f" % result.pvalue)
 p-value = 0.925
 ```
