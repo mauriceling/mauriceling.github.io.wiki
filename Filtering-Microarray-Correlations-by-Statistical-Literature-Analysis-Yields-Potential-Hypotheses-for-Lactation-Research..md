@@ -1,6 +1,6 @@
 **Citations:** Ling, MHT, Lefevre, C, Nicholas, KR. 2008. Filtering Microarray Correlations by Statistical Literature Analysis Yields Potential Hypotheses for Lactation Research. The Python Papers 3(3): 4.
 
-Link to [[Abstract](http://ojs.pythonpapers.org/index.php/tpp/article/view/62)] and [[PDF](http://ojs.pythonpapers.org/index.php/tpp/article/view/62)]
+Link to [[Abstract](https://arxiv.org/abs/0901.0213)] and [[PDF](https://arxiv.org/pdf/0901.0213)]
 
 Here is a permanent link to this [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works/%5B6%5D%20Filtering%20Microarray%20Correlations%20by%20Statistical%20Literature%20Analysis%20Yields%20Potential%20Hypotheses%20for%20Lactation%20Research.pdf)] in my own archive.
 
