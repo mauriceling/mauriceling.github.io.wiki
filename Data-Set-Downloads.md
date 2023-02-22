@@ -2,6 +2,8 @@
 
 [65] [iND750_vs_iMM904.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/iND750_vs_iMM904.zip)
 
+> Data set for Wong, KM, Sim, BJH, Ling, MHT. 2023. [[Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904).]] Acta Scientific Microbiology 6(3): 63-68.
+
 [64] [ChemBot_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChemBot_1.zip) (2023)
 
 > Data set for Ling, MHT, Musttakim, S, Lau, PN. 2023. [Development of a Basic Chemistry Conversational Corpus](https://github.com/mauriceling/mauriceling.github.io/wiki/Development-of-a-Basic-Chemistry-Conversational-Corpus). Acta Scientific Nutritional Health 7(2): 48-54.
