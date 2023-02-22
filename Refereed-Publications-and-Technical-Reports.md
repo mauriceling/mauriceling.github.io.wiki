@@ -1,5 +1,8 @@
 ## My Refereed Publications
 
+[117] Wong, KM, Sim, BJH, Ling, MHT. 2023. [[Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904)]]. Acta Scientific
+Microbiology 6(3): 63-68.
+
 [116] Ling, MHT, Musttakim, S, Lau, PN. 2023. [[Development of a Basic Chemistry Conversational Corpus]]. Acta Scientific Nutritional Health 7(2): 48-54.
 
 [115] Azan, NK, Ng, ASY, Samsudi, F, Mazlan, MR, Loh, YK, Ling, MHT. 2023. [[A 5-Year Systematic Review (2018 to 2022) on The Effectiveness of Mediterranean Diet in Preventing Alzheimer’s Disease]]. Acta Scientific Nutritional Health 7(2): 79-90.
