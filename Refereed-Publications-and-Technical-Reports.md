@@ -1,5 +1,9 @@
 ## My Refereed Publications
 
+[119] Toh, BCY, Ling, MHT. 2023. [[Applications Utilizing CRISPR/Cas9]]. Novel Research in Sciences 14(1):NRS.000826.
+
+[118]
+
 [117] Wong, KM, Sim, BJH, Ling, MHT. 2023. [[Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904)]]. Acta Scientific
 Microbiology 6(3): 63-68.
 
