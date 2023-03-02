@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[119] Toh, BCY, Ling, MHT. 2023. [[Applications Utilizing CRISPR/Cas9]]. Novel Research in Sciences 14(1):NRS.000826.
+[119] Toh, BCY, Ling, MHT. 2023. [Applications Utilizing CRISPR/Cas9](https://github.com/mauriceling/mauriceling.github.io/wiki/Applications-Utilizing-CRISPR-Cas9). Novel Research in Sciences 14(1):NRS.000826.
 
 [118]
 
