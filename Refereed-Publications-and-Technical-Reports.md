@@ -2,7 +2,7 @@
 
 [119] Toh, BCY, Ling, MHT. 2023. [Applications Utilizing CRISPR/Cas9](https://github.com/mauriceling/mauriceling.github.io/wiki/Applications-Utilizing-CRISPR-Cas9). Novel Research in Sciences 14(1):NRS.000826.
 
-[118]
+[118] Roh, D, Naing, SY, Ling, MHT. 2023. [[Peptide Properties of Saccharomyces arboricola H-6 Suggest Randomness in Chromosomal Organization]]. EC Microbiology
 
 [117] Wong, KM, Sim, BJH, Ling, MHT. 2023. [[Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904)]]. Acta Scientific
 Microbiology 6(3): 63-68.
