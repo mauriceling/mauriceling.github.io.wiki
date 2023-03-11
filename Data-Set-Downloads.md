@@ -1,8 +1,10 @@
 [66] [Saccharomyces_arboricola_H-6.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Saccharomyces_arboricola_H-6.zip)
 
+> Data set for Roh, D, Naing, SY, Ling, MHT. 2023. [[Peptide Properties of Saccharomyces arboricola H-6 Suggest Randomness in Chromosomal Organization]]. EC Microbiology 19(3): 01-08.
+
 [65] [iND750_vs_iMM904.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/iND750_vs_iMM904.zip)
 
-> Data set for Wong, KM, Sim, BJH, Ling, MHT. 2023. [[Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904).]] Acta Scientific Microbiology 6(3): 63-68.
+> Data set for Wong, KM, Sim, BJH, Ling, MHT. 2023. [Consistency Between Saccharomyces cerevisiae S288C Genome Scale Models (iND750 and iMM904)](https://github.com/mauriceling/mauriceling.github.io/wiki/Consistency-Between-Saccharomyces-cerevisiae-S288C-Genome-Scale-Models-%28iND750-and-iMM904%29). Acta Scientific Microbiology 6(3): 63-68.
 
 [64] [ChemBot_1.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ChemBot_1.zip) (2023)
 
