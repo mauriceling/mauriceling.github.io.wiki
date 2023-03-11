@@ -1,0 +1,7 @@
+**Citation:** Roh, D, Naing, SY, Ling, MHT. 2023. Peptide Properties of Saccharomyces arboricola H-6 Suggest Randomness in Chromosomal Organization. EC Microbiology 19(3): 01-08.
+
+Link to [[abstract](https://ecronicon.org/ecmi/peptide-properties-of-saccharomyces-arboricola-h-6-suggest-randomness-in-chromosomal-organization)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B118%5D%20Saccharomyces%20arboricola%20H-6.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Saccharomyces_arboricola_H-6.zip)] links to my archive.
+
+Eukaryotic genomes are organized into multiple chromosomes and studies have suggested that chromosomal organization is subjected to evolutionary pressure as demonstrated by non-randomness of properties across chromosomes. However, a recent study provided evidence to suggest that chromosomal organization may be more random in unicellular than multicellular eukaryotes. Here, we examine the distribution of five peptide features (length, aromaticity, instability, hydropathy, and isoelectric point) across the 16 nuclear chromosomes of Saccharomyces arboricola H-6, a recently identified and sequenced unicellular eukaryote. Our results show that only hydropathy is not random across the chromosomes (F = 1.914, p-value = 0.018); thereby, supporting the hypothesis that chromosomal organization may be random in unicellular eukaryotes.
