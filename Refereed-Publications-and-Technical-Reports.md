@@ -2,7 +2,7 @@
 
 [120] Ling, MHT. 2023. [[ChatGPT (Feb 13 Version) is a Chinese Room]]. Novel Research in Sciences 14(2): NRS.000832.
 
-[119] Toh, BCY, Ling, MHT. 2023. [Applications Utilizing CRISPR/Cas9](https://github.com/mauriceling/mauriceling.github.io/wiki/Applications-Utilizing-CRISPR-Cas9). Novel Research in Sciences 14(1):NRS.000826.
+[119] Toh, BCY, Ling, MHT. 2023. [Applications Utilizing CRISPR/Cas9](https://github.com/mauriceling/mauriceling.github.io/wiki/Applications-Utilizing-CRISPR-Cas9). Novel Research in Sciences 14(1): NRS.000826.
 
 [118] Roh, D, Naing, SY, Ling, MHT. 2023. [[Peptide Properties of Saccharomyces arboricola H-6 Suggest Randomness in Chromosomal Organization]]. EC Microbiology 19(3): 01-08.
 
