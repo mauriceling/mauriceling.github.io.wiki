@@ -1,0 +1,8 @@
+**Citation:** Shin, AW Shin, Yan LZW Yan, Poh KSH, Ling, MHT. 2023. Science/Education Portraits VIII: Duoethnography of First-Generation Bioscience Undergraduates in a Private Education Institute in Singapore. Acta Scientific Microbiology 6(6): 24-35.
+
+Link to [[PDF]()].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B121%5D%20SEP8%20First%20Generation%20Undergraduate.pdf)] link to my archive.
+
+It has been well-recognized that first-generation undergraduate faces unique challenges. This is made worse by being a first-generation undergraduate in a private education institution (PEI), commonly characterized by lesser resources as compared to public education institution, during COVID-19 associated social restrictions. Currently, there is no study to on first-generation university undergraduates pursuing their undergraduate education via a PEI in Singapore during this COVID-19 pandemic. In this article, we document the journey, challenges, and triumphs of three first-generation bioscience undergraduates in Singapore pursuing their bachelor’s degree in a PEI during the pandemic using duoethnographical approach. Our analysis suggests that challenges faced by first-generation undergraduate in a PEI in Singapore during COVID-19 associated restrictions can be seen as sum of challenges faced
+by first-generation undergraduate and challenges faced by in the education sector during COVID-19 associated restrictions; but the resourcefulness, resilience, and adaptability of first-generation undergraduate are also evident.
