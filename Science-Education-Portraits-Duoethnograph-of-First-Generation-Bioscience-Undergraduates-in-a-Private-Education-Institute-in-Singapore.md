@@ -1,4 +1,4 @@
-**Citation:** Shin, AW Shin, Yan LZW Yan, Poh KSH, Ling, MHT. 2023. Science/Education Portraits VIII: Duoethnography of First-Generation Bioscience Undergraduates in a Private Education Institute in Singapore. Acta Scientific Microbiology 6(6): 24-35.
+**Citation:** Shin, AW, Yan, LZW, Poh, KSH, Ling, MHT. 2023. Science/Education Portraits VIII: Duoethnography of First-Generation Bioscience Undergraduates in a Private Education Institute in Singapore. Acta Scientific Microbiology 6(6): 24-35.
 
 Link to [[PDF]()].
 
