@@ -1,3 +1,5 @@
+[67] [ConnectomeCEL.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ConnectomeCEL.zip)
+
 [66] [Saccharomyces_arboricola_H-6.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Saccharomyces_arboricola_H-6.zip)
 
 > Data set for Roh, D, Naing, SY, Ling, MHT. 2023. [[Peptide Properties of Saccharomyces arboricola H-6 Suggest Randomness in Chromosomal Organization]]. EC Microbiology 19(3): 01-08.
