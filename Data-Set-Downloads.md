@@ -2,7 +2,7 @@
 
 [67] [ConnectomeCEL.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ConnectomeCEL.zip)
 
-> Data set fpr Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
+> Data set for Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
 
 [66] [Saccharomyces_arboricola_H-6.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Saccharomyces_arboricola_H-6.zip)
 
