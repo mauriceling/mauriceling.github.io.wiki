@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[122] Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
+
 [121] Shin, AW, Yan, LZW, Poh, KSH, Ling, MHT. 2023. [Science/Education Portraits VIII: Duoethnography of First-Generation Bioscience Undergraduates in a Private Education Institute in Singapore](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-Duoethnograph-of-First-Generation-Bioscience-Undergraduates-in-a-Private-Education-Institute-in-Singapore). Acta Scientific Microbiology 6(6): 24-35.
 
 [120] Ling, MHT. 2023. [[ChatGPT (Feb 13 Version) is a Chinese Room]]. Novel Research in Sciences 14(2): NRS.000832.
