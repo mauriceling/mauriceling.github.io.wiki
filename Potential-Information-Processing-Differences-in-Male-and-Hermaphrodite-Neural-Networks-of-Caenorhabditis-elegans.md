@@ -1,0 +1,6 @@
+
+Link to [[PDF](https://doi.org/10.55162/MCMS.05.151)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B122%5D%20Connectomes%20of%20C.%20elegans.pdf)] and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ConnectomeCEL.zip)] links to my archive.
+
+Connectome generally refers to the macroscale connectivity between anatomical areas of the brain to mesoscale connectivity between neurons to synaptic connectivity at the microscale level. Studies has implicated macroscale connectomes in functional behaviours. Although macroscale connectomes are likely to affect functions via mesoscale connectomes, this has not been demonstrated. Recently, mesoscale connectomes of male and hermaphrodite Caenorhabditis elegans have been published. Here, we simulate computationally the mesoscale connectomes of male and hermaphrodite C. elegans to examine differences in information processing. Our results show that the number of significantly differently neurons (n = 28, p-value < 0.05) is significantly higher than random (p-value = 0.00468), suggesting potential differences in information processing between male and hermaphrodite C. elegans. Hence, mesoscale connectome differences may result in information processing differences.
