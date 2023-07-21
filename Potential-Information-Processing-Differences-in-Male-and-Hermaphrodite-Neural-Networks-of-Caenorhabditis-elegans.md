@@ -1,3 +1,4 @@
+**Citation:** Chia, VSQ, Ling, MHT. 2023. Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans. Medicon Medical Sciences 5(2): 53-59.
 
 Link to [[PDF](https://doi.org/10.55162/MCMS.05.151)].
 
