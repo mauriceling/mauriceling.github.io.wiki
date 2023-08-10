@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[124] Dundas, JB, Ling, MHT. 2023. [[A Computational Approach to Understand the Human Thought Process]]. 3rd International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS) 2023. 
+[124] Dundas, JB, Ling, MHT. 2023. [[A Computational Approach to Understand the Human Thought Process]]. 3rd International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS). 
 
 [122] Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
 
