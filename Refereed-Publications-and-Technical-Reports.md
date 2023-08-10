@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[124] Dundas, JB, Ling, MHT. 2023. [[A Computational Approach to Understand the Human Thought Process]]. 3rd International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS) 2023. 
+
 [122] Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
 
 [121] Shin, AW, Yan, LZW, Poh, KSH, Ling, MHT. 2023. [Science/Education Portraits VIII: Duoethnography of First-Generation Bioscience Undergraduates in a Private Education Institute in Singapore](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-Duoethnograph-of-First-Generation-Bioscience-Undergraduates-in-a-Private-Education-Institute-in-Singapore). Acta Scientific Microbiology 6(6): 24-35.
