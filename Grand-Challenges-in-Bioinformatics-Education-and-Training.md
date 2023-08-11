@@ -1,0 +1,3 @@
+**Citation:** Işık, EB, Brazas, MD, Schwartz, R, Gaeta, B, Palagi, PM, van Gelder, CWG, Suravajhala, P, Singh, H, Morgan, SL, Zahroh, H, Ling, M, Satagopam, VP, McGrath, A, Nakai, K, Tan, TW, Gao, G, Mulder, N, Schönbach, C, Zheng, Y. De Las Rivas, J, Khan, AM. 2023. Grand Challenges in Bioinformatics Education and Training. Nature Biotechnology 41: 1171–1174.
+
+Link to [[article](https://doi.org/10.1038/s41587-023-01891-9)].
