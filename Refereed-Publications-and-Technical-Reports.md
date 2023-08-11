@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[124] Işık, EB, Brazas, MD, Schwartz, R, Gaeta, B, Palagi, PM, van Gelder, CWG, Suravajhala, P, Singh, H, Morgan, SL, Zahroh, H, Ling, M, Satagopam, VP, McGrath, A, Nakai, K, Tan, TW, Gao, G, Mulder, N, Schönbach, C, Zheng, Y. De Las Rivas, J, Khan, AM. 2023. [[Grand Challenges in Bioinformatics Education and Training]]. Nature Biotechnology 41: 1171–1174.
+
 [123] Dundas, JB, Ling, MHT. 2023. [[A Computational Approach to Understand the Human Thought Process]]. 3rd International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS). 
 
 [122] Chia, VSQ, Ling, MHT. 2023. [[Potential Information Processing Differences in Male and Hermaphrodite Neural Networks of Caenorhabditis elegans]]. Medicon Medical Sciences 5(2): 53-59.
