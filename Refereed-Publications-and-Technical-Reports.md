@@ -280,6 +280,8 @@ Guenther, R. and Steel, D. (eds.), [Encyclopedia of Bioinformatics and Computati
 
 ## My Monographs and Collections
 
+[M7] Ling, MHT. 2023. Two-Thirds. ISBN 978-1-312-16410-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/TwoThirds_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/two-thirds/ebook/product-kvnvv7d.html)]
+
 [M6] Ling, MHT. 2019. Autobiographic Verses, Volume 1. ISBN 978-1-79476-063-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/AutobiographicVerses1_100_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/autobiographic-verses-volume-1/ebook/product-24329153.html)]
 
 [M5] Ling, MHT. 2018. 100 Pieces of Gobi Jade (金丝玉). ISBN 978-1-387-58931-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/100PiecesOfGobiJade_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/content/e-book/100-pieces-of-gobi-jade-%28%e9%87%91%e4%b8%9d%e7%8e%89%29/22546238)]
