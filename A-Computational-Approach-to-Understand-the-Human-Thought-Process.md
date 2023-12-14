@@ -1,6 +1,6 @@
 **Citation:** Dundas, JB, Ling, MHT. 2023. A Computational Approach to Understand the Human Thought Process. 3rd International Conference on Electronic and Electrical Engineering and Intelligent System (ICE3IS). 
 
-Link to [[PDF]].
+Link to [[abstract](https://ieeexplore.ieee.org/document/10335478)].
 
 Here is the permanent [[PDF]] links to my archive.
 
