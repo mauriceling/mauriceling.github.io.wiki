@@ -1,3 +1,5 @@
+[73] [Core_Genome_Deinococcota_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota_Supplementary_Materials.pdf) and [Core_Genome_Deinococcota.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota.zip)
+
 [72] [pbmKZJ23.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pbmKZJ23.zip)
 
 [71] [Diet_Migraine.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Diet_Migraine.xlsx)
@@ -6,7 +8,7 @@
 
 > Data set for Ong, RT, Lao, S, Seow, SK, Dave, VS, Ling, MHT. 2024. [[Systematic Review of PubMed Articles Prior to 2023 on Effects of Breakfast on School Performance]]. Medicon Medical Sciences 6(1): 11-25.
 
-[69] [SubstanceUseModel_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/SubstanceUseModel_Supplementary_Materials.pdf) and [SubstanceUseModel.zip](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/SubstanceUseModel.zip)
+[69] [SubstanceUseModel_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SubstanceUseModel_Supplementary_Materials.pdf) and [SubstanceUseModel.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SubstanceUseModel.zip)
 
 > Data set for Yap, SSK, Choy, WJ, Tan, RYH, Ling, MHT. 2024. [[Assembly of Single Substance Use Epidemiological Models]]. Accepted.
 
