@@ -12,7 +12,7 @@
 
 [69] [SubstanceUseModel_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SubstanceUseModel_Supplementary_Materials.pdf) and [SubstanceUseModel.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SubstanceUseModel.zip)
 
-> Data set for Yap, SSK, Choy, WJ, Tan, RYH, Ling, MHT. 2024. [[Assembly of Single Substance Use Epidemiological Models]]. Accepted.
+> Data set for Yap, SSK, Choy, WJ, Tan, RYH, Ling, MHT. 2024. [[Assembly of Single Substance Use Epidemiological Models]]. Acta Scientific Medical Sciences 8(1): 43-50.
 
 [68] [Food_GutMicrobiome_MentalHealth.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Food_GutMicrobiome_MentalHealth.xlsx)
 
