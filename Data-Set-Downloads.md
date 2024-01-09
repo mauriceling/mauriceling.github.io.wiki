@@ -4,7 +4,7 @@
 
 [72] [pbmKZJ23.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pbmKZJ23.zip)
 
-> Data set for Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Model-of-Stutzerimonas-balearica-DSM-6083-%28pbmKZJ23%29). Acta Scientific Microbiology
+> Data set for Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)]]. Acta Scientific Microbiology
 
 [71] [Diet_Migraine.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Diet_Migraine.xlsx)
 
