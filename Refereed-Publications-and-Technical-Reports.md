@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[128] Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)]]. Acta Scientific Microbiology 
+
 [127] Ong, RT, Lao, S, Seow, SK, Dave, VS, Ling, MHT. 2024. [[Systematic Review of PubMed Articles Prior to 2023 on Effects of Breakfast on School Performance]]. Medicon Medical Sciences 6(1): 11-25.
 
 [126] Yap, SSK, Choy, WJ, Tan, RYH, Ling, MHT. 2024. [[Assembly of Single Substance Use Epidemiological Models]]. Acta Scientific Medical Sciences 8(1): 43-50.
