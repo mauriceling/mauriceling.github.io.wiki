@@ -2,6 +2,8 @@
 
 [73] [Core_Genome_Deinococcota_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota_Supplementary_Materials.pdf) and [Core_Genome_Deinococcota.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota.zip)
 
+> Data set for Lum, AKY, Shanmugam, JH, Teo, W, Kwan ZJ, Ng, SMH, Ling, MHT. 2024. [[Core Genome of Deinococcota Phylum from 72 Strains Across 40 Species Consist of Only One Gene, Beta Subunit of DNA-Directed RNA Polymerase]].
+
 [72] [pbmKZJ23.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pbmKZJ23.zip)
 
 > Data set for Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)]]. Acta Scientific Microbiology
