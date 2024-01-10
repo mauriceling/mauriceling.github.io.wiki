@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[129] Lum, AKY, Shanmugam, JH, Teo, W, Kwan ZJ, Ng, SMH, Ling, MHT. 2024. [[Core Genome of Deinococcota Phylum from 72 Strains Across 40 Species Consist of Only One Gene, Beta Subunit of DNA-Directed RNA Polymerase]].
+
 [128] Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)]]. Acta Scientific Microbiology 
 
 [127] Ong, RT, Lao, S, Seow, SK, Dave, VS, Ling, MHT. 2024. [[Systematic Review of PubMed Articles Prior to 2023 on Effects of Breakfast on School Performance]]. Medicon Medical Sciences 6(1): 11-25.
