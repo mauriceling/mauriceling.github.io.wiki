@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[130] Seow, SK, Dave, VS, Ong, RT, Lao, S, Ling, MHT. 2024. [[A 10-Year Systematic Review (2013 to 2022) on Effects of Diet on Migraine]].
+[130] Seow, SK, Dave, VS, Ong, RT, Lao, S, Ling, MHT. 2024. [[A 10-Year Systematic Review (2013 to 2022) on Effects of Diet on Migraine]]. EC Clinical and Medical Case Reports
 
 [129] Lum, AKY, Shanmugam, JH, Teo, W, Kwan ZJ, Ng, SMH, Ling, MHT. 2024. [[Core Genome of Deinococcota Phylum from 72 Strains Across 40 Species Consist of Only One Gene, Beta Subunit of DNA-Directed RNA Polymerase]]. Medicon Microbiology 
 
