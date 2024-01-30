@@ -1,4 +1,4 @@
-Citation: Lum, AKY, Shanmugam, JH, Teo, W, Kwan ZJ, Ng, SMH, Ling, MHT. 2024. Core Genome of Deinococcota Phylum from 72 Strains Across 40 Species Consist of Only One Gene, Beta Subunit of DNA-Directed RNA Polymerase. Medicon Microbiology 3(1): 03-06.
+**Citation:** Lum, AKY, Shanmugam, JH, Teo, W, Kwan ZJ, Ng, SMH, Ling, MHT. 2024. Core Genome of Deinococcota Phylum from 72 Strains Across 40 Species Consist of Only One Gene, Beta Subunit of DNA-Directed RNA Polymerase. Medicon Microbiology 3(1): 03-06.
 
 Link to [[PDF](https://doi.org/10.55162/MCMI.03.047)].
 
