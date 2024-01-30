@@ -12,7 +12,7 @@
 
 [71] [Diet_Migraine.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Diet_Migraine.xlsx)
 
-> Data set for Seow, SK, Dave, VS, Ong, RT, Lao, S, Ling, MHT. 2024. [[A 10-Year Systematic Review (2013 to 2022) on Effects of Diet on Migraine]].
+> Data set for Seow, SK, Dave, VS, Ong, RT, Lao, S, Ling, MHT. 2024. [[A 10-Year Systematic Review (2013 to 2022) on Effects of Diet on Migraine]]. EC Clinical and Medical Case Reports 7(2): 01-15.
 
 [70] [Breakfast_SchoolPerformance.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Breakfast_SchoolPerformance.xlsx)
 
