@@ -12,7 +12,7 @@
 
 [126] Yap, SSK, Choy, WJ, Tan, RYH, Ling, MHT. 2024. [[Assembly of Single Substance Use Epidemiological Models]]. Acta Scientific Medical Sciences 8(1): 43-50.
 
-[125] Lao, S, Seow, SK, Ong, RT, Dave, VS, Ling, MHT. 2024. [[Systematic Review on the Effects of Food on Mental Health via Gut Microbiome]]. Accepted.
+[125] Lao, S, Seow, SK, Ong, RT, Dave, VS, Ling, MHT. 2023. [[Systematic Review on the Effects of Food on Mental Health via Gut Microbiome]]. SciMedicine Journal 5(2): 81-91.
 
 [124] Işık, EB, Brazas, MD, Schwartz, R, Gaeta, B, Palagi, PM, van Gelder, CWG, Suravajhala, P, Singh, H, Morgan, SL, Zahroh, H, Ling, M, Satagopam, VP, McGrath, A, Nakai, K, Tan, TW, Gao, G, Mulder, N, Schönbach, C, Zheng, Y. De Las Rivas, J, Khan, AM. 2023. [[Grand Challenges in Bioinformatics Education and Training]]. Nature Biotechnology 41: 1171–1174.
 
