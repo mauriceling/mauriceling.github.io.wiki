@@ -1,0 +1,8 @@
+**Citation:** Lao, S, Seow, SK, Ong, RT, Dave, VS, Ling, MHT. 2023. Systematic Review on the Effects of Food on Mental Health via Gut Microbiome. SciMedicine Journal 5(2): 81-91.
+
+Link to [[abstract](https://doi.org/10.28991/SciMedJ-2023-05-02-05)], and [[PDF](https://www.scimedjournal.org/index.php/SMJ/article/view/492/pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B125%5D%20Food%2C%20Gut%20Microbiome%2C%20and%20Mental%20Health.pdf)], and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Food_GutMicrobiome_MentalHealth.xlsx)] links to my archive.
+
+> Recent studies have suggested that diet may affect gut microbiome and subsequently influencing mental health. While several systematic reviews have been done on the effects of diet on mental health via gut microbiome, there are focused on either specific diets or mental disorders. This systematic review examines the effect of diet and broad-based mental health via gut microbiome. 21 out of 99 studies published prior to 2023 and listed in PubMed are included. Our analysis suggests that vegan diet, Mediterranean style diet, fibre, probiotics, dietary vitamin D, unpasteurised milk, foods with a low omega-3 to omega-6 ratio, and Xiao Yan San, may have positive effects on gut microbiome leading to positive influence on mental health; while meat-rich diet, high-fat diet, high fructose intake, and zinc deficiency, may have negative effects on gut microbiome leading to negative influence on mental health. Collectively, the effects of diet on mental health via gut microbiome may be explained by the composition of gut microbiome and the metabolites produced by gut microbiome on gut permeability.
+
