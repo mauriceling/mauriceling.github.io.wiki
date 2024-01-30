@@ -24,7 +24,7 @@
 
 [68] [Food_GutMicrobiome_MentalHealth.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Food_GutMicrobiome_MentalHealth.xlsx)
 
-> Data set for Lao, S, Seow, SK, Ong, RT, Dave, VS, Ling, MHT. 2024. [[Systematic Review on the Effects of Food on Mental Health via Gut Microbiome]]. Accepted.
+> Data set for Lao, S, Seow, SK, Ong, RT, Dave, VS, Ling, MHT. 2024. [[Systematic Review on the Effects of Food on Mental Health via Gut Microbiome]]. SciMedicine Journal 5(2): 81-91.
 
 [67] [ConnectomeCEL.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ConnectomeCEL.zip)
 
