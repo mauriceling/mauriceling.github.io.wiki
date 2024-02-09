@@ -1,0 +1,7 @@
+Citation: Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23). Acta Scientific Microbiology 7(2): 28-31.
+
+Link to [[abstract](https://actascientific.com/ASMI/ASMI-07-1340.php)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B128%5D%20pbmKZJ23.pdf)] and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pbmKZJ23.zip)] links to my archive.
+
+Stutzerimonas balearica (formerly, known as Pseudomonas balearica) is an environmentally tolerant bacterium with denitrification and bioremediation capabilities. Hence, it has been studied for industrial applications; such as, high-value chemical production using metabolic engineering or synthetic biology approaches. Mathematical modelling has the potential to predict biological phenotypes under metabolic perturbations, which can be used to guide engineering approaches. However, there is no mathematical model of S. balearica to-date. In this study, we present a whole cell simulatable kinetic model of S. balearica DSM 6083, pbmKZJ23, constructed using ab initio approach by identifying enzymes from its published genome. The resulting model consists of 737 metabolites, 533 enzymes, and 802 reactions; which can be a baseline model for incorporating other cellular and growth processes, or as a system to examine cellular resource allocations necessary for engineering.
