@@ -1,4 +1,4 @@
-Citation: Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23). Acta Scientific Microbiology 7(2): 28-31.
+**Citation:** Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23). Acta Scientific Microbiology 7(2): 28-31.
 
 Link to [[abstract](https://actascientific.com/ASMI/ASMI-07-1340.php)].
 
