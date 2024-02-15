@@ -2,6 +2,7 @@ Welcome to my professional portfolio. Although this portfolio is fundamentally f
 
 ## Professional Summary
 * [Curriculum Vitae](https://github.com/mauriceling/mauriceling_portfolio/blob/master/maurice_resume.pdf)
+* [Public Profile](https://github.com/mauriceling/mauriceling.github.io/blob/master/maurice_public_profile.pdf)
 * [[Refereed Publications and Technical Reports]]
 * [[Abstracts and Other Un-Refereed Works]]
 * [[Self-Evaluation on Mastery Rubrics for Bioinformatics]] (Tractenberg et al., 2019)
