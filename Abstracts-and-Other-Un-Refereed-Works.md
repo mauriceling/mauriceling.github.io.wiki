@@ -1,4 +1,6 @@
-(Interview) Vavitsas, K. 2019. Strain improvement via computer modelling: an interview with AdvanceSyn. [[Online Interview](https://blogs.plos.org/synbio/2019/09/09/strain-improvement-via-computer-modelling-and-interview-with-advancesyn/)]
+[A27] Ling, MHT, Tan, PXX, Tan, RYH, Miao, H. A Systematic Review (Before 31 July 2023) Yarrowia lipolytica as a Valorization Biofactory. SynBioSG Conference 2024. Matrix, Biopolis, Singapore. 22 February 2024. [[Poster](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BA27%5D%20SynBioSG%20Conference%202024.pdf)]
+
+[A26] (Interview) Vavitsas, K. 2019. Strain improvement via computer modelling: an interview with AdvanceSyn. [[Online Interview](https://blogs.plos.org/synbio/2019/09/09/strain-improvement-via-computer-modelling-and-interview-with-advancesyn/)]
 
 [A25] (Invited Talk) Ling, MHT. 2018. Digital Organism for Evolutionary Insights. National Supercomputing Centre (Singapore) and the Association for Medical and Bioinformatics Singapore (AMBIS) Public Seminar. May 25, 2018. [[Abstract](https://mailchi.mp/efdacb5b822a/nscc-ambis-343611)] [[Video Recording](https://youtu.be/DVbmgRoJSWg)]
 
