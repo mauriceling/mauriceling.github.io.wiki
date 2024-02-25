@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[131] Teo, W, Kwan ZJ, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Independent Genic-Encoded Enzymatic Reactions May Randomly Link into Multi-Step Biochemical Pathways in the Absence of Large Cell Selective Pressure]]. EC Clinical and Medical Case Reports
+[131] Teo, W, Kwan ZJ, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Independent Genic-Encoded Enzymatic Reactions May Randomly Link into Multi-Step Biochemical Pathways in the Absence of Large Cell Selective Pressure]]. EC Microbiology 20(2): 01-07.
 
 [130] Seow, SK, Dave, VS, Ong, RT, Lao, S, Ling, MHT. 2024. [[A 10-Year Systematic Review (2013 to 2022) on Effects of Diet on Migraine]]. EC Clinical and Medical Case Reports 7(2): 01-15.
 
