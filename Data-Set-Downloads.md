@@ -1,6 +1,6 @@
 [74] [Emergence_of_Pathways.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Emergence_of_Pathways.zip) 
 
-> Data set for Teo, W, Kwan ZJ, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Independent Genic-Encoded Enzymatic Reactions May Randomly Link into Multi-Step Biochemical Pathways in the Absence of Large Cell Selective Pressure]]. EC Clinical and Medical Case Reports
+> Data set for Teo, W, Kwan ZJ, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Independent Genic-Encoded Enzymatic Reactions May Randomly Link into Multi-Step Biochemical Pathways in the Absence of Large Cell Selective Pressure]]. EC Microbiology 20(2): 01-07.
 
 [73] [Core_Genome_Deinococcota_Supplementary_Materials.pdf](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota_Supplementary_Materials.pdf) and [Core_Genome_Deinococcota.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Core_Genome_Deinococcota.zip)
 
