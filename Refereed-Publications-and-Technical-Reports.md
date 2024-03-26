@@ -267,6 +267,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
+[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2024. [[Experimenting the Unexperimentable with Digital Organisms]].
+
 [B13] Sim, BJH, Tan, NTF, Ling, MHT. 2024. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]].
 
 [B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
