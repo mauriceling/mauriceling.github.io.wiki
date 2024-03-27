@@ -7,9 +7,9 @@ The allowable deductions are:
 * <b>Equipment.</b> 90% of equipment shared by different R&D groups (common equipment) and 80% of other equipment can be deducted.
 * <b>Patents.</b> 30% of cost, up to 5000, incurred in the filing process of each patent may be deducted. The rest should be offset by revenue derived from the patent.
 * <b>Publication cost.</b> Any cost related to publications, such as publication / article processing fees, can be deducted.
-* <b>Bringing forward of unused deductions.</b> 25% of unused deductions can be brought forward to the following years. This is in concordance to how company losses can be brought forward to negate profits in subsequent years for tax computation.
+* <b>Bringing forward of unused deductions.</b> 50% of unused deductions can be brought forward to the following years. This is in concordance to how company losses can be brought forward to negate profits in subsequent years for tax computation.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$1022</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$266</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -27,68 +27,68 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | 2008-2009: Internship for CyNote 1
 | $3200
 | $25000 (1 manuscript in 2010 [13])
-| ($5450)
-| $9550
+| ($10900)
+| $4100
 |-
 | 2009: MOE SMP (1.5 projects)
 | $750
 |
 | $750
-| $10300
+| $4850
 |-
 | 2009: 1 DBT Final Year Project
 | $4660
 | $840 (cost of micropipetters = $1050); $25000 (1 manuscript in 2010 [15])
-| ($5295)
-| $5005
+| ($10590)
+| ($5740)
 |-
 | 2009: 1 SNHP Project
 | $350
 |
 | $350
-| $5355
+| ($5390)
 |-
 | 2010: MOE SMP (1 project)
 | $500
 |
 | $500
-| $5855
+| ($4890)
 |-
 | 2010: 2 DBT Final Year Projects
 | $8000
 | $25000 (1 manuscript in 2012 [29]) Note: $3500 allocated for general use.
-| ($4250)
-| $1605
+| ($10250)
+| ($15100)
 |-
 | 2010: 2 SNHP Projects
 | $700
 |
 | $700
-| $2305
+| ($14400)
 |-
 | 2011: MOE SMP (1 project)
 | $500
 |
 | $500
-| $2805
+| ($13900)
 |-
 | 2011: EBD Grant (paying half of my salary in Life Technologies)
 | $37700
 | $25000 (1 manuscript in 2011 [21])
 | $12700
-| $15505
+| ($1200)
 |-
 | 2012: NIH Grant (87.5% of salary)
 | $45500
 | $25000  (1 manuscript in 2012 [27])
 | $20500
-| $36005
+| $19300
 |-
 | 2013: Institutional Grant (SCBE, NTU) (100% of salary)
 | $61100
 | $25000  (1 manuscript in 2013 [36])
 | $36100
-| $72105
+| $55400
 |-
 | 2014: MOE Grant (100% of salary)
 | $61100
@@ -100,91 +100,91 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $55900
 | $25000  (1 manuscript in 2015 [48])
 | $30900
-| $139105
+| $86300
 |-
 | 2015: iJAM Grant (to AdvanceSyn Pte Ltd; 20% ownership of $50000 grant)
 | $10000
 | $25000  (1 manuscript in 2016 [49])
-| ($3750)
-| $135355
+| ($7500)
+| $78800
 |-
 | 2016: NEWRI Grant (100% of salary)
 | $55900
 | $25000  (1 manuscript in 2016 [50])
 | $30900
-| $166255
+| $109700
 |-
 | 2016: SPRING Proof-of-Concept Grant (to AdvanceSyn Pte Ltd; 10 of 12 months; 20% ownership of $208300 grant)
 | $41600
 | $25000  (1 manuscript in 2016 [51])
 | $16600
-| $182855
+| $126300
 |-
 | 2017: SPRING Proof-of-Concept Grant (to AdvanceSyn Pte Ltd; 02 of 12 months; 20% ownership of $41600 grant)
 | $8320
 | $25000  (1 manuscript in 2016 [52])
-| ($4170)
-| $178685
+| ($8340)
+| $117960
 |-
 | 2017: NEWRI Grant (100% of salary)
 | $4800
 | $25000  (1 manuscript in 2017 [53])
-| ($5050)
-| $173635
+| ($10100)
+| $107860
 |-
 | 2018: 11 Honours Year Projects, Northumbria University (UK)
 | $9900
 | $25000  (1 manuscript in 2019 [56])
-| ($3775)
-| $169860
+| ($7550)
+| $100310
 |-
 | 2019: 13 Honours Year Projects, Northumbria University (UK)
 | $11700
 | $25000  (1 manuscript in 2018 [65])
-| ($3325)
-| $166535
+| ($6650)
+| $93660
 |-
 | 2020: 21 Honours Year Projects, Northumbria University (UK)
 | $18900
 | $25000  (1 manuscript in 2020 [82])
-| ($1525)
-| $165010
+| ($3050)
+| $90610
 |-
 | 2021: 4 Honours Year Projects, Northumbria University (UK)
 | $3600
 | $25000  (1 manuscript in 2021 [97])
-| ($5350)
-| $159660
+| ($10700)
+| $79910
 |-
 | 2021: Student project, Temasek Polytechnic (SG): GSM to KM converter
 | $8000
 | $25000  (1 manuscript in 2021 [102])
-| ($4250)
-| $155410
+| ($8500)
+| $71410
 |-
 | 2021: Student project, Temasek Polytechnic (SG): eDNA
 | $12000
 | $25000  (1 manuscript in 2021 [102])
-| ($3250)
-| $152160
+| ($6500)
+| $64910
 |-
 | 2022: 5 Honours Year Projects, Northumbria University (UK)
 | $4500
 | $25000  (1 manuscript in 2022 [111])
-| ($5125)
-| $147035
+| ($10250)
+| $54660
 |-
 | 2022: Student project, Temasek Polytechnic (SG): Python Statistics GUI
 | $5000
 | $25000  (1 manuscript in 2022 [112])
-| ($5000)
-| $142035
+| ($10000)
+| $44660
 |-
 | 2023: 8 Honours Year Projects, Northumbria University (UK)
 | $7200
 | $25000  (1 manuscript in 2023 [113])
-| ($4450)
-| $137585
+| ($8900)
+| $35760
 |}
 
 Number of manuscripts equivalents = <b>134.7</b> comprising of 
