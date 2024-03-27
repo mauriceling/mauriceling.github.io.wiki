@@ -9,7 +9,7 @@ The allowable deductions are:
 * <b>Publication cost.</b> Any cost related to publications, such as publication / article processing fees, can be deducted.
 * <b>Bringing forward of unused deductions.</b> 50% of unused deductions can be brought forward to the following years. This is in concordance to how company's trade losses / unutilized deductions can be brought forward to lower taxable profits in subsequent years for tax computation.
 
-Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$266</b> per manuscript equivalent. Details are as follows:
+Number of manuscripts equivalents are computed as follow: Each peer-reviewed manuscript is considered as <b>1</b> manuscript. Each book (monograph or collection) is <b>0.6</b> manuscript. Each book chapter (both peer-reviewed and un-reviewed) is <b>0.3</b> manuscript. Each technical report, R&D-based un-reviewed manuscript, abstract, poster and talk is <b>0.1</b> manuscript. Hence, my Return on Grants is calculated to be <b>$269</b> per manuscript equivalent. Details are as follows:
 {| class="wikitable sortable"
 |-
 ! Grants (calculated in Singapore Dollars)
@@ -180,11 +180,11 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | ($10000)
 | $44660
 |-
-| 2023: 8 Honours Year Projects, Northumbria University (UK)
-| $7200
+| 2023: 9 Honours Year Projects, Northumbria University (UK)
+| $8100
 | $25000  (1 manuscript in 2023 [113])
-| ($8900)
-| $35760
+| ($8450)
+| $36210
 |}
 
 Number of manuscripts equivalents = <b>134.7</b> comprising of 
