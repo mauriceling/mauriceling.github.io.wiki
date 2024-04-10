@@ -1,6 +1,6 @@
 **Citation:** Loh, BJK, Kannan, KSS, Patil, T, Vij, R, Ling, MHT. 2022. Inconsistent Phylogenetic Trees from Nucleotide or Amino Acid Sequences from Mammalian Mitochondrial Genomes. EC Clinical and Medical Case Reports 5(7): 03-09.
 
-Link to [[PDF](https://www.ecronicon.com/eccmc/pdf/ECCMC-05-00582.pdf)].
+Link to [[PDF](https://ecronicon.net/assets/eccmc/pdf/ECCMC-05-00582.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B111%5D%20Nucleotide%20and%20Peptide%20Phylogenetic%20Trees.pdf)], and [[Data Set](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Nucleotide%20and%20Peptide%20Phylogenetic%20Trees.xlsx)] links to my archive.
 
