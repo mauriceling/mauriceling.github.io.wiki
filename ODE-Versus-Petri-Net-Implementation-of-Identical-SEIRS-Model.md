@@ -1,0 +1,7 @@
+**Citation:** Low, KKM, Ling, MHT. 2024. ODE Versus Petri Net Implementation of Identical SEIRS Model. Acta Scientific Medical Sciences 8(6): 100-104.
+
+Link to [[abstract](https://actascientific.com/ASMS/ASMS-08-1832.php)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B132%5D%20ODE%20vs%20PNet.pdf)] and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ODE_vs_PNet.zip)] links to my archive.
+
+Differential equation; more commonly, ordinary differential equation (ODE); and Petri Net are complementary methods commonly used in dynamic systems modelling. However, the differences between ODE models and Petri Net models have not been adequately studied. In this study, we implement a closed 4-compartment SEIRS infectious disease model in both ODE and Petri Net, to examine the differences by comparing their simulation results. Our simulation results suggest that although there are differences between the simulation results across various ODE solvers, the differences between ODE or Petri Net implementations are significant differences (t ≥ 15.34, p-value ≤ 1.59E-12) as a whole; but these differences may not be significant across all compartments. This suggests that ODE model and Petri Net model may reveal different insights into the same problem; hence, supporting the view that ODE model and Petri Net model are complementary.
