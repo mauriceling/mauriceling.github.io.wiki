@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[132] Low, KKM, Ling, MHT. 2024. [[ODE Versus Petri Net Implementation of Identical SEIRS Model]]. 
+[132] Low, KKM, Ling, MHT. 2024. [[ODE Versus Petri Net Implementation of Identical SEIRS Model]]. Acta Scientific Medical Sciences 8(6): 100-104.
 
 [131] Teo, W, Kwan ZJ, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [[Independent Genic-Encoded Enzymatic Reactions May Randomly Link into Multi-Step Biochemical Pathways in the Absence of Large Cell Selective Pressure]]. EC Microbiology 20(2): 01-07.
 
