@@ -273,9 +273,9 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 [B15] Low, KKM, Ling, MHT. 2024. [[Cell Modelling and Simulation]].
 
-[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2024. [[Experimenting the Unexperimentable with Digital Organisms]]. [[Abstract](https://doi.org/10.1016/B978-0-323-95502-7.00069-5)]
+[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2024. [[Experimenting the Unexperimentable with Digital Organisms]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000695)]
 
-[B13] Sim, BJH, Tan, NTF, Ling, MHT. 2024. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]]. [[Abstract](https://doi.org/10.1016/B978-0-323-95502-7.00056-70)]
+[B13] Sim, BJH, Tan, NTF, Ling, MHT. 2024. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000567)]
 
 [B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
 
