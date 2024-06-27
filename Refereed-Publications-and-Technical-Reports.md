@@ -271,7 +271,7 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B15] Low, KKM, Ling, MHT. 2024. [[Cell Modelling and Simulation]].
+[B15] Low, KKM, Ling, MHT. 2024. [[Cell Modelling and Simulation]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
 
 [B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2024. [[Experimenting the Unexperimentable with Digital Organisms]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000695)]
 
