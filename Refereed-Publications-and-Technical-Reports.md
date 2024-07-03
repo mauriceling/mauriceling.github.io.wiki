@@ -1,10 +1,10 @@
 ## My Refereed Publications
 
-[135] Burhanudin, N, Cheng, KW, Aw, C, Lee, LC, Low, MT, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A 10-Year Systematic Review (1 January 2014 to 1 January 2024) on the Potential Health Benefits of Quinoa]].
+[135] Burhanudin, N, Cheng, KW, Aw, C, Lee, LC, Low, MT, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A 10-Year Systematic Review (1 January 2014 to 1 January 2024) on the Potential Health Benefits of Quinoa]]. To appear in Medicon Medical Science.
 
-[134] Ganesh, VV, Kumaran, V, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2024. [[Simulation Suggests that Repeated Supplementations from the Wild into Captive Population Reduce but Cannot Eliminate Inbreeding]].
+[134] Ganesh, VV, Kumaran, V, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2024. [[Simulation Suggests that Repeated Supplementations from the Wild into Captive Population Reduce but Cannot Eliminate Inbreeding]]. To appear in Acta Scientific Agriculture.
  
-[133] Chen, YT, Ling, MHT, Yang, H, Cai, MH, Koh, RW, Tan, RYH, Xue, X. 2024. [[Predicting Peroxide Value of Peanut Oil using Machine Learning Models]]. 
+[133] Chen, YT, Ling, MHT, Yang, H, Cai, MH, Koh, RW, Tan, RYH, Xue, X. 2024. [[Predicting Peroxide Value of Peanut Oil using Machine Learning Models]]. To appear in Acta Scientific Nutritional Health.
 
 [132] Low, KKM, Ling, MHT. 2024. [[ODE Versus Petri Net Implementation of Identical SEIRS Model]]. Acta Scientific Medical Sciences 8(6): 100-104.
 
