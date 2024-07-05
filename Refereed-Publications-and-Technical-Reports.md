@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[135] Burhanudin, N, Cheng, KW, Aw, C, Lee, LC, Low, MT, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A 10-Year Systematic Review (1 January 2014 to 1 January 2024) on the Potential Health Benefits of Quinoa]]. To appear in Medicon Medical Science.
+[135] Burhanudin, N, Cheng, KW, Aw, C, Lee, LC, Low, MT, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A 10-Year Systematic Review (1 January 2014 to 1 January 2024) on the Potential Health Benefits of Quinoa]]. Medicon Medical Sciences 7(1): 32-49.
 
 [134] Ganesh, VV, Kumaran, V, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2024. [[Simulation Suggests that Repeated Supplementations from the Wild into Captive Population Reduce but Cannot Eliminate Inbreeding]]. To appear in Acta Scientific Agriculture.
  
