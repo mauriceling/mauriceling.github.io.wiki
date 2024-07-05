@@ -1,5 +1,7 @@
 [79] [Quinoa_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Quinoa_SR.xlsx)
 
+> Data set for Burhanudin, N, Cheng, KW, Aw, C, Lee, LC, Low, MT, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A 10-Year Systematic Review (1 January 2014 to 1 January 2024) on the Potential Health Benefits of Quinoa]]. Medicon Medical Sciences 7(1): 32-49.
+
 [78] [Moringa_oleifera_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Moringa_oleifera_SR.xlsx)
 
 [77] [Oil_Data.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oil_Data.xlsx)
