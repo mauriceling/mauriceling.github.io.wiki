@@ -8,6 +8,8 @@
 
 [77] [Oil_Data.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oil_Data.xlsx)
 
+> Data set for Chen, YT, Ling, MHT, Yang, H, Cai, MH, Koh, RW, Tan, RYH, Xue, X. 2024. [[Predicting Peroxide Value of Peanut Oil using Machine Learning Models]]. Acta Scientific Nutritional Health 8(7): 116-122.
+
 [76] [Multiple Supplementation from Wild.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Multiple%20Supplementation%20from%20Wild.zip)
 
 [75] [ODE_vs_PNet.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ODE_vs_PNet.zip) 
