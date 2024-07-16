@@ -1,10 +1,11 @@
 Since February 1st, 2017; I was involved in the teaching / delivery of the following courses:
-1. **Applied Bioinformatics and Post-Genomics** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2021
+1. **Molecular Biology and Bioinformatics** for Teesside Bachelor of Science (Hons) in Biomedical Science Year 2 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2024
+1. **Dissertation** for Roehampton University Bachelor of Science (Hons) in Nutritional Science Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2022
+1. **Bioscience Research Methods** for Roehampton University Bachelor of Science (Hons) in Nutritional Science Year 2 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2022
+1. **Biometry: Physiology, Mathematics, and Statistics** for Roehampton University Bachelor of Science (Hons) in Nutritional Science Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2022
 1. **Genomics** for Northumbria University Bachelor of Science (Hons) in Biomedical Science Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2021
 1. **Honours Project** supervision for Northumbria University Bachelor of Science (Hons) in Biotechnology and Bachelor of Science (Hons) in Biomedical Science via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2018
-1. **Informatics and Technology in Healthcare Mangement** for Bachelor of Science (Hons) Healthcare Management via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2021
-1. **Masters Project** supervision for [Perdana University](https://www.perdanauniversity.edu.my/) School of Data Sciences since 2018
-1. **Research: Approaches, Methods and Skills** for Master of Public Health via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2020
+
 
 And the following retired courses/modules (including courses/modules that I no longer teach are considered as retired):
 1. _[Retired in 2019]_ **Animal and Plant Biology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2019
@@ -30,6 +31,11 @@ And the following retired courses/modules (including courses/modules that I no l
 1. _[Retired in 2019]_ **Research Skills in Applied Sciences** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 2 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2017
 1. _[Retired in 2018]_ **Scope of Biotechnology** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 1 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) from 2017 to 2018
 1. _[Retired in 2022]_ **Statistics for Applied Science** for various diplomas under School of Applied Sciences in [Temasek Polytechnic](http://www.tp.edu.sg/) from 2018
+1. _[Retired in 2022]_ **Informatics and Technology in Healthcare Mangement** for Bachelor of Science (Hons) Healthcare Management via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2021
+1. _[Retired in 2022]_ **Research: Approaches, Methods and Skills** for Master of Public Health via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2020
+1. _[Retired in 2023]_ **Masters Project** supervision for [Perdana University](https://www.perdanauniversity.edu.my/) School of Data Sciences since 2018
+1. _[Retired in 2023]_ **Applied Bioinformatics and Post-Genomics** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2021
+1. _[Retired in 2023]_ **Impact of Science on Society** for Northumbria University Bachelor of Science (Hons) in Biotechnology Year 3 module via [Management Development Institute of Singapore (MDIS)](https://www.mdis.edu.sg/) since 2022
 
 Total cumulative contact hours, including project supervision and meetings, is **3289 hours**. 
 
