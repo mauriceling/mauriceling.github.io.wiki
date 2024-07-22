@@ -14,6 +14,8 @@
 
 [76] [Multiple Supplementation from Wild.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Multiple%20Supplementation%20from%20Wild.zip)
 
+> Data set for Ganesh, VV, Kumaran, V, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2024. [[Simulation Suggests that Repeated Supplementations from the Wild into Captive Population Reduce but Cannot Eliminate Inbreeding]]. Acta Scientific Agriculture 8(8): 31-35.
+
 [75] [ODE_vs_PNet.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ODE_vs_PNet.zip) 
 
 > Data set for Low, KKM, Ling, MHT. 2024. [[ODE Versus Petri Net Implementation of Identical SEIRS Model]]. Acta Scientific Medical Sciences 8(6): 100-104.
