@@ -1,4 +1,5 @@
-Citation:
+**Citation:** Hon, RYH, Ling, MHT. 2024. Science/Education Portraits IX – Reproducibility and Transparency of Systematic Reviews. Medicon Medical Sciences
+7(2): 36-40.
 
 Link to [[PDF](https://themedicon.com/pdf/medicalsciences/MCMS-07-231.pdf)].
 
