@@ -1,4 +1,4 @@
-**Citation:** Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi](https://github.com/mauriceling/mauriceling.github.io/wiki/A-Systematic-Review-%28Before-01-February-2024%29-on-the-Health-Benefits-of-Kimchi). Acta Scientific Nutritional Health 8(9): 55-65.
+**Citation:** Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi. Acta Scientific Nutritional Health 8(9): 55-65.
 
 Link to [[abstract](https://actascientific.com/ASNH/ASNH-08-1431.php)].
 
