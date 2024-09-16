@@ -1,5 +1,7 @@
 [81] [Kimchi_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Kimchi_SR.xlsx)
 
+> Data set for Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi](https://github.com/mauriceling/mauriceling.github.io/wiki/A-Systematic-Review-%28Before-01-February-2024%29-on-the-Health-Benefits-of-Kimchi). Acta Scientific Nutritional Health 8(9): 55-65.
+
 [80] [SR_Reproducibility_Transparency.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SR_Reproducibility_Transparency.xlsx)
 
 > Data set for Hon, RYH, Ling, MHT. 2024. [Science/Education Portraits IX – Reproducibility and Transparency of Systematic Reviews](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-IX-%E2%80%93-Reproducibility-and-Transparency-of-Systematic-Reviews). Medicon Medical Sciences 7(2): 36-40.
