@@ -282,6 +282,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
+[B18] Ling, MHT. 2024. [Characterization of Transcriptional Activities]].
+
 [B17] Ling, MHT. 2024. [[Survey of Antisense Transcription]].
 
 [B16] Tang, AY, Ling, MHT. 2024. [[Analyzing Transcriptome-Phenotype Correlations]].
