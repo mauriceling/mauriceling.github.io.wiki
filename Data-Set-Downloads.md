@@ -1,3 +1,5 @@
+[82] [SA-SAM.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SA-SAM.zip)
+
 [81] [Kimchi_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Kimchi_SR.xlsx)
 
 > Data set for Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi](https://github.com/mauriceling/mauriceling.github.io/wiki/A-Systematic-Review-%28Before-01-February-2024%29-on-the-Health-Benefits-of-Kimchi). Acta Scientific Nutritional Health 8(9): 55-65.
