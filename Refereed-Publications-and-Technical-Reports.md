@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[140] Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA,Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]].
+
 [139] Ling, MHT. 2025. [Science/Education Portraits X: Personal Archive of a Scientist](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-X-%E2%80%93-Personal-Archive-of-a-Scientist). 
  
 [138] Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [[A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi]]. Acta Scientific Nutritional Health 8(9): 55-65.
