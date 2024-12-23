@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[140] Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA,Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]].
+[140] Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]].
 
 [139] Ling, MHT. 2025. [Science/Education Portraits X: Personal Archive of a Scientist](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-X-%E2%80%93-Personal-Archive-of-a-Scientist). 
  
