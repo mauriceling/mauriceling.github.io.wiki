@@ -1,0 +1,5 @@
+**Citation:** Tang, AY, Ling, MHT. 2024. Analyzing Transcriptome-Phenotype Correlations.
+
+Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002256)]
+
+>Advancements in high-throughput transcriptomics methods in the last 2 decades had enabled many studies aiming to examine the transcriptome differences between two samples or across time points. Transcriptomic experimental techniques are more developed and readily available compared to that of proteome, metabolome, and fluxome. Transcriptome is the first order activity of the genome, and leads to higher order changes; such as changes in proteome, metabolome, and fluxome. However, the eventual aim is to understand how changes in the omics results in phenotypic differences between the samples. This article gives an overview of transcriptomic techniques and how phenotypic differences can be elucidated.
