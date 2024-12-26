@@ -286,13 +286,13 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B19] Tang, AY, Ling, MHT. 2024. [[Nucleotide Sequence Composition]].
+[B19] Tang, AY, Ling, MHT. 2024. [[Nucleotide Sequence Composition]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002323)]
 
-[B18] Ling, MHT. 2024. [[Characterization of Transcriptional Activities]].
+[B18] Ling, MHT. 2024. [[Characterization of Transcriptional Activities]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002281)]
 
-[B17] Ling, MHT. 2024. [[Survey of Antisense Transcription]].
+[B17] Ling, MHT. 2024. [[Survey of Antisense Transcription]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002244)]
 
-[B16] Tang, AY, Ling, MHT. 2024. [[Analyzing Transcriptome-Phenotype Correlations]].
+[B16] Tang, AY, Ling, MHT. 2024. [[Analyzing Transcriptome-Phenotype Correlations]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002256)]
 
 [B15] Low, KKM, Ling, MHT. 2024. [[Cell Modelling and Simulation]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
 
