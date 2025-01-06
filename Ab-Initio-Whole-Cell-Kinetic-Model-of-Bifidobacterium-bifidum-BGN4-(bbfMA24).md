@@ -1,7 +1,7 @@
-**Citation:** Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24).
+**Citation:** Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24). Acta Scientific Nutritional Health 9(1): 42-45.
 
-Link to [[PDF]()].
+Link to [[PDF](https://actascientific.com/ASNH/pdf/ASNH-08-1479.pdf)].
 
-Here is the permanent [[PDF]()] and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SA-SAM.zip)] links to my archive.
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B140%5D%20bbfMA24.pdf)] and [[Dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bbfMA24.zip)] links to my archive.
 
 >Bifidobacterium bifidum is a common probiotic in human gut and has been shown to be beneficial in many disorders. B. bifidum BGN4 is recognised by US FDA as “generally recognised as safe” for use in infant formulations among other food applications, leading to potential engineered probiotics applications. Mathematical kinetic models provide time-course profile of modelled metabolites, which can be used to guide metabolic engineering approaches. However, there is no kinetic model of B. bifidum to-date. In this study, we present a whole cell simulatable kinetic model of B. bifidum BGN4, bbfMA24, constructed using ab initio approach by identifying enzymes from its published genome. The resulting model consists of 236 metabolites, 68 enzymes with corresponding transcriptions and translations, and 162 enzymatic reactions; which can be a baseline model for incorporating other cellular and growth processes, or as a system to examine cellular resource allocations necessary for engineering.
