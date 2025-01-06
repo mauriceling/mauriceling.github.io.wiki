@@ -1,4 +1,4 @@
-**Citation:** Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24). Acta Scientific Nutritional Health 9(1): 42-45.
+**Citation:** Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24). Acta Scientific Nutritional Health 9(1): 42-45.
 
 Link to [[PDF](https://actascientific.com/ASNH/pdf/ASNH-08-1479.pdf)].
 
