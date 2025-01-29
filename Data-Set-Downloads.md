@@ -4,6 +4,8 @@
 
 [82] [SA-SAM.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/SA-SAM.zip)
 
+> Data set for Kumaran, V, Ganesh, VV, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2025. [Drug Availability is the Most Important Factor in Controlling Substance Abuse](https://github.com/mauriceling/mauriceling.github.io/wiki/Drug-Availability-is-the-Most-Important-Factor-in-Controlling-Substance-Abuse). Acta Scientific Medical Sciences 9(2): 47-51.
+
 [81] [Kimchi_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Kimchi_SR.xlsx)
 
 > Data set for Low, MT, Cheng, KW, Aw, C, Lee, LC, Burhanudin, N, Ng, HT, Ong, P, Tan, BKH, Ling, MHT. 2024. [A Systematic Review (Before 01 February 2024) on the Health Benefits of Kimchi](https://github.com/mauriceling/mauriceling.github.io/wiki/A-Systematic-Review-%28Before-01-February-2024%29-on-the-Health-Benefits-of-Kimchi). Acta Scientific Nutritional Health 8(9): 55-65.
