@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[141] Kumaran, V, Ganesh, VV, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2025. [[Drug Availability is the Most Important Factor in Controlling Substance Abuse]]. Acta Scientific Medical Sciences 9(2): 47-51.
+
 [140] Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]]. Acta Scientific Nutritional Health 9(1): 42-45.
 
 [139] Ling, MHT. 2025. [Science/Education Portraits X: Personal Archive of a Scientist](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-X-%E2%80%93-Personal-Archive-of-a-Scientist). Acta Scientific Microbiology 8(1): 74-82.
