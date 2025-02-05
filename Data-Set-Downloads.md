@@ -1,3 +1,9 @@
+[87] [lacAS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lacAS24.zip)
+
+[86] [lfeTS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lfeTS24.zip)
+
+[85] [yliYKY24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/yliYKY24.zip)
+
 [84] [Ylipolytica_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ylipolytica_SR.xlsx)
 
 [83] [bbfMA24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bbfMA24.zip)
