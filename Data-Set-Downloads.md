@@ -1,3 +1,5 @@
+[84] [Ylipolytica_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ylipolytica_SR.xlsx)
+
 [83] [bbfMA24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bbfMA24.zip)
 
 > Data set for Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]]. Acta Scientific Nutritional Health 9(1): 42-45.
