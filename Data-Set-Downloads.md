@@ -10,6 +10,8 @@
 
 [84] [Ylipolytica_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ylipolytica_SR.xlsx)
 
+> Data set for Lukianto, VR, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Ling, MHT. 2025. [[A Systematic Review (Before 31 August 2024) on the Applications of Yarrowia lipolytica]]. Acta Scientific Microbiology 8(3): 58-65.
+
 [83] [bbfMA24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bbfMA24.zip)
 
 > Data set for Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)]]. Acta Scientific Nutritional Health 9(1): 42-45.
