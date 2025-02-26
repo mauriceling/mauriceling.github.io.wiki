@@ -4,6 +4,8 @@
 
 [87] [lacAS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lacAS24.zip)
 
+> Data set for Senthilkumar, A, Arivazhagan, M, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Lactobacillus acidophilus NCFM (lacAS24)]]. Journal of Clinical Immunology & Microbiology 6(1):1-5.
+
 [86] [lfeTS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lfeTS24.zip)
 
 [85] [yliYKY24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/yliYKY24.zip)
