@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[143] Senthilkumar, A, Arivazhagan, M, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Lactobacillus acidophilus NCFM (lacAS24)]]. Journal of Clinical Immunology & Microbiology 6(1):1-5.
+
 [142] Lukianto, VR, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Ling, MHT. 2025. [[A Systematic Review (Before 31 August 2024) on the Applications of Yarrowia lipolytica]]. Acta Scientific Microbiology 8(3): 58-65.
 
 [141] Kumaran, V, Ganesh, VV, King, JE, Kiatfuangfung, P, Seah, ZX, Ling, MHT. 2025. [[Drug Availability is the Most Important Factor in Controlling Substance Abuse]]. Acta Scientific Medical Sciences 9(2): 47-51.
