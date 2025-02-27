@@ -1,6 +1,4 @@
-[89] [ecoMAL25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ecoMAL25.zip)
-
-[88] [ebeTBSW25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ebeTBSW25.zip)
+[88] [ecoMAL25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ecoMAL25.zip) and [ebeTBSW25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ebeTBSW25.zip)
 
 [87] [lacAS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lacAS24.zip)
 
