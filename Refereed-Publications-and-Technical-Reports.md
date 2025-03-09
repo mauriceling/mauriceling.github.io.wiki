@@ -1,5 +1,9 @@
 ## My Refereed Publications
 
+[145] Saisudhanbabu, T, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Limosilactobacillus fermentum EFEL6800 (lfeTS24)]]. 
+
+[144] Wong, TBS, Le, MA, Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Models of Escherichia coli BL21 (ebeTBSW25) and MG1655 (ecoMAL25)]]. 
+
 [143] Senthilkumar, A, Arivazhagan, M, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Lactobacillus acidophilus NCFM (lacAS24)]]. Journal of Clinical Immunology & Microbiology 6(1):1-5.
 
 [142] Lukianto, VR, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Ling, MHT. 2025. [[A Systematic Review (Before 31 August 2024) on the Applications of Yarrowia lipolytica]]. Acta Scientific Microbiology 8(3): 58-65.
