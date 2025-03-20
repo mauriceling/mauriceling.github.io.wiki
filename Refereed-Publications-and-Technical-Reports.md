@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[147] Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Yarrowia lipolytica CLIB122 (yliYKY24)]].
+
 [146] Lai, LJE, Ling, MHT. 2025. [[A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana]].
 
 [145] Saisudhanbabu, T, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Limosilactobacillus fermentum EFEL6800 (lfeTS24)]]. 
