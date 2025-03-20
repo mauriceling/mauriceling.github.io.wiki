@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[146] Lai, LJE, Ling, MHT. 2025. [[A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana]].
+
 [145] Saisudhanbabu, T, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Limosilactobacillus fermentum EFEL6800 (lfeTS24)]]. 
 
 [144] Wong, TBS, Le, MA, Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Models of Escherichia coli BL21 (ebeTBSW25) and MG1655 (ecoMAL25)]]. Scholastic Medical Sciences 3(2): 01-04.
