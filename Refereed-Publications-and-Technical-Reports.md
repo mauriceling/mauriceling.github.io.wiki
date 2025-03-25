@@ -1,5 +1,7 @@
 ## My Refereed Publications
 
+[148] Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. 
+
 [147] Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Yarrowia lipolytica CLIB122 (yliYKY24)]].
 
 [146] Lai, LJE, Ling, MHT. 2025. [[A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana]].
