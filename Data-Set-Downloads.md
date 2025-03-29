@@ -4,6 +4,8 @@
 
 [90] [OatBanana_HighBP_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/OatBanana_HighBP_SR.xlsx)
 
+> Data set for Lai, LJE, Ling, MHT. 2025. [[A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana]]. Scholastic Medical Sciences 3(2): 01-09.
+
 [89] [Oats_Stroke_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oats_Stroke_SR.xlsx)
 
 [88] [ecoMAL25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ecoMAL25.zip) and [ebeTBSW25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ebeTBSW25.zip)
