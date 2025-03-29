@@ -1,0 +1,7 @@
+**Citation:** Saisudhanbabu, T, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. Ab Initio Whole Cell Kinetic Model of Limosilactobacillus fermentum EFEL6800 (lfeTS24). EC Clinical and Medical Case Reports 8(4): 01-04.
+
+Link to [[PDF](https://ecronicon.net/assets/eccmc/pdf/ECCMC-08-01012.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B145%5D%20lfeTS24.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lfeTS24.zip)] links to my archive.
+
+> Limosilactobacillus fermentum is found in the gastrointestinal tract of various animals, including human, with potential probiotic properties. A recent study shows that kale juice fermented with L. fermentum EFEL6800 has high kaempferol and quercetin levels, suggesting it a potential candidate for further metabolic engineering for probiotic applications. Kinetic model (KM) is an important tool to guide metabolic engineering but there is no KM of L. fermentum to-date. In this study, we present a whole cell simulatable KM for L. fermentum EFEL6800, IfeTS24, constructed using ab initio approach by identifying enzymes from its genome. The resulting model consists of 931 metabolites, 302 enzymes with corresponding transcriptions and translations, and 853 enzymatic reactions. This can be a baseline model for incorporating other cellular and growth processes, or as a system to examine cellular resource allocations necessary for engineering.
