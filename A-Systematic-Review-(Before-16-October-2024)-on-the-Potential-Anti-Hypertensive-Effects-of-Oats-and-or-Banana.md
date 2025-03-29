@@ -1,0 +1,7 @@
+**Citation:** Lai, LJE, Ling, MHT. 2025. A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana. Scholastic Medical Sciences 3(2): 01-09.
+
+Link to [[PDF](https://ecronicon.net/assets/eccmc/pdf/ECCMC-08-01012.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B146%5D%20Antihypertensive%20Oats%20Bananas.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/OatBanana_HighBP_SR.xlsx)] links to my archive.
+
+> With the increasing prevalence of hypertension globally, easily accessible preventive measures are of rising popularity; such as, the addition of oats and bananas into one’s diet. However, the effects of oats and banana consumption have not been systematically reviewed. Hence, we conduct a systematic review on the potential anti-hypertensive effects of oats and/or banana using studies indexed in PubMed prior to 16 October 2024. 22 of 171 initial articles included and classified into three main themes: (i) antihypertensive effects of oats, (ii) antihypertensive effects of bananas, and (iii) factors affecting adherence to regular consumption of oats / bananas. We find that oats or bananas do have anti-hypertensive benefits but must be consumed regularly and consistently for an extended period for their benefits. There are no studies examining the potential synergistic anti-hypertensive effects of oats and banana consumption; hence, a potential area for future work.
