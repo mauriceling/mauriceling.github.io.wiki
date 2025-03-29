@@ -16,6 +16,8 @@
 
 [86] [lfeTS24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lfeTS24.zip)
 
+> Data set for Saisudhanbabu, T, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Limosilactobacillus fermentum EFEL6800 (lfeTS24)]]. EC Clinical and Medical Case Reports 8(4): 01-04.
+
 [85] [yliYKY24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/yliYKY24.zip)
 
 [84] [Ylipolytica_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ylipolytica_SR.xlsx)
