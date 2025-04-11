@@ -22,6 +22,8 @@
 
 [85] [yliYKY24.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/yliYKY24.zip)
 
+> Data set for Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Yarrowia lipolytica CLIB122 (yliYKY24)]]. Medicon Medical Sciences 8(4): 01-06.
+
 [84] [Ylipolytica_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ylipolytica_SR.xlsx)
 
 > Data set for Lukianto, VR, Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Ling, MHT. 2025. [[A Systematic Review (Before 31 August 2024) on the Applications of Yarrowia lipolytica]]. Acta Scientific Microbiology 8(3): 58-65.
