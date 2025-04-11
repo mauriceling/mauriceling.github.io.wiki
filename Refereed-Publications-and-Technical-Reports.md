@@ -1,5 +1,9 @@
 ## My Refereed Publications
 
+[150] Ling, MHT. 2025. [[Science/Education Portraits XI: The Advent of Vibe Coding]]
+
+[149] Soh, JK,Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]].
+
 [148] Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. 
 
 [147] Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Yarrowia lipolytica CLIB122 (yliYKY24)]].
