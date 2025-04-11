@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[150] Ling, MHT. 2025. [[Science/Education Portraits XI: The Advent of Vibe Coding]]
+[150] Ling, MHT. 2025. [Science/Education Portraits XI: The Advent of Vibe Coding](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-XI%3A-The-Advent-of-Vibe-Coding).
 
 [149] Soh, JK,Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]].
 
