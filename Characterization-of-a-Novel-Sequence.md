@@ -1,4 +1,4 @@
-**Citation:** Zahroh, H, Wan Rosli, WR, Prasasty, VD, Maurice HT Ling, MHT, Khan, AM. 2025. Characterization of a Novel Sequence. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 5, Pages 21-34. Oxford: Elsevier. ISBN 978-0-323-95503-4.
+**Citation:** Zahroh, H, Wan Rosli, WR, Prasasty, VD, Ling, MHT, Khan, AM. 2025. Characterization of a Novel Sequence. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 5, Pages 21-34. Oxford: Elsevier. ISBN 978-0-323-95503-4.
 
 Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002815)].
 
