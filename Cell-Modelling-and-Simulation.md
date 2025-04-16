@@ -1,4 +1,4 @@
-**Citation:** Low, KKM, Ling, MHT. 2024. Cell Modelling and Simulation. To appear in Encyclopedia of Bioinformatics and Computational Biology, 2nd edition. 
+**Citation:** 6.	Low, KKM, Ling, MHT. 2025. Cell Modelling and Simulation. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 4, Pages 445-455. Oxford: Elsevier. ISBN 978-0-323-95503-4.
 
 Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
 
