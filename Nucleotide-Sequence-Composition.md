@@ -1,4 +1,4 @@
-Citation: Tang, AY, Ling, MHT. 2024. Nucleotide Sequence Composition.
+Citation: 153.	Tang, AY, Ling, MHT. 2025. Nucleotide Sequence Composition. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 5, Pages 35-40. Oxford: Elsevier. ISBN 978-0-323-95503-4.
 
 Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002323)]
 
