@@ -306,19 +306,21 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Refereed Book Chapters
 
-[B19] Tang, AY, Ling, MHT. 2024. [[Nucleotide Sequence Composition]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002323)]
+[B20] Zahroh, H, Wan Rosli, WR, Prasasty, VD, Maurice HT Ling, MHT, Khan, AM. 2025. [[Characterization of a Novel Sequence]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 21-34. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002815)]
 
-[B18] Ling, MHT. 2024. [[Characterization of Transcriptional Activities]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002281)]
+[B19] Tang, AY, Ling, MHT. 2025. [[Nucleotide Sequence Composition]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 35-40. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002323)]
 
-[B17] Ling, MHT. 2024. [[Survey of Antisense Transcription]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002244)]
+[B18] Ling, MHT. 2025. [[Characterization of Transcriptional Activities]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 408-422. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002281)]
 
-[B16] Tang, AY, Ling, MHT. 2024. [[Analyzing Transcriptome-Phenotype Correlations]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002256)]
+[B17] Ling, MHT. 2025. [[Survey of Antisense Transcription]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 393-398. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002244)]
 
-[B15] Low, KKM, Ling, MHT. 2024. [[Cell Modelling and Simulation]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
+[B16] Tang, AY, Ling, MHT. 2025. [[Analyzing Transcriptome-Phenotype Correlations]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 384-392. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002256)]
 
-[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2024. [[Experimenting the Unexperimentable with Digital Organisms]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000695)]
+[B15] Low, KKM, Ling, MHT. 2025. [[Cell Modelling and Simulation]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 445-455. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
 
-[B13] Sim, BJH, Tan, NTF, Ling, MHT. 2024. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]]. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000567)]
+[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2025. [[Experimenting the Unexperimentable with Digital Organisms]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 594-607. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000695)]
+
+[B13] Sim, BJH, Tan, NTF, Ling, MHT. 2025. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 491-498. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000567)]
 
 [B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
 
