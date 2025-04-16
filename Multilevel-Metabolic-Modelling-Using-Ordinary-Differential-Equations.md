@@ -1,4 +1,4 @@
-Citation: Sim, BJH, Tan, NTF, Ling, MHT. 2024. Multilevel Metabolic Modelling Using Ordinary Differential Equations. To appear in Encyclopedia of Bioinformatics and Computational Biology, 2nd edition.
+**Citation:** Sim, BJH, Tan, NTF, Ling, MHT. 2025. Multilevel Metabolic Modelling Using Ordinary Differential Equations. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 4, Pages 491-498. Oxford: Elsevier. ISBN 978-0-323-95503-4.
 
 Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000567)]
 
