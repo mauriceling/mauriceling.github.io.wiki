@@ -1,4 +1,4 @@
-**Citation:** Ling, MHT. 2024. Characterization of Transcriptional Activities.
+**Citation:** Ling, MHT. 2025. Characterization of Transcriptional Activities. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), Encyclopedia of Bioinformatics and Computational Biology (2nd Edition) Volume 5, Pages 408-422. Oxford: Elsevier. ISBN 978-0-323-95503-4.
 
 Link to [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002281)]
 
