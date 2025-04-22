@@ -2,6 +2,8 @@
 
 [91] [KD_Lipids_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/KD_Lipids_SR.xlsx)
 
+> Data set for Soh, JK,Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]]. International Journal of Research in Medical and Clinical Science 3(1): 108-114.
+
 [90] [OatBanana_HighBP_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/OatBanana_HighBP_SR.xlsx)
 
 > Data set for Lai, LJE, Ling, MHT. 2025. [[A Systematic Review (Before 16 October 2024) on the Potential Anti-Hypertensive Effects of Oats and/or Banana]]. Scholastic Medical Sciences 3(2): 01-09.
