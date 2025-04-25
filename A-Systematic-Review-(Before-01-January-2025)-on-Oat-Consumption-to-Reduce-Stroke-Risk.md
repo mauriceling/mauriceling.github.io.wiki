@@ -1,0 +1,7 @@
+**Citation:** Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk. Acta Scientific Nutritional Health 9(5): 06-11.
+
+Link to [[PDF]()].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B148%5D%20Oats%20and%20Stroke.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oats_Stroke_SR.xlsx)] links to my archive.
+
+> Oats has rich nutritional profile and potential health benefits, such as reducing blood pressure and cholesterol level – both of which are risk factors in stroke. Hence, it is conceivable that regular consumption of oats may help to reduce risk of stroke. However, there has been no systematic review to linking oat consumption to reduced stroke risk. Therefore, this systematic review examines whether oat consumption can reduce stroke risk using studies indexed in PubMed prior to 01 January 2025. 173 studies were identified and 9 were included; of which, 4 supporting the notion that oat consumption can reduce stroke risk while 5 do not support. Of the 5 studies that do not support, 4 studies show no evidence that oat consumption increase stroke risk, except an early study. This suggests that oat consumption potentially can reduce stroke risk.
