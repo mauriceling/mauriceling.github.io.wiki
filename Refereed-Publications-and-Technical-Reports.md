@@ -1,8 +1,10 @@
 ## My Refereed Publications
 
+[151] Chew, NL, Soh, JK, Yip, NJL, Lim, CZX, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A 5-Year Systematic Review (01 November 2019 to 31 October 2024) Ergogenic Effects of Caffeine on Endurance and Strength Performance]].
+
 [150] Ling, MHT. 2025. [Science/Education Portraits XI: The Advent of Vibe Coding](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-XI%3A-The-Advent-of-Vibe-Coding). Acta Scientific Computer Sciences 7(2): 03-09.
 
-[149] Soh, JK,Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]]. International Journal of Research in Medical and Clinical Science 3(1): 108-114.
+[149] Soh, JK, Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]]. International Journal of Research in Medical and Clinical Science 3(1): 108-114.
 
 [148] Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. 
 
