@@ -10,6 +10,8 @@
 
 [89] [Oats_Stroke_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oats_Stroke_SR.xlsx)
 
+> Data set for Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. Acta Scientific Nutritional Health 9(5): 06-11.
+
 [88] [ecoMAL25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ecoMAL25.zip) and [ebeTBSW25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ebeTBSW25.zip)
 
 > Data set for Wong, TBS, Le, MA, Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Models of Escherichia coli BL21 (ebeTBSW25) and MG1655 (ecoMAL25)]]. Scholastic Medical Sciences 3(2): 01-04.
