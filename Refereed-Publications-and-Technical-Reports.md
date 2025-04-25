@@ -6,7 +6,7 @@
 
 [149] Soh, JK, Yip, NJL, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 15 October 2024) on the Effects of Ketogenic Diet on Blood Lipid Levels]]. International Journal of Research in Medical and Clinical Science 3(1): 108-114.
 
-[148] Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. 
+[148] Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk]]. Acta Scientific Nutritional Health 9(5): 06-11.
 
 [147] Yeo, KY, Arivazhagan, M, Senthilkumar, A, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025. [[Ab Initio Whole Cell Kinetic Model of Yarrowia lipolytica CLIB122 (yliYKY24)]]. Medicon Medical Sciences 8(4): 01-06.
 
