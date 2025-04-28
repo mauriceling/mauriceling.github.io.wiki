@@ -1,6 +1,6 @@
 **Citation:** Yip, NJL, Soh, JK, Lim, CZX, Chew, NL, Sng, RK, Sim, EYC, Ling, MHT. 2025. A Systematic Review (Before 01 January 2025) on Oat Consumption to Reduce Stroke Risk. Acta Scientific Nutritional Health 9(5): 06-11.
 
-Link to [[PDF]()].
+Link to [[PDF](https://actascientific.com/ASNH/pdf/ASNH-09-1515.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B148%5D%20Oats%20and%20Stroke.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Oats_Stroke_SR.xlsx)] links to my archive.
 
