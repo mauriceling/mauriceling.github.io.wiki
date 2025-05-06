@@ -350,6 +350,8 @@ Cross-Species Full-Text Gene Normalization.](https://github.com/mauriceling/maur
 
 ## My Monographs and Collections
 
+[M8] Ling, MHT. 2025. 20 Years of Scientific Training in 100 Manuscripts (2001 – 2020). ISBN 978-1-304-26622-4. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.epub)] [[Purchase Link](https://www.lulu.com/shop/maurice-ht-ling/20-years-of-scientific-training-in-100-manuscripts-2001-2020/ebook/product-w8v72j.html)]
+
 [M7] Ling, MHT. 2023. Two-Thirds. ISBN 978-1-312-16410-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/TwoThirds_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/two-thirds/ebook/product-kvnvv7d.html)]
 
 [M6] Ling, MHT. 2019. Autobiographic Verses, Volume 1. ISBN 978-1-79476-063-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/AutobiographicVerses1_100_1stEd.pdf)] [[Purchase Link](http://www.lulu.com/shop/maurice-ling/autobiographic-verses-volume-1/ebook/product-24329153.html)]
