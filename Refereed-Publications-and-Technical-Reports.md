@@ -1,6 +1,6 @@
 ## My Refereed Publications
 
-[151] Chew, NL, Soh, JK, Yip, NJL, Lim, CZX, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A 5-Year Systematic Review (01 November 2019 to 31 October 2024) Ergogenic Effects of Caffeine on Endurance and Strength Performance]].
+[151] Chew, NL, Soh, JK, Yip, NJL, Lim, CZX, Sng, RK, Sim, EYC, Ling, MHT. 2025. [[A 5-Year Systematic Review (01 November 2019 to 31 October 2024) Ergogenic Effects of Caffeine on Endurance and Strength Performance]]. Medicon Medical Sciences 8(5): 23-36.
 
 [150] Ling, MHT. 2025. [Science/Education Portraits XI: The Advent of Vibe Coding](https://github.com/mauriceling/mauriceling.github.io/wiki/Science-Education-Portraits-XI%3A-The-Advent-of-Vibe-Coding). Acta Scientific Computer Sciences 7(2): 03-09.
 
