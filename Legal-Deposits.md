@@ -2,6 +2,8 @@
 
 Selected works have been formally deposited with the National Library Board (NLB), Singapore, for archival and public access under the Legal Deposit system. These works represent key milestones in my professional and reflective journey.
 
-| Title | Legal Deposit Receipt | NLB Record | GitHub Link |
+| Title | Legal Deposit Receipt | NLB Record | Links|
 |-------|-----------------------|------------|-------------|
-| Six Years of Melbourne: July 2002 to April 2008. | [D-250508-012](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd-LegalDeposit.pdf) | [NLB Record – Pending] | [PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.pdf) |
+| Six Years of Melbourne: July 2002 to April 2008 | [D-250508-012](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd-LegalDeposit.pdf) | [NLB Record – Pending] | [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.epub)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/six-years-of-melbourne-july-2002-to-april-2008/ebook/product-1rejwdgz.html)] |
+| Two-Thirds | D-250509-008 | | [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/TwoThirds_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/two-thirds/ebook/product-kvnvv7d.html)] |
+| 20 Years of Scientific Training in 100 Manuscripts (2001 – 2020) | D-250509-007 | | [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.epub)] [[Purchase Link](https://www.lulu.com/shop/maurice-ht-ling/20-years-of-scientific-training-in-100-manuscripts-2001-2020/ebook/product-w8v72j.html)] |
