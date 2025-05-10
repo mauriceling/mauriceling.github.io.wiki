@@ -1,6 +1,6 @@
 ## Legal Deposits at National Library Board, Singapore
 
-This section documents the works I have formally deposited with the National Library Board of Singapore — an act of public archiving to preserve personal truths. Each deposit marks a thread in the tapestry of my lived experience, offered not for fame but for continuity. These materials, once private thoughts or quiet labours, now stand in the commons — to be witnessed, remembered, and, perhaps, to seed meaning beyond my time.
+This section documents the works I have formally deposited with the National Library Board of Singapore — an act of public archiving to preserve personal truths, and also required by law. Each deposit marks a thread in the tapestry of my lived experience, offered not for fame but for continuity. These materials, once private thoughts or quiet labours, now stand in the commons — to be witnessed, remembered, and, perhaps, to seed meaning beyond my time.
 
 | Title | Legal Deposit Receipt | NLB Record | Links|
 |-------|-----------------------|------------|-------------|
