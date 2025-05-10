@@ -1,6 +1,6 @@
 ## Legal Deposits at National Library Board, Singapore
 
-Selected works have been formally deposited with the National Library Board (NLB), Singapore, for archival and public access under the Legal Deposit system. These works represent key milestones in my professional and reflective journey.
+This section documents the works I have formally deposited with the National Library Board of Singapore — an act of public archiving to preserve personal truths. Each deposit marks a thread in the tapestry of my lived experience, offered not for fame but for continuity. These materials, once private thoughts or quiet labours, now stand in the commons — to be witnessed, remembered, and, perhaps, to seed meaning beyond my time.
 
 | Title | Legal Deposit Receipt | NLB Record | Links|
 |-------|-----------------------|------------|-------------|
