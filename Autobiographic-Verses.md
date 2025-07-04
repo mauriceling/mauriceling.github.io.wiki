@@ -10,6 +10,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 
 ***
 [[Autobiographic Verses 1 to 100]]
+[[Autobiographic Verses 101 to 200]]
 ***
 
 1. [[Cleansing the Hidden]]. July 04, 2025.
@@ -168,40 +169,3 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[离合岁月]]. August 09, 2022.
 1. [[诗两百]]. August 09, 2022.
 1. [[卤猪脚]]. August 09, 2022.
-1. [[咸蛋]]. August 06, 2022.
-1. [[润粥]]. August 06, 2022.
-1. [[欢送宇涵]]. August 05, 2022.
-1. [[老友]]. August 05, 2022.
-1. [[观望]]. July 21, 2022.
-1. [[放下]]. July 17, 2022.
-1. [[冲劲]]. July 13, 2022.
-1. [[AutoX]]. July 10, 2022.
-1. [[多串]]. July 10, 2022.
-1. [[Writing Proposal]]. July 05, 2022.
-1. [[Monday]]. June 19, 2022.
-1. [[Blue Heelers T-Shirt]]. June 18, 2022.
-1. [[无患子]]. June 18, 2022.
-1. [[五月]]. June 14, 2022.
-1. [[房有蟑螂]]. June 02, 2022.
-1. [[Maybe A Chapter Closed]]. May 17, 2022.
-1. [[望壬子]]. May 10, 2022.
-1. [[泡姜]]. May 03, 2022.
-1. [[小宝宝]]. May 02, 2022.
-1. [[核桃串]]. April 29, 2022.
-1. [[蜜蜡]]. April 13, 2022.
-1. [[叔夜]]. April 10, 2022.
-1. [[轮回]]. April 10, 2022.
-1. [[小黄牛]]. April 10, 2022.
-1. [[仰山涛]]. April 9, 2022.
-1. [[Positive Day 5]]. March 6, 2022.
-1. [[Positive Day 4]]. March 5, 2022.
-1. [[Positive Day 3]]. March 4, 2022.
-1. [[Positive Day 2]]. March 3, 2022.
-1. [[Positive Day 1]]. March 2, 2022.
-1. [[1049 Days]]. February 26, 2022.
-1. [[重组柏香]]. February 26, 2022.
-1. [[双月]]. February 10, 2022.
-1. [[心忧]]. February 10, 2022.
-1. [[四老六样]]. January 22, 2022.
-1. [[贵哥结缘]]. January 19, 2022.
-1. [[菩提老三样]]. January 1, 2022.
