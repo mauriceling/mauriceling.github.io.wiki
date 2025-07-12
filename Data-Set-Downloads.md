@@ -2,11 +2,19 @@
 
 [96] [bsuN33SS25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bsuN33SS25.zip)
 
+> Data set for Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
+
 [95] [bshSM25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bshSM25.zip)
+
+> Data set for Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
 
 [94] [bsuGR25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bsuGR25.zip)
 
+> Data set for Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
+
 [93] [bsuLL25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bsuLL25.zip)
+
+> Data set for Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
 
 [92] [Caffeine_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Caffeine_SR.xlsx)
 
