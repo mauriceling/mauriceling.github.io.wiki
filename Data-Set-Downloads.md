@@ -1,5 +1,7 @@
 [97] [Digital_Organisms_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Digital_Organisms_SR.xlsx)
 
+> Data set for Matarage, ML, Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Ling, MHT. 2025. [[Systematic Review (Up to 31 January 2025) on the Applications of Digital Organisms]]. Acta Scientific Microbiology 8(8): 14-26.
+
 [96] [bsuN33SS25.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bsuN33SS25.zip)
 
 > Data set for Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
