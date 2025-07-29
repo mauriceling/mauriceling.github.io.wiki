@@ -14,6 +14,8 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[自有时]]. July 29, 2025.
+1. [[Classes Ahead]]. July 29, 2025.
 1. [[Hundredfold]]. July 24, 2025.
 1. [[Anchored Light]]. July 24, 2025.
 1. [[Lightship's Entree]]. July 24, 2025.
