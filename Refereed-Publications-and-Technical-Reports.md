@@ -3,6 +3,10 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
+[156] Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]].
+
+[155] Ling, MHT. 2025. [[Science/Education Portraits XII – Continual Harvest Framework as a Meta-Coaching Framework]].
+
 [154] Matarage, ML, Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Ling, MHT. 2025. [[Systematic Review (Up to 31 January 2025) on the Applications of Digital Organisms]]. Acta Scientific Microbiology 8(8): 14-26.
 
 [153] Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Matarage, ML, Ling, MHT. 2025. [[Four Ab Initio Whole Cell Kinetic Models of Bacillus subtilis 168 (bsuLL25) 6051-HGW (bshSM25), N33 (bsuN33SS25), FUA2231 (bsuGR25)]]. Journal of Clinical Immunology & Microbiology 6(2): 1-6.
