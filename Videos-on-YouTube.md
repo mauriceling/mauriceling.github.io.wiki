@@ -23,6 +23,7 @@ Nevertheless, please subscribe...
 1. [ZeroOne 2 - Running the "Matrix"](https://youtu.be/MyRfPj_rlxw)
 1. [Generating Simulatable Kinetic Models from Genome-Scale Models](https://youtu.be/y6AkXDkCpok)
 1. [ChemBot_1 vs DumbBot](https://youtu.be/tEJVRFphtLE)
+1. [APOD 0.1.0 (Cashew Nut Butter) Quick Release](https://youtu.be/d9sNzZmZUVc)
 
 ## Video Series: Using Zotero
 1. [Setup Zotero and Connect to Microsoft Word](https://youtu.be/O3oSeqz8XDk)
