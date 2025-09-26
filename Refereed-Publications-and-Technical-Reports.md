@@ -2,6 +2,7 @@
 
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
+[157] Goh, ASM, Thirumalaikumar, S, Kowsalya, K, Ling, MHT. 2025. [[A Scoping Review (To 31 August 2025) of Compartmental Epidemic Models for H1N1 and H3N2 Seasonal Influenza]].
 
 [156] Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]].
 
