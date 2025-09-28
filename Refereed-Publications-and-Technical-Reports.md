@@ -2,6 +2,12 @@
 
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
+<!-- Ling, MHT. 2025. [[Computer as a Spiritual Tool (CAST) 1 – Viewing Yogacara Through the Computing Lens]]. -->
+
+<!-- Ling, MHT. 2025. [[APOD 0.1.0 – Agent Panel On-Demand for Structured Multi-Agent Dialogues]]. -->
+
+<!-- Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]]. -->
+
 [157] Goh, ASM, Thirumalaikumar, S, Kowsalya, K, Ling, MHT. 2025. [[A Scoping Review (To 31 August 2025) of Compartmental Epidemic Models for H1N1 and H3N2 Seasonal Influenza]].
 
 [156] Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]].
