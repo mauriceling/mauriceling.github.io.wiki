@@ -4,6 +4,8 @@
 
 [98] [Influenza_Models.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Influenza_Models.xlsx)
 
+> Data set for Goh, ASM, Thirumalaikumar, S, Kowsalya, K, Ling, MHT. 2025. [[A Scoping Review (To 31 August 2025) of Compartmental Epidemic Models for H1N1 and H3N2 Seasonal Influenza]]. Medicon Medical Sciences 9(4): 15-31.
+
 [97] [Digital_Organisms_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Digital_Organisms_SR.xlsx)
 
 > Data set for Matarage, ML, Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Ling, MHT. 2025. [[Systematic Review (Up to 31 January 2025) on the Applications of Digital Organisms]]. Acta Scientific Microbiology 8(8): 14-26.
