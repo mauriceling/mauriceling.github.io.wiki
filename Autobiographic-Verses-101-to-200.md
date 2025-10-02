@@ -51,7 +51,7 @@
 1. [[择串]]. October 07, 2021.
 1. [[桃核串]]. September 17, 2021.
 1. [[墙上草]]. September 26, 2021.
-1. [[Quiet in A Group]]. September 02,2021. 
+1. [[Quiet in A Group]]. September 02, 2021. 
 1. [[刘老牛]]. August 26, 2021.
 1. [[失眠夜]]. August 14, 2021.
 1. [[Retirement]]. August 01, 2021.
