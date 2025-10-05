@@ -14,6 +14,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[Four Ways of Giving]]. October 05, 2025.
 1. [[寂]]. October 01, 2025.
 1. [[Balancing Now and Future]]. September 21, 2025.
 1. [[十五年之结]]. September 19, 2025.
