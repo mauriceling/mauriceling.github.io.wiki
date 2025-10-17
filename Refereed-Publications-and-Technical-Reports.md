@@ -11,7 +11,7 @@
 
 <!-- Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]]. -->
 
-[159] Ling, MHT. 2025. [[APOD 0.1.0 – Agent Panel On-Demand for Structured Multi-Agent Dialogues]].
+[159] Ling, MHT. 2025. [[APOD 0.1.0 – Agent Panel On-Demand for Structured Multi-Agent Dialogues]]. Acta Scientific Computer Sciences 7(8): 10-13.
 
 [158] Ling, MHT. 2025. [[Computer as a Spiritual Tool (CAST) 1 – Viewing Yogacara Through the Computing Lens]]. Acta Scientific Computer Sciences
 7(8): 01-07.
