@@ -1,4 +1,4 @@
-Citation: Ling, MHT. 2025. Computer as a Spiritual Tool (CAST) 1 – Viewing Yogacara Through the Computing Lens. Acta Scientific Computer Sciences 7(8): 01-07.
+Citation: Ling, MHT. 2025. Computer as a Spiritual Tool (CAST) 1 – Viewing Yogacara Through the Computing Lens. Acta Scientific Computer Sciences 7(8): 03-09.
 
 Link to [[PDF](https://actascientific.com/ASCS/pdf/ASCS-07-0592.pdf)].
 
