@@ -18,9 +18,9 @@
 
 [157] Goh, ASM, Thirumalaikumar, S, Kowsalya, K, Ling, MHT. 2025. [[A Scoping Review (To 31 August 2025) of Compartmental Epidemic Models for H1N1 and H3N2 Seasonal Influenza]]. Medicon Medical Sciences 9(4): 15-31.
 
-[156] Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]].
+[156] Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]]. International Journal of Research in Medical and Clinical Science 3(2): 77-80.
 
-[155] Ling, MHT. 2025. [[Science/Education Portraits XII – Continual Harvest Framework as a Meta-Coaching Framework]].
+[155] Ling, MHT. 2025. [[Science/Education Portraits XII – Continual Harvest Framework as a Meta-Coaching Framework]]. International Journal of Research in Medical and Clinical Science 3(2): 66-76.
 
 [154] Matarage, ML, Maiyappan, S, Sim, SSY, Ramesh, G, Low, L, Ling, MHT. 2025. [[Systematic Review (Up to 31 January 2025) on the Applications of Digital Organisms]]. Acta Scientific Microbiology 8(8): 14-26.
 
