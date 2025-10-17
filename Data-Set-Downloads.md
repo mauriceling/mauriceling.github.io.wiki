@@ -6,6 +6,8 @@
 
 [100] [UniKin2.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin2.zip)
 
+> Data set for Ambel, W, Tan, LP, Toh, D, Thirunavukarasu, D, Natarajan, K, Ling, MHT. 2025. [[UniKin2 – A Universal, Pan-Reactome Kinetic Model]]. International Journal of Research in Medical and Clinical Science 3(2): 77-80.
+
 [99] [Refugees_Healthcare.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Refugees_Healthcare.xlsx)
 
 [98] [Influenza_Models.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Influenza_Models.xlsx)
