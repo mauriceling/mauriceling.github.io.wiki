@@ -1,0 +1,7 @@
+Citation: Ling, MHT. 2025. APOD 0.1.0 – Agent Panel On-Demand for Structured Multi-Agent Dialogues. Acta Scientific Computer Sciences 7(8): 10-13.
+
+Link to [[PDF](https://actascientific.com/ASCS/pdf/ASCS-07-0593.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B158%5D%20CAST%201.pdf)] link to my archive, link to the [[repository](https://github.com/mauriceling/apod)], and link to the [[video demonstration](https://www.youtube.com/watch?v=d9sNzZmZUVc)].
+
+> Panels of experts have long been used as mechanisms for reflection, debate, and consensus-building. However, convening such panels requires resources, coordination, and access to diverse expertise, which are not always feasible. With the rise of AI-based language models, it has become possible to simulate multi-agent panels that represent diverse perspectives in structured dialogues. Here, I introduce APOD (Agent Panel On-Demand) version 0.1.0, a Python-based framework that generates structured multi-agent dialogues among configurable AI personas. Each persona embodies a cognitive bias, communication style, and domain expertise. APOD supports reproducible, turn-based dialogues, logging in Markdown/Wiki formats, and moderator-driven synthesis. This paper describes the motivations, design, architecture, and a demonstration of APOD.
