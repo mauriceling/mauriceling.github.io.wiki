@@ -199,7 +199,7 @@ Number of manuscripts equivalents are computed as follow: Each peer-reviewed man
 | $30200
 |}
 
-Number of manuscripts equivalents = <b>175.8</b> comprising of 
+Number of manuscripts equivalents = <b>176.4</b> comprising of 
 {| class="wikitable sortable"
 |-
 ! Type of Publication
@@ -215,16 +215,16 @@ Number of manuscripts equivalents = <b>175.8</b> comprising of
 | 3.0
 |-
 | Book chapters (peer-reviewed and un-reviewed)
-| 19
-| 5.7
+| 20
+| 6.0
 |-
 | Technical reports, Un-reviewed manuscripts, Abstracts, Posters and Talks
-| 41
-| 4.1
+| 44
+| 4.4
 |-
 | Total:
-| 228
-| 175.8
+| 232
+| 176.4
 |}
 
-<b>My gross grant amount of <u>$633280</u> (before any of my listed deductions) divided by <u>175.8</u> manuscript equivalents still put me at <u>$3603</u> per manuscript equivalent.</b>
+<b>My gross grant amount of <u>$633280</u> (before any of my listed deductions) divided by <u>176.4</u> manuscript equivalents still put me at <u>$3590</u> per manuscript equivalent.</b>
