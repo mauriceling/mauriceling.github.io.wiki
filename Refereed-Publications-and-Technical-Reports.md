@@ -9,7 +9,7 @@
 
 [161] Khoo, JY, Lee, ZCL, Lim, MJE, Ling, MHT. 2025. [[A 10-Year Systematic Review (01 May 2015 to 30 April 2025) on the Benefits of Human Colostrum (Early Breast Milk)]].
 
-[160] Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]]. 
+[160] Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]]. Acta Scientific Medical Sciences 9(11): 48-64.
 
 [159] Ling, MHT. 2025. [[APOD 0.1.0 – Agent Panel On-Demand for Structured Multi-Agent Dialogues]]. Acta Scientific Computer Sciences 7(8): 10-13.
 
