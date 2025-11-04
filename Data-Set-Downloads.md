@@ -10,7 +10,7 @@
 
 [99] [Refugees_Healthcare.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Refugees_Healthcare.xlsx)
 
-> Data set for Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]].
+> Data set for Thirumalaikumar, S, Kowsalya, K, Goh, ASM, Ling, MHT. 2025. [[A 10-Year (01 January 2014 to 31 December 2024) Systematic Review on Healthcare Barriers Faced by Refugees and Asylum Seekers in India]]. Acta Scientific Medical Sciences 9(11): 48-64.
 
 [98] [Influenza_Models.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Influenza_Models.xlsx)
 
