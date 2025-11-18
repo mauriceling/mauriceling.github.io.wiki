@@ -8,7 +8,7 @@
 
 [101] [GutMicrobiome_MentalHealth.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GutMicrobiome_MentalHealth.xlsx)
 
-> Data set for Lim, MJE, Khoo, JY, Lee, ZCL, Ling, MHT. 2025. [[An Umbrella Review (To 30 April 2025) of the Impact of Gut Microbiome on Mental Health]].
+> Data set for Lim, MJE, Khoo, JY, Lee, ZCL, Ling, MHT. 2025. [[An Umbrella Review (To 30 April 2025) of the Impact of Gut Microbiome on Mental Health]]. Acta Scientific Nutritional Health 9(12): 16-28.
 
 [100] [UniKin2.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/UniKin2.zip)
 
