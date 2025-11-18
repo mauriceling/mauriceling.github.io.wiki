@@ -1,0 +1,7 @@
+**Citation:** Khoo, JY, Lee, ZCL, Lim, MJE, Ling, MHT. 2025. A 10-Year Systematic Review (01 May 2015 to 30 April 2025) on the Benefits of Human Colostrum (Early Breast Milk). Medicon Medical Sciences 9(5): 17-27.
+
+Link to [[PDF](https://themedicon.com/pdf/medicalsciences/MCMS-09-325.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B161%5D%20Benefits%20of%20Colostrum.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Colostrum_SR.xlsx)] links to my archive.
+
+> The human colostrum is the first milk produced by mothers after childbirth and is crucial in the development of newborns due to its nutritional quality. Further to its role in development, components within colostrum also confer immunoprotection. To further understand the benefits of human colostrum, a systematic review was conducted based on studies conducted within a 10-year period from 1 May 2015 to 30 Apr 2025. A search performed on PubMed revealed 170 articles, and 22 primary articles included for this review. These 22 articles were categorized into 3 themes; namely, (i) development aspects of newborns, (ii) protective effects in newborns, (iii) colostrum’s role in formation of gut microbiota in newborns. This review shows that human colostrum is beneficial to newborns, and there is merit in encouraging breastfeeding infants.
