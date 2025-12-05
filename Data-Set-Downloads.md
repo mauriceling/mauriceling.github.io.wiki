@@ -1,3 +1,11 @@
+[108] [hinSAH26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/hinSAH26.zip)
+
+[107] [taqTT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/taqTT26.zip)
+
+[106] [stheVS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stheVS26.zip)
+
+[105] [spnLHP26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/spnLHP26.zip)
+
 [104] [lcaKKNC26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lcaKKNC26.zip)
 
 [103] [Colostrum_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Colostrum_SR.xlsx)
