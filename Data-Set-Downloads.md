@@ -12,6 +12,8 @@
 
 [107] [taqTT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/taqTT26.zip)
 
+> Data set for Tay, TZX, Dhinakaran, ML, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Thermus aquaticus Y51MC23 (taqTT26)]]. Scholastic Medical Sciences 3(1): 01-04.
+
 [106] [stheVS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stheVS26.zip)
 
 [105] [spnLHP26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/spnLHP26.zip)
