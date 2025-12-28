@@ -3,6 +3,8 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
+[164] Tay, TZX, Dhinakaran, ML, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[[Ab Initio Whole Cell Kinetic Model of Thermus aquaticus Y51MC23 (taqTT26)]]. Scholastic Medical Sciences 3(1): 01-04.
+
 [163] Lee, ZCL, Lim, MJE, Khoo, JY, Ling, MHT. 2025. [[A 10-Year Systematic Review (01 May 2015 to 30 April 2025) on the Effects of Oats Consumption on Gut Microbiome]]. EC Clinical and Medical Case Reports 8(12): 01-23.
 
 [162] Lim, MJE, Khoo, JY, Lee, ZCL, Ling, MHT. 2025. [[An Umbrella Review (To 30 April 2025) of the Impact of Gut Microbiome on Mental Health]]. Acta Scientific Nutritional Health 9(12): 16-28.
