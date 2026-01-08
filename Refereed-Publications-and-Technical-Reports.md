@@ -3,6 +3,14 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
+[168] Ambel, W, Ling, MHT. 2026. [[SiPy 0.7.0 – R-Based ANOVA and Survival Analyses]]. Open Access Journal of Science
+
+[167] Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
+
+[166] [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology
+
+[165] Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus thermophilus STH_CIRM_65 (stheVS26)]]. Acta Scientific Nutritional Health 
+
 [164] Tay, TZX, Dhinakaran, ML, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Thermus aquaticus Y51MC23 (taqTT26)]]. Scholastic Medical Sciences 3(1): 01-04.
 
 [163] Lee, ZCL, Lim, MJE, Khoo, JY, Ling, MHT. 2025. [[A 10-Year Systematic Review (01 May 2015 to 30 April 2025) on the Effects of Oats Consumption on Gut Microbiome]]. EC Clinical and Medical Case Reports 8(12): 01-23.
