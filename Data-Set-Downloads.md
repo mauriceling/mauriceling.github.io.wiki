@@ -2,6 +2,8 @@
 
 [112] [stjDNV26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stjDNV26.zip)
 
+> Data set for Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
+
 [111] [ddsAAR26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ddsAAR26.zip)
 
 [110] [caccSM26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/caccSM26.zip)
