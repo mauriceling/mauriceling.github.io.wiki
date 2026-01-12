@@ -3,11 +3,15 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
+[170] RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Desulfovibrio desulfuricans L4 (ddsAAR26)]]. Journal of Clinical Immunology & Microbiology
+
+[169] Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus pneumoniae NCTC 7465 (spnLHP26)]]. Clareus Scientific Medical Sciences
+
 [168] Ambel, W, Ling, MHT. 2026. [[SiPy 0.7.0 – R-Based ANOVA and Survival Analyses]]. Open Access Journal of Science 9: 1-5.
 
 [167] Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
 
-[166] [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology
+[166] Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, RajKumar, AA, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology
 
 [165] Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus thermophilus STH_CIRM_65 (stheVS26)]]. Acta Scientific Nutritional Health 
 
