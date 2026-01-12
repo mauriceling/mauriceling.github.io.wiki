@@ -3,7 +3,7 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
-[168] Ambel, W, Ling, MHT. 2026. [[SiPy 0.7.0 – R-Based ANOVA and Survival Analyses]]. Open Access Journal of Science
+[168] Ambel, W, Ling, MHT. 2026. [[SiPy 0.7.0 – R-Based ANOVA and Survival Analyses]]. Open Access Journal of Science 9: 1-5.
 
 [167] Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
 
