@@ -5,7 +5,7 @@
 
 [171] Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium accolens DSM 44278  (caccSM26)]]. EC Clinical and Medical Case Reports
 
-[170] RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Desulfovibrio desulfuricans L4 (ddsAAR26)]]. Journal of Clinical Immunology & Microbiology
+[170] RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Desulfovibrio desulfuricans L4 (ddsAAR26)]]. Journal of Clinical Immunology & Microbiology 7(1): 1-5.
 
 [169] Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus pneumoniae NCTC 7465 (spnLHP26)]]. Clareus Scientific Medical Sciences
 
