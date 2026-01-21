@@ -6,6 +6,8 @@
 
 [111] [ddsAAR26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ddsAAR26.zip)
 
+> Data set for RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Desulfovibrio desulfuricans L4 (ddsAAR26)]]. Journal of Clinical Immunology & Microbiology 7(1): 1-5.
+
 [110] [caccSM26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/caccSM26.zip)
 
 [109] [pdiMLD26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pdiMLD26.zip)
