@@ -1,0 +1,7 @@
+Citation: RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Desulfovibrio desulfuricans L4 (ddsAAR26). Journal of Clinical Immunology & Microbiology 7(1): 1-5.
+
+Link to [[PDF](https://athenaeumpub.com/wp-content/uploads/Ab-initio-Whole-Cell-Kinetic-Model-of-Desulfovibrio-desulfuricans-L4-ddsAAR26.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B170%5D%20ddsAAR26.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/ddsAAR26.zip)] links to my archive.
+
+> Desulfovibrio desulfuricans is a Gram-negative, anaerobic sulfate-reducing bacterium with applications in bioremediation and is likely to involve metabolic engineering and synthetic biology. Metabolic engineering and synthetic biology approaches are often guided by mathematical models. To date, no whole-cell kinetic model has been reported for this organism. In this study, we present an ab initio whole-cell kinetic model of D. desulfuricans L4, ddsAAR26, comprising of 701 metabolites, 275 enzymes with associated transcription and translation processes, and 573 enzymatic reactions, formulated as a system of ordinary differential equations. Enzymatic reactions are represented using Michaelis–Menten kinetics with median kinetic values. This establishes computational framework for future model refinement and extension.
