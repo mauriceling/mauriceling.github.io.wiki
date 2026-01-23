@@ -1,3 +1,5 @@
+[114] [smuLA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/smuLA26.zip)
+
 [113] [cglPS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cglPS26.zip)
 
 [112] [stjDNV26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stjDNV26.zip)
