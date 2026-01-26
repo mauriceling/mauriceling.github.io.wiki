@@ -14,6 +14,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[Another Chapter, Closed]]. January 26, 2026.
 1. [[望李白]]. January 22, 2026.
 1. [[Borrowed Quietness]]. January 21, 2026.
 1. [[The Alarm That Forgot to Stop]]. January 18, 2026.
