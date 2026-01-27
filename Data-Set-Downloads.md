@@ -24,6 +24,8 @@
 
 [105] [spnLHP26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/spnLHP26.zip)
 
+> Data set for Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus pneumoniae NCTC 7465 (spnLHP26)]]. Clareus Scientific Medical Sciences 3(1): 02-07.
+
 [104] [lcaKKNC26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lcaKKNC26.zip)
 
 [103] [Colostrum_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Colostrum_SR.xlsx)
