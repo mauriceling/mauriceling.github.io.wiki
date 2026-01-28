@@ -12,6 +12,8 @@
 
 [110] [caccSM26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/caccSM26.zip)
 
+> Data set for Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium accolens DSM 44278 (caccSM26)]]. EC Clinical and Medical Case Reports 9(2): 01-06.
+
 [109] [pdiMLD26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pdiMLD26.zip)
 
 [108] [hinSAH26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/hinSAH26.zip)
