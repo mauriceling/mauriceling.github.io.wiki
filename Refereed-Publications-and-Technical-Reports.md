@@ -2,6 +2,8 @@
 
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
+[173] Ling, MHT. 2026. [[SiPy 0.8.0 on the Three Legs of Python, R, and Julia]].
+
 [172] Dhinakaran, ML, Tay, TZX, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Parabacteroides distasonis APCS2/PD (pdiMLD26)]]. Acta Scientific Medical Science 
 
 [171] Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium accolens DSM 44278 (caccSM26)]]. EC Clinical and Medical Case Reports 9(2): 01-06.
