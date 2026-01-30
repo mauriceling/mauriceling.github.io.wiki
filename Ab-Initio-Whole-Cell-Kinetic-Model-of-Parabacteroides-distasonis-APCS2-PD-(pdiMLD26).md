@@ -1,0 +1,7 @@
+Citation: Dhinakaran, ML, Tay, TZX, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Parabacteroides distasonis APCS2/PD (pdiMLD26). Acta Scientific Medical Science 10(2): 52-56.
+
+Link to [[PDF](https://actascientific.com/ASMS/pdf/ASMS-10-2207.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B172%5D%20pdiMLD26.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pdiMLD26.zip)] links to my archive.
+
+> Parabacteroids distasonis is a key component of the human gut microbiome, and noted for its ability to produce metabolites that are beneficial for overall gut health. Hence, P. distasonis may be a potential target for metabolic engineering, which can benefit from a whole cell kinetic model. Currently, there are no reported kinetic models for the P. distasonis. Therefore, this study aims to create a whole cell simulatable kinetic model of P. distasonis APCS2/PD using an ab initio approach by identifying enzymes from its published genome. The resulting model, pdiMLD26, encompasses of 703 metabolites, 290 enzymes and 752 enzymatic reactions; which acts as a foundational framework for future research.
