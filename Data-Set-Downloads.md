@@ -16,6 +16,8 @@
 
 [109] [pdiMLD26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/pdiMLD26.zip)
 
+> Data set for Dhinakaran, ML, Tay, TZX, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [Ab Initio Whole Cell Kinetic Model of Parabacteroides distasonis APCS2/PD (pdiMLD26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Model-of-Parabacteroides-distasonis-APCS2-PD-(pdiMLD26)). Acta Scientific Medical Science 10(2): 52-56.
+
 [108] [hinSAH26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/hinSAH26.zip)
 
 [107] [taqTT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/taqTT26.zip)
