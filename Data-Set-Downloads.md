@@ -32,6 +32,8 @@
 
 [104] [lcaKKNC26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/lcaKKNC26.zip)
 
+> Data set for Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, RajKumar, AA, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology 9(2): 03-08.
+
 [103] [Colostrum_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Colostrum_SR.xlsx)
 
 > Data set for Khoo, JY, Lee, ZCL, Lim, MJE, Ling, MHT. 2025. [[A 10-Year Systematic Review (01 May 2015 to 30 April 2025) on the Benefits of Human Colostrum (Early Breast Milk)]]. Medicon Medical Sciences 9(5): 17-27.
