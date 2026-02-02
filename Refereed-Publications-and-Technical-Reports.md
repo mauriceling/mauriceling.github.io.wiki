@@ -16,7 +16,7 @@
 
 [167] Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
 
-[166] Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, RajKumar, AA, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology
+[166] Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Perumal, LH, RajKumar, AA, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Lacticaseibacillus paracasei subspecies paracasei NTU 101 (lcaKKNC26)]]. Acta Scientific Microbiology 9(2): 03-08.
 
 [165] Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus thermophilus STH_CIRM_65 (stheVS26)]]. Acta Scientific Nutritional Health 
 
