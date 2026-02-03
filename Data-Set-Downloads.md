@@ -26,6 +26,8 @@
 
 [106] [stheVS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stheVS26.zip)
 
+> Data set for Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus thermophilus STH_CIRM_65 (stheVS26)]]. Acta Scientific Nutritional Health 10(2): 43-47.
+
 [105] [spnLHP26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/spnLHP26.zip)
 
 > Data set for Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Nanthakumarvani, D, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus pneumoniae NCTC 7465 (spnLHP26)]]. Clareus Scientific Medical Sciences 3(1): 02-07.
