@@ -2,6 +2,9 @@
 
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
+
+[174] Cinco, ANL, Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptomyces murinus CR-43 (smuLA26)]].
+
 [173] Ling, MHT. 2026. [[SiPy 0.8.0 on the Three Legs of Python, R, and Julia]].
 
 [172] Dhinakaran, ML, Tay, TZX, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [Ab Initio Whole Cell Kinetic Model of Parabacteroides distasonis APCS2/PD (pdiMLD26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Model-of-Parabacteroides-distasonis-APCS2-PD-(pdiMLD26)). Acta Scientific Medical Science 10(2): 52-56.
