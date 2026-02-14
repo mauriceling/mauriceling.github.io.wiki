@@ -1,4 +1,4 @@
-[115] [compferm.py](https://github.com/mauriceling/mauriceling.github.io/blob/master/datasets/compferm.py)
+[115] [compferm.py](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/compferm.py)
 
 [114] [smuLA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/smuLA26.zip)
 
