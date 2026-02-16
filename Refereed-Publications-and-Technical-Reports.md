@@ -3,7 +3,7 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
-[174] Cinco, ANL, Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptomyces murinus CR-43 (smuLA26)]].
+[174] Cinco, ANL, Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptomyces murinus CR-43 (smuLA26)]]. Journal of Clinical Immunology & Microbiology 7(1): 1-5.
 
 [173] Ling, MHT. 2026. [[SiPy 0.8.0 on the Three Legs of Python, R, and Julia]].
 
