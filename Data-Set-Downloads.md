@@ -2,6 +2,8 @@
 
 [114] [smuLA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/smuLA26.zip)
 
+> Data set for Cinco, ANL, Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptomyces murinus CR-43 (smuLA26)]]. Journal of Clinical Immunology & Microbiology 7(1): 1-5.
+
 [113] [cglPS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cglPS26.zip)
 
 [112] [stjDNV26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stjDNV26.zip)
