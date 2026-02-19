@@ -1,6 +1,6 @@
 Citation: Ling, MHT. 2026. SiPy 0.8.0 on the Three Legs of Python, R, and Julia. Acta Scientific Computer Sciences 8(1): 01-09.
 
-Link to [[PDF]()].
+Link to [[PDF](https://actascientific.com/ASCS/pdf/ASCS-08-0596.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B173%5D%20SiPy%200.8.0.pdf)] link to my archive.
 
