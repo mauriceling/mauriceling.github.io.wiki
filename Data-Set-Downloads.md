@@ -1,6 +1,6 @@
 [115] [compferm.py](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/compferm.py)
 
-> Data set for Ling, MHT. 2026 [[An Extensible Compartment-Based Ordinary Differential Equation Model to Provide Spatial Heterogeneity of Vertical Bioreactors to Whole Cell Metabolic Models]]. Scholastic Microbiology 1(1): 01-05.
+> Data set for Ling, MHT. 2026. [[An Extensible Compartment-Based Ordinary Differential Equation Model to Provide Spatial Heterogeneity of Vertical Bioreactors to Whole Cell Metabolic Models]]. Scholastic Microbiology 1(1): 01-05.
 
 [114] [smuLA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/smuLA26.zip)
 
