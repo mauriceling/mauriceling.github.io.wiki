@@ -3,9 +3,9 @@
 [[My Refereed Publications Before 2020]]: 75 papers
 ***
 
-[177] Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]].
+[177] Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]]. Clareus Scientific Medical Sciences 3(1): 21-26.
 
-[176] Abul-Hasan, S, Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Haemophilus influenzae FDAARGOS_1560 (hinSAH26)]].
+[176] Abul-Hasan, S, Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Haemophilus influenzae FDAARGOS_1560 (hinSAH26)]]. Medicon Medical Sciences 10(2): 64-68.
 
 [175] Ling, MHT. 2026. [[An Extensible Compartment-Based Ordinary Differential Equation Model to Provide Spatial Heterogeneity of Vertical Bioreactors to Whole Cell Metabolic Models]]. Scholastic Microbiology 1(1): 01-05.
 
