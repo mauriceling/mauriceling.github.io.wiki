@@ -26,6 +26,8 @@
 
 [108] [hinSAH26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/hinSAH26.zip)
 
+> Data set for Abul-Hasan, S, Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Haemophilus influenzae FDAARGOS_1560 (hinSAH26)]]. Medicon Medical Sciences 10(2): 64-68.
+
 [107] [taqTT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/taqTT26.zip)
 
 > Data set for Tay, TZX, Dhinakaran, ML, Murugesu, S, Cinco, ANL, Srinithiksha, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Thermus aquaticus Y51MC23 (taqTT26)]]. Scholastic Medical Sciences 3(1): 01-04.
