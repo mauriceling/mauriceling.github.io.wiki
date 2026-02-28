@@ -8,6 +8,8 @@
 
 [113] [cglPS26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cglPS26.zip)
 
+> Data set for Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]]. Clareus Scientific Medical Sciences 3(1): 21-26.
+
 [112] [stjDNV26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/stjDNV26.zip)
 
 > Data set for Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Verma, S, Abul-Hasan, S, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus salivarius JIM8777 (stjDNV26)]]. American Journal of Pathology & Research 5(1): 1-4.
