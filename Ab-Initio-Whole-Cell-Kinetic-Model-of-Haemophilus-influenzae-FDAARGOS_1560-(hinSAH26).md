@@ -1,0 +1,7 @@
+Citation: Abul-Hasan, S, Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Haemophilus influenzae FDAARGOS_1560 (hinSAH26). Medicon Medical Sciences 10(2): 64-68.
+
+Link to [[PDF](https://themedicon.com/pdf/medicalsciences/MCMS-10-344.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B176%5D%20hinSAH26.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/hinSAH26.zip)] links to my archive.
+
+> Haemophilus influenzae is a human pathogen involved a wide range of infections, and is listed in World Health Organization Bacterial Priority Pathogens List 2024, making it an important organism to study. Whole cell kinetic models (KMs) is a computational tool used study the biology of pathogens and host-pathogen response. Yet, there is no whole cell KM of H. influenzae to-date. This study aims to construct a whole-cell KM of H. influenzae FDAARGOS_1560 using ab initio approach by identifying enzymes from its genome. The resulting simulatable model, hinSAH26, consists of 816 metabolites, 452 enzymes, and 699 enzymatic reactions. This provides a foundation for in silico studies of pathogenic metabolism, identification of critical enzymes, and potential antimicrobial intervention exploration.
