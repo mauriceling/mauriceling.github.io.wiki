@@ -1,0 +1,17 @@
+[M9] Ling, MHT. 2025. Code of Reality. ISBN 978-981-94-3105-2. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/Code%20of%20Reality.pdf)] [[Legal Deposit Completion](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/Code%20of%20Reality%20-%20LegalDeposit.pdf)]
+
+[M8] Ling, MHT. 2025. 20 Years of Scientific Training in 100 Manuscripts (2001 – 2020). ISBN 978-1-304-26622-4. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts.epub)] [[Purchase Link](https://www.lulu.com/shop/maurice-ht-ling/20-years-of-scientific-training-in-100-manuscripts-2001-2020/ebook/product-w8v72j.html)] [[Legal Deposit Completion](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/20%20Years%20of%20Scientific%20Training%20in%20100%20Manuscripts%20-%20Legal%20Deposit.pdf)]
+
+[M7] Ling, MHT. 2023. Two-Thirds. ISBN 978-1-312-16410-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/TwoThirds_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/two-thirds/ebook/product-kvnvv7d.html)] [[Legal Deposit Completion](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/TwoThirds_1stEd%20-%20Legal%20Deposit.pdf)]
+
+[M6] Ling, MHT. 2019. Autobiographic Verses, Volume 1. ISBN 978-1-79476-063-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/AutobiographicVerses1_100_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/autobiographic-verses-volume-1/ebook/product-24329153.html)]
+
+[M5] Ling, MHT. 2018. 100 Pieces of Gobi Jade (金丝玉). ISBN 978-1-387-58931-9. [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/100PiecesOfGobiJade_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/100-pieces-of-gobi-jade-%E9%87%91%E4%B8%9D%E7%8E%89/ebook/product-1dz89ezd.html?)]
+
+[M4] Ling, MHT. 2018. Stones and Seeds. ISBN 978-1-387-57971-6. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/StonesAndSeeds_1stEd.pdf)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/stones-and-seeds/ebook/product-1vjwpkrz.html)]
+
+[M3] Ling, MHT. 2014. Hormonal Regulation of Mouse Lactogenesis: Using Transcriptomics and Literature Analysis. Scholars’ Press. ISBN 978-3-639-66810-0. [[Amazon Link](https://www.amazon.com/Hormonal-Regulation-Mouse-Lactogenesis-Transcriptomics/dp/3639668103)]
+
+[M2] Ling, MHT. 2013. Six Years of Melbourne: July 2002 to April 2008. ISBN 978-1-304-41694-0. [[PDF](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.pdf)] [[EPUB](https://github.com/mauriceling/mauriceling.github.io/raw/master/monographs/SixYearsOfMelbourne_1stEd.epub)] [[Purchase Link](https://www.lulu.com/shop/maurice-ling/six-years-of-melbourne-july-2002-to-april-2008/ebook/product-1rejwdgz.html)] [[Legal Deposit Completion](https://github.com/mauriceling/mauriceling.github.io/blob/master/monographs/SixYearsOfMelbourne_1stEd-LegalDeposit.pdf)]
+
+[M1] Ling, MHT and Li, MQA (ed). 2010. Proceedings of PyCon Asia-Pacific 2010. The Python Papers Monograph 2.
