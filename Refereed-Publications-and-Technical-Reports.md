@@ -1,4 +1,4 @@
-
+* [[My Refereed Book Chapters]]
 * [[My Monographs and Collections]]
 
 ## My Refereed Publications
@@ -214,46 +214,5 @@ Sciences 4(7): 37-40.
 
 [76] Ling, MHT. 2020. [SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis.](https://github.com/mauriceling/mauriceling.github.io/wiki/SeqProperties-A-Python-Command-Line-Tool-for-Basic-Sequence-Analysis.) Acta Scientific Microbiology 3(6): 103-106.
 
-## My Refereed Book Chapters
-
-[B20] Zahroh, H, Wan Rosli, WR, Prasasty, VD, Maurice HT Ling, MHT, Khan, AM. 2025. [[Characterization of a Novel Sequence]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 21-34. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002815)]
-
-[B19] Tang, AY, Ling, MHT. 2025. [[Nucleotide Sequence Composition]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 35-40. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002323)]
-
-[B18] Ling, MHT. 2025. [[Characterization of Transcriptional Activities]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 408-422. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002281)]
-
-[B17] Ling, MHT. 2025. [[Survey of Antisense Transcription]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 393-398. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002244)]
-
-[B16] Tang, AY, Ling, MHT. 2025. [[Analyzing Transcriptome-Phenotype Correlations]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 5, Pages 384-392. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027002256)]
-
-[B15] Low, KKM, Ling, MHT. 2025. [[Cell Modelling and Simulation]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 445-455. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027001056)]
-
-[B14] Maitra, A, Lim, JJH, Ho, CJY, Tang, AY, Teo, W, Alejado, ELC, Ling, MHT. 2025. [[Experimenting the Unexperimentable with Digital Organisms]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 594-607. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000695)]
-
-[B13] Sim, BJH, Tan, NTF, Ling, MHT. 2025. [[Multilevel Metabolic Modelling Using Ordinary Differential Equations]]. In Ranganathan, S., Cannataro, M., and Khan, A. M. (eds), [Encyclopedia of Bioinformatics and Computational Biology (2nd Edition)](https://www.sciencedirect.com/referencework/9780323955034/encyclopedia-of-bioinformatics-and-computational-biology) Volume 4, Pages 491-498. Oxford: Elsevier. ISBN 978-0-323-95503-4. [[Abstract](https://www.sciencedirect.com/science/article/abs/pii/B9780323955027000567)]
-
-[B12] Ling, MHT. 2019. [[SEcured REcorder BOx (SEREBO) Version 1.0.]]  In [Current STEM, Volume 2](https://novapublishers.com/shop/current-stem-volume-2/). pp. 67-154. Nova Science Publishers, Inc. ISBN 978-1-53616-042-0.
-
-[B11] Wong, A, Ling, MHT. 2019. [[Characterization of Transcriptional Activities.]] In Ranganathan, S., Gribskov, M., Nakai, K., Schönbach, C. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 830-841. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20446-9)]
-
-[B10] Li, BT, Lim, JX, Ling, MHT. 2019. [[Analyzing Transcriptome-Phenotype Correlations.]] In Ranganathan, S., Gribskov, M., Nakai, K., Schönbach, C. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 819-824. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20164-7)]
-
-[B9] Ling, MHT. 2019. [[Survey of Antisense Transcription.]] In Ranganathan, S., Gribskov, M., Nakai, K., Schönbach, C. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 842-846. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20465-2)]
-
-[B8] Lim, JX, Li, BT, Ling, MHT. 2019. [[Sequence Composition.]] In Ranganathan, S., Gribskov, M., Nakai, K., Schönbach, C. (eds.), [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/science/referenceworks/9780128114322), Volume 3, pages 323-326. Oxford: Elsevier. ISBN 978-0-12811-414-8. [[Abstract](https://doi.org/10.1016/B978-0-12-809633-8.20439-1)]
-
-[B7] Ling, MHT. 2018. [COPADS VI: Fixed Time-Step ODE Solvers with Mixed ODE and non-ODE Function, and Script Generator.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-VI-Fixed-Time-Step-ODE-Solvers-with-Mixed-ODE-and-non-ODE-Function,-and-Script-Generator.) In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 173-212. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2. 
-
-[B6] Ling, MHT. 2018. [COPADS V: Lindenmayer System with Stochastic and Function-Based Rules.](https://github.com/mauriceling/mauriceling.github.io/wiki/COPADS-V-Lindenmayer-System-with-Stochastic-and-Function-Based-Rules.) In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 143-172. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
-
-[B5] Ling, MHT. 2018. [[A Cryptography Method Inspired by Jigsaw Puzzles.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 129-142. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
-
-[B4] Castillo, CFG, Ling, MHT. 2018. [[Digital Organism Simulation Environment (DOSE) Version 1.0.4.]] In [Current STEM, Volume 1](https://novapublishers.com/shop/current-stem-volume-1/), page 1-106. Nova Science Publishers, Inc. ISBN 978-1-53613-416-2.
-
-[B3] Too, IHK, Heng, SSJ, Chan, OYW, Keng, BMH, Chia, CY, Lim, CWX, Leong, WT, Chu, QH, Ang, EJG, Lin, YJ, Ling, MHT. 2013. [[Identification of Reference Genes by Meta-Microarray Analyses.]] In Microarrays: Principles, Applications and Technologies. Nova Science Publishers, Inc. ISBN 978-1-62948-669-7.
-
-[B2] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2010. [[Mining Protein-Protein Interactions from Published Abstracts with MontyLingua.]] In [Sequence and Genome Analysis: Methods and Applications](https://www.iconceptpress.com/book/sequence-and-genome-analysis--methods-and-applications/11000014/). iConcept Press Pty Ltd. ISBN 978-1-453753-859.
-
-[B1] Ling, MHT, Lefevre, Christophe, Nicholas, KR. 2009. [Biomedical Literature Analysis: Current State and Challenges.](https://github.com/mauriceling/mauriceling.github.io/wiki/Biomedical-Literature-Analysis-Current-State-and-Challenges.) In [Internet Policies and Issues, Volume 7](https://www.novapublishers.com/catalog/product_info.php?products_id=13932). Nova Science Publishers, Inc. ISBN 978-1-61668-745-8.
 
 
