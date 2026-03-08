@@ -3,8 +3,9 @@
 
 ## My Refereed Publications
 
-[[My Refereed Publications Before 2020]]: 75 papers
-[[My Refereed Publications Between 2020 to 2023]]: 50 papers
+* [[My Refereed Publications Before 2020]]: 75 papers
+* [[My Refereed Publications Between 2020 to 2023]]: 50 papers
+
 ***
 
 [177] Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]]. Clareus Scientific Medical Sciences 3(1): 21-26.
