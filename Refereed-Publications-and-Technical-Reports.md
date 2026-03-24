@@ -8,6 +8,8 @@
 
 ***
 
+[178] Ambel, W, Ling, MHT. 2026. [[SiPy Kernel for Jupyter]]. Medical - Clinical - Research 2(3):59-65.
+
 [177] Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]]. Clareus Scientific Medical Sciences 3(1): 21-26.
 
 [176] Abul-Hasan, S, Verma, S, Nanthakumarvani, D, Perumal, LH, RajKumar, AA, Kang, CKN, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Haemophilus influenzae FDAARGOS_1560 (hinSAH26)]]. Medicon Medical Sciences 10(2): 64-68.
