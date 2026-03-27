@@ -1,6 +1,6 @@
 Citation: Ambel, W, Ling, MHT. 2026. SiPy Kernel for Jupyter. Medical - Clinical - Research 2(3):59-65.
 
-Link to [[PDF]()].
+Link to [[PDF](https://medclinres.com/index.php/mcr/article/view/23/24)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B178%5D%20SiPy%20Kernel.pdf)] link to my archive.
 
