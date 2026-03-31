@@ -2,6 +2,8 @@
 
 [116] [anthropy.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/anthropy.zip)
 
+> Data set for Ling, MHT. 2026. [[AnthroPy – A Python Library for Anthropometric and Physiological Calculations]]. Open Access Journal of Science 9(1): 125‒130.
+
 [115] [compferm.py](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/compferm.py)
 
 > Data set for Ling, MHT. 2026. [[An Extensible Compartment-Based Ordinary Differential Equation Model to Provide Spatial Heterogeneity of Vertical Bioreactors to Whole Cell Metabolic Models]]. Scholastic Microbiology 1(1): 01-05.
