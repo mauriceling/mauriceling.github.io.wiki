@@ -1,6 +1,6 @@
 Citation: Ling, MHT. 2026. AnthroPy – A Python Library for Anthropometric and Physiological Calculations. Open Access Journal of Science 9(1): 125‒130.
 
-Link to [[PDF]()].
+Link to [[PDF](https://medcraveonline.com/OAJS/OAJS-09-00296.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B179%5D%20anthropy.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/anthropy.zip)] links to my archive.
 
