@@ -1,4 +1,4 @@
-Citation: ing, MHT. 2026. AnthroPy – A Python Library for Anthropometric and Physiological Calculations. Open Access Journal of Science 9(1): 125‒130.
+Citation: Ling, MHT. 2026. AnthroPy – A Python Library for Anthropometric and Physiological Calculations. Open Access Journal of Science 9(1): 125‒130.
 
 Link to [[PDF]()].
 
