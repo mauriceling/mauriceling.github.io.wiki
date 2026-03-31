@@ -8,6 +8,8 @@
 
 ***
 
+[179] Ling, MHT. 2026. [[AnthroPy – A Python Library for Anthropometric and Physiological Calculations]]. Open Access Journal of Science 9(1): 125‒130.
+
 [178] Ambel, W, Ling, MHT. 2026. [[SiPy Kernel for Jupyter]]. Medical - Clinical - Research 2(3):59-65.
 
 [177] Srinithiksha, P, Murugesu, S, Tay, TZX, Dhinakaran, ML, Cinco, ANL, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Corynebacterium glutamicum ATCC 13032 (cglPS26)]]. Clareus Scientific Medical Sciences 3(1): 21-26.
