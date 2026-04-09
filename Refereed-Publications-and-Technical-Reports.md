@@ -8,6 +8,8 @@
 
 ***
 
+[180] Ling, MHT. 2026. [[Computer as a Spiritual Tool (CAST) 2 – The Nature of Large Language Models (LLMs), or How LLMs Describe Themselves]].
+
 [179] Ling, MHT. 2026. [[AnthroPy – A Python Library for Anthropometric and Physiological Calculations]]. Open Access Journal of Science 9(1): 125‒130.
 
 [178] Ambel, W, Ling, MHT. 2026. [[SiPy Kernel for Jupyter]]. Medical - Clinical - Research 2(3):59-65.
