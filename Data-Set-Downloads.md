@@ -10,6 +10,8 @@
 
 [117] [CAST2_ChatTranscript.docx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/CAST2_ChatTranscript.docx)
 
+> Data set for Ling, MHT. 2026. [[Computer as a Spiritual Tool (CAST) 2 – The Nature of Large Language Models (LLMs), or How LLMs Describe Themselves]]. Acta Scientific Computer Sciences 8(1): 10-18.
+
 [116] [anthropy.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/anthropy.zip)
 
 > Data set for Ling, MHT. 2026. [[AnthroPy – A Python Library for Anthropometric and Physiological Calculations]]. Open Access Journal of Science 9(1): 125‒130.
