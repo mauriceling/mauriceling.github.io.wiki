@@ -14,6 +14,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[Night Cycle]]. April 28, 2026.
 1. [[Daily Login]]. April 28, 2026.
 1. [[游戏]]. April 27, 2026.
 1. [[Guide and Release]]. April 10, 2026.
