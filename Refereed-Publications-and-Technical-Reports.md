@@ -8,7 +8,7 @@
 
 ***
 
-[181] Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29)
+[181] Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
 
 [180] Ling, MHT. 2026. [[Computer as a Spiritual Tool (CAST) 2 – The Nature of Large Language Models (LLMs), or How LLMs Describe Themselves]]. Acta Scientific Computer Sciences 8(1): 10-18.
 
