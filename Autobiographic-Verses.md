@@ -14,6 +14,8 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[清晨雨]]. May 08, 2026.
+1. [[Two Hundred Lights]]. May 01, 2026.
 1. [[Hiraeth-ing Old Shower]]. April 30, 2026.
 1. [[Day Night Loop of the Quiet Player]]. April 29, 2026.
 1. [[Night Cycle]]. April 28, 2026.
