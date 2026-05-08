@@ -2,11 +2,19 @@
 
 [121] [bcfKN26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bcfKN26.zip)
 
+> Data set for Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
+
 [120] [bczDT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bczDT26.zip)
+
+> Data set for Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
 
 [119] [bcgLPT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bcgLPT26.zip)
 
+> Data set for Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
+
 [118] [bceDT26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bceDT26.zip)
+
+> Data set for Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
 
 [117] [CAST2_ChatTranscript.docx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/CAST2_ChatTranscript.docx)
 
