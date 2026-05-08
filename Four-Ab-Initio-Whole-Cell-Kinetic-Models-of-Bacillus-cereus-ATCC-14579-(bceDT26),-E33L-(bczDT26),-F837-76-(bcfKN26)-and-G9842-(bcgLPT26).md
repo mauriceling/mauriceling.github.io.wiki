@@ -1,4 +1,4 @@
-Citation: Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26). Acta Scientific Microbiology 9(5): 33-39
+Citation: Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26). Acta Scientific Microbiology 9(5): 33-39.
 
 Link to [[PDF](https://actascientific.com/ASMI/pdf/ASMI-09-1599.pdf)].
 
