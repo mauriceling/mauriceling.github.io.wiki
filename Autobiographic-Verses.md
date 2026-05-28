@@ -14,6 +14,8 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[Retiring the Roughbook]]. May 28, 2026.
+1. [[Four Semesters of Newcastle]]. May 28, 2026.
 1. [[Middle Space]]. May 27, 2026.
 1. [[素粽子]]. May 23, 2026.
 1. [[闷热2]]. May 22, 2026.
