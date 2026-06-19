@@ -1,3 +1,5 @@
+[123] [Ginseng_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ginseng_SR.xlsx)
+
 [122] [seqSA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/seqSA26.zip)
 
 [121] [bcfKN26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bcfKN26.zip)
