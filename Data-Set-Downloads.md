@@ -1,3 +1,7 @@
+[125] [Ashwagandha_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ashwagandha_SR.xlsx)
+
+[124] [Cinnamon_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Cinnamon_SR.xlsx)
+
 [123] [Ginseng_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ginseng_SR.xlsx)
 
 [122] [seqSA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/seqSA26.zip)
