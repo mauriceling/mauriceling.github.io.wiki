@@ -8,6 +8,8 @@
 
 ***
 
+[183] Lim, RJL, Ling, MHT. 2026. [[Systematic Review of Literature Up to 31 December 2025 on the Potential Health Benefits of Cinnamon]].
+
 [182] Ali, S, Modankap, SH, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus equi subsp. zooepidemicus SEZ13 (seqSA26)]]. Scholastic Medical Sciences 3(6): 02-04.
 
 [181] Toh, D, Tan, LP, Thirunavukarasu, D, Natarajan, K, Ambel, W, Ling, MHT. 2026. [Four Ab Initio Whole Cell Kinetic Models of Bacillus cereus ATCC 14579 (bceDT26), E33L (bczDT26), F837/76 (bcfKN26) and G9842 (bcgLPT26)](https://github.com/mauriceling/mauriceling.github.io/wiki/Four-Ab-Initio-Whole-Cell-Kinetic-Models-of-Bacillus-cereus-ATCC-14579-%28bceDT26%29%2C-E33L-%28bczDT26%29%2C-F837-76-%28bcfKN26%29-and-G9842-%28bcgLPT26%29). Acta Scientific Microbiology 9(5): 33-39.
