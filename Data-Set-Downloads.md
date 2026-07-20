@@ -4,6 +4,8 @@
 
 [123] [Ginseng_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ginseng_SR.xlsx)
 
+> Data set for Quek, ESF, Ling, MHT. 2026. [[Systematic Review of PubMed Studies Prior to 31 December 2025 on Potential Health Benefits of Panax ginseng]]. American Journal of Pathology and Research 5(7): 1-10.
+
 [122] [seqSA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/seqSA26.zip)
 
 > Data set for Ali, S, Modankap, SH, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus equi subsp. zooepidemicus SEZ13 (seqSA26)]]. Scholastic Medical Sciences 3(6): 02-04.
