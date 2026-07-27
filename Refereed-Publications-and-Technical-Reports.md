@@ -8,6 +8,8 @@
 
 ***
 
+[186] Tang, AY, Ling, MHT. 2026. [[Proposed Requirements for a Blockchain-Based Electronic Laboratory Notebook]]. 
+
 [185] Tan, GCJ, Ling, MHT. 2026. [[A 20-Year Systematic Review (01 January 2006 to 31 December 2025) on the Potential Health Benefits of Ashwagandha]].
 
 [184] Quek, ESF, Ling, MHT. 2026. [[Systematic Review of PubMed Studies Prior to 31 December 2025 on Potential Health Benefits of Panax ginseng]]. American Journal of Pathology and Research 5(7): 1-10.
