@@ -18,7 +18,7 @@
 
 [184] Quek, ESF, Ling, MHT. 2026. [[Systematic Review of PubMed Studies Prior to 31 December 2025 on Potential Health Benefits of Panax ginseng]]. American Journal of Pathology and Research 5(7): 1-10.
 
-[183] Lim, RJL, Ling, MHT. 2026. [[Systematic Review of Literature Up to 31 December 2025 on the Potential Health Benefits of Cinnamon]].
+[183] Lim, RJL, Ling, MHT. 2026. [[Systematic Review of Literature Up to 31 December 2025 on the Potential Health Benefits of Cinnamon]]. EC Clinical and Medical Case Reports 9(4): 01-14.
 
 [182] Ali, S, Modankap, SH, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Streptococcus equi subsp. zooepidemicus SEZ13 (seqSA26)]]. Scholastic Medical Sciences 3(6): 02-04.
 
