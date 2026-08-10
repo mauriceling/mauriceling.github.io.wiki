@@ -14,6 +14,8 @@
 
 [124] [Cinnamon_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Cinnamon_SR.xlsx)
 
+> Data set for Lim, RJL, Ling, MHT. 2026. [[Systematic Review of Literature Up to 31 December 2025 on the Potential Health Benefits of Cinnamon]]. EC Clinical and Medical Case Reports 9(4): 01-14.
+
 [123] [Ginseng_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ginseng_SR.xlsx)
 
 > Data set for Quek, ESF, Ling, MHT. 2026. [[Systematic Review of PubMed Studies Prior to 31 December 2025 on Potential Health Benefits of Panax ginseng]]. American Journal of Pathology and Research 5(7): 1-10.
