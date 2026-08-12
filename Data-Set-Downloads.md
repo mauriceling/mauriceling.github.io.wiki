@@ -6,6 +6,8 @@
 
 [127] [BlockchainELN.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/BlockchainELN.zip)
 
+> Data set for Tang, AY, Ling, MHT. 2026. [[Proposed Requirements for a Blockchain-Based Electronic Laboratory Notebook]]. Medical - Clinical - Research 2(8):105-109.
+
 [126] [KM_predictability.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/KM_predictability.zip)
 
 [125] [Ashwagandha_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ashwagandha_SR.xlsx)
