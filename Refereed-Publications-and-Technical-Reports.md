@@ -12,7 +12,7 @@
 
 [187] Liew, NWJ, Mohamed-Khalid, N, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Predictable Whole-Cell Kinetic Models with Default Enzyme Kinetics]].
 
-[186] Tang, AY, Ling, MHT. 2026. [[Proposed Requirements for a Blockchain-Based Electronic Laboratory Notebook]]. Medical - Clinical - Research 2(7):95-104.
+[186] Tang, AY, Ling, MHT. 2026. [[Proposed Requirements for a Blockchain-Based Electronic Laboratory Notebook]]. Medical - Clinical - Research 2(8):105-109.
 
 [185] Tan, GCJ, Ling, MHT. 2026. [[A 20-Year Systematic Review (01 January 2006 to 31 December 2025) on the Potential Health Benefits of Ashwagandha]].  Acta Scientific Medical Sciences 10(8): 87-96.
 
