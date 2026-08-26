@@ -11,7 +11,7 @@
 
 [189] Ng, HB, Ling, MHT. 2026. [[Relationship of Glymphatic System to Sleep and Neurodegenerative Disorders]].
 
-[188] Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of the Development of Genome-Scale Models Prior to 2026]].
+[188] Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of the Development of Genome-Scale Models Prior to 2026]]. Scholastic Medical Sciences 3(8): 01-05.
 
 [187] Liew, NWJ, Mohamed-Khalid, N, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Predictable Whole-Cell Kinetic Models with Default Enzyme Kinetics]].
 
