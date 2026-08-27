@@ -14,6 +14,8 @@
 
 [126] [KM_predictability.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/KM_predictability.zip)
 
+> Data set for Liew, NWJ, Mohamed-Khalid, N, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Predictable Whole-Cell Kinetic Models with Default Enzyme Kinetics]]. Medicon Medical Sciences 11(3): 30-35.
+
 [125] [Ashwagandha_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/Ashwagandha_SR.xlsx)
 
 > Data set for Tan, GCJ, Ling, MHT. 2026. [[A 20-Year Systematic Review (01 January 2006 to 31 December 2025) on the Potential Health Benefits of Ashwagandha]]. Acta Scientific Medical Sciences 10(8): 87-96.
