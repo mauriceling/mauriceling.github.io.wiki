@@ -9,7 +9,7 @@
 ***
 [191] Mohamed-Khalid, N, Liew, NWJ, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[KinModRe – A Repository of Whole Cell Kinetic Models]].
 
-[190] Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium longum subsp. longum JCM1217 (blmSHM26)]].
+[190] Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium longum subsp. longum JCM1217 (blmSHM26)]]. American Journal of Pathology & Research 5(8): 1-5.
 
 [189] Ng, HB, Ling, MHT. 2026. [[Relationship of Glymphatic System to Sleep and Neurodegenerative Disorders]].
 
