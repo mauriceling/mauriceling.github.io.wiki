@@ -8,6 +8,8 @@
 
 [129] [blmSHM26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/blmSHM26.zip)
 
+> Data set for Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium longum subsp. longum JCM1217 (blmSHM26)]]. American Journal of Pathology & Research 5(8): 1-5.
+
 [128] [GSM_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/GSM_SR.xlsx)
 
 > Data set for Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of the Development of Genome-Scale Models Prior to 2026]]. Scholastic Medical Sciences 3(8): 01-05.
