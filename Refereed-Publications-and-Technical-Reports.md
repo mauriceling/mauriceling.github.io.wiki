@@ -9,7 +9,7 @@
 ***
 [192] Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. 
 
-[191] Mohamed-Khalid, N, Liew, NWJ, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[KinModRe – A Repository of Whole Cell Kinetic Models]].
+[191] Mohamed-Khalid, N, Liew, NWJ, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[KinModRe – A Repository of Whole Cell Kinetic Models]]. Journal of Clinical Immunology & Microbiology 7(3):1-4.
 
 [190] Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium longum subsp. longum JCM1217 (blmSHM26)]]. American Journal of Pathology & Research 5(8): 1-5.
 
