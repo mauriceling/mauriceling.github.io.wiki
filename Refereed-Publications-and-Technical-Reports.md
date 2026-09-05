@@ -7,6 +7,8 @@
 * [[My Refereed Publications Between 2020 to 2023]]: 50 papers
 
 ***
+[193] Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]].
+
 [192] Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. 
 
 [191] Mohamed-Khalid, N, Liew, NWJ, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[KinModRe – A Repository of Whole Cell Kinetic Models]]. Journal of Clinical Immunology & Microbiology 7(3):1-4.
