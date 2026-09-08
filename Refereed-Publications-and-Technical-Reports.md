@@ -13,7 +13,7 @@
 
 [193] Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]].
 
-[192] Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. 
+[192] Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. International Journal of Translational Science & Reseearch 2(3): 1-4.
 
 [191] Mohamed-Khalid, N, Liew, NWJ, Ng, FJY, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[KinModRe – A Repository of Whole Cell Kinetic Models]]. Journal of Clinical Immunology & Microbiology 7(3):1-4.
 
