@@ -4,6 +4,8 @@
 
 [133] [cglTY26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cglTY26.zip)
 
+> Data set for Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]]. American Journal of Medical and Clinical Research & Reviews 5(9): 1-8.
+
 [132] [cdlFN26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cdlFN26.zip)
 
 > Data set for Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. International Journal of Translational Science & Reseearch 2(3): 1-4.
