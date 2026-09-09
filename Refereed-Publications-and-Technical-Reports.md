@@ -11,7 +11,7 @@
 
 [194] Mohamed Ali, N, Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of Workflow Engines (Published in PubMed Before 2026) in Biomedical Research]].
 
-[193] Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]].
+[193] Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]]. American Journal of Medical and Clinical Research & Reviews 5(9): 1-8.
 
 [192] Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. International Journal of Translational Science & Reseearch 2(3): 1-4.
 
