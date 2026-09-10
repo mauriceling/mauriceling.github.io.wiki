@@ -1,4 +1,4 @@
-**Citation:** Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26). International Journal of Translational Science & Reseearch 2(3): 1-4.
+**Citation:** Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26). International Journal of Translational Science & Research 2(3): 1-4.
 
 Link to [[PDF](https://www.scivisionpub.com/pdfs/ab-initio-whole-cell-kinetic-model-of-clostridioides-difficile-r20291-cdlfn26-4514.pdf)].
 
