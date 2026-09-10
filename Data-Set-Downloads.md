@@ -8,7 +8,7 @@
 
 [132] [cdlFN26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cdlFN26.zip)
 
-> Data set for Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. International Journal of Translational Science & Reseearch 2(3): 1-4.
+> Data set for Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Lim, TY, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Clostridioides difficile R20291 (cdlFN26)]]. International Journal of Translational Science & Research 2(3): 1-4.
 
 [131] [KM_SR.xlsx](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/KM_SR.xlsx)
 
