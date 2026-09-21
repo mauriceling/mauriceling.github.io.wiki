@@ -7,6 +7,8 @@
 * [[My Refereed Publications Between 2020 to 2023]]: 50 papers
 
 ***
+[196] Subramanian, P, Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium breve DSM 20213 (bbrdPS26)]].
+
 [195] Mun, YH, Ling, MHT. 2026. [[A Scoping Review of PubMed Studies Prior to 2026 on the Applications of Kinetic Models in Systems Biology]].
 
 [194] Mohamed Ali, N, Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of Workflow Engines (Published in PubMed Before 2026) in Biomedical Research]].
