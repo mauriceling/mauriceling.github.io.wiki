@@ -7,6 +7,8 @@
 * [[My Refereed Publications Between 2020 to 2023]]: 50 papers
 
 ***
+[197] Abdul-Samathu, F, Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Chromobacterium violaceum ATCC 12472 (cviFA26)]].
+
 [196] Subramanian, P, Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium breve DSM 20213 (bbrdPS26)]].
 
 [195] Mun, YH, Ling, MHT. 2026. [[A Scoping Review of PubMed Studies Prior to 2026 on the Applications of Kinetic Models in Systems Biology]].
