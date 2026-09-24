@@ -21,7 +21,7 @@
 
 [190] Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium longum subsp. longum JCM1217 (blmSHM26)]]. American Journal of Pathology & Research 5(8): 1-5.
 
-[189] Ng, HB, Ling, MHT. 2026. [[Relationship of Glymphatic System to Sleep and Neurodegenerative Disorders]].
+[189] Ng, HB, Ling, MHT. 2026. [[Relationship of Glymphatic System to Sleep and Neurodegenerative Disorders]]. EC Clinical and Medical Case Reports 9(6): 01-05.
 
 [188] Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Mohamed Ali, N, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of the Development of Genome-Scale Models Prior to 2026]]. Scholastic Medical Sciences 3(8): 01-05.
 
