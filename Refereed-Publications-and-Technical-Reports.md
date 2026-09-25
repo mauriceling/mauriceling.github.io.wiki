@@ -13,7 +13,7 @@
 
 [195] Mun, YH, Ling, MHT. 2026. [[A Scoping Review of PubMed Studies Prior to 2026 on the Applications of Kinetic Models in Systems Biology]].
 
-[194] Mohamed Ali, N, Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of Workflow Engines (Published in PubMed Before 2026) in Biomedical Research]]. Medical - Clinical - Research2(9):130-138.
+[194] Mohamed Ali, N, Baylon, JLD, Ali, S, Modankap, SH, Dhingra, L, Subramanian, P, Ling, MHT. 2026. [[A Scoping Review of Workflow Engines (Published in PubMed Before 2026) in Biomedical Research]]. Medical - Clinical - Research 2(9):130-138.
 
 [193] Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]]. American Journal of Medical and Clinical Research & Reviews 5(9): 1-8.
 
