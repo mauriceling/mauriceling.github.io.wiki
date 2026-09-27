@@ -1,0 +1,7 @@
+Citation: Subramanian, P, Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Bifidobacterium breve DSM 20213 (bbrdPS26)). Journal of Clinical Immunology & Microbiology 7(3):1-6.
+
+Link to [[PDF](https://athenaeumpub.com/wp-content/uploads/Ab-Initio-Whole-Cell-Kinetic-Model-of-Bifidobacterium-breve-DSM-20213-bbrdPS26.pdf)].
+
+Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/%5B196%5D%20bbrdPS26.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/bbrdPS26.zip)] links to my archive.
+
+> Bifidobacterium breve is an important constituent of healthy gut microbiota and has been shown to prevent paediatric intestinal diseases as well as Alzheimer’s pathologies in the elderly. This makes it a potential metabolic engineering candidate for enhanced functional properties. Whole-cell kinetic models (KMs) are useful computational tools to guide engineering efforts, and there has been no whole-cell KM of B. breve to date. This study aims to address this gap by developing a whole-cell KM for B. breve. The resulting KM; denoted as bbrdPS26, is based on the annotated genome of B. breve DSM 20213; consists pf 580 metabolites, 329 enzymes with corresponding transcriptions and translations, and 453 enzymatic reactions. Thus, presenting a baseline whole-cell KM of B. breve for future development.
