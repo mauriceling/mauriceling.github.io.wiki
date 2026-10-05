@@ -9,7 +9,7 @@
 ***
 [198] Ling, MHT. 2026. [[SiPy Execution Logs as Reproducibility Infrastructure]]. American Journal of Pathology & Research 5(9): 1-3.
 
-[197] Abdul-Samathu, F, Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Chromobacterium violaceum ATCC 12472 (cviFA26)]].
+[197] Abdul-Samathu, F, Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Chromobacterium violaceum ATCC 12472 (cviFA26)]]. Acta Scientific Microbiology 9(10): 10-15.
 
 [196] Subramanian, P, Modankap, SH, Ali, S, Baylon, JLD, Dhingra, L, Mohamed Ali, N, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Bifidobacterium breve DSM 20213 (bbrdPS26)]]. Journal of Clinical Immunology & Microbiology 7(3): 1-6.
 
