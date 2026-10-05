@@ -1,6 +1,6 @@
 **Citation:** Abdul-Samathu, F, Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Ling, MHT. 2026. Ab Initio Whole Cell Kinetic Model of Chromobacterium violaceum ATCC 12472 (cviFA26). Acta Scientific Microbiology 9(10): 10-15.
 
-Link to [[PDF](https://athenaeumpub.com/wp-content/uploads/Ab-Initio-Whole-Cell-Kinetic-Model-of-Bifidobacterium-breve-DSM-20213-bbrdPS26.pdf)].
+Link to [[PDF](https://actascientific.com/ASMI/pdf/ASMI-09-1633.pdf)].
 
 Here is the permanent [[PDF](https://github.com/mauriceling/mauriceling.github.io/blob/master/refereed_works2/[197]%20cviFA26.pdf)] and [[dataset](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cviFA26.zip)] links to my archive.
 
