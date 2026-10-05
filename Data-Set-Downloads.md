@@ -4,6 +4,8 @@
 
 [134] [cviFA26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cviFA26.zip)
 
+> Data set for Abdul-Samathu, F, Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Chromobacterium violaceum ATCC 12472 (cviFA26)]]. Acta Scientific Microbiology 9(10): 10-15.
+
 [133] [cglTY26.zip](https://github.com/mauriceling/mauriceling.github.io/raw/master/datasets/cglTY26.zip)
 
 > Data set for Lim, TY, Ng, FJY, Mohamed-Khalid, N, Liew, NWJ, Abdul-Samathu, F, Ling, MHT. 2026. [[Ab Initio Whole Cell Kinetic Model of Multi-strain Corynebacterium glutamicum (cglTY26)]]. American Journal of Medical and Clinical Research & Reviews 5(9): 1-8.
