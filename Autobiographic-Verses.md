@@ -14,6 +14,7 @@ The only aspect of my life that I will not focused on is the six years I had in 
 1. [[Autobiographic Verses 201 to 300]]
 ***
 
+1. [[Station Master Capybara]]. October 06, 2026.
 1. [[Thirty Manuscripts]]. September 05, 2026.
 1. [[昏沉]]. September 05, 2026.
 1. [[淤泥中]]. August 01, 2026.
